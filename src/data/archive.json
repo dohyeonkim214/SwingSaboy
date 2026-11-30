@@ -1,6 +1,177 @@
 {
- "exportedAt": "2026-11-29T18:14:06.800Z",
+ "exportedAt": "2026-11-30T18:17:10.282Z",
  "items": [
+  {
+   "id": "yt-37l1WKGWzck",
+   "type": "video",
+   "title": "Dance Cardio | Jive, Swing & Charleston Workout for Full-Body Energy Boost",
+   "artist": "Up to the BEat Fit",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 1033,
+   "popularity": 64,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "37l1WKGWzck"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0KJvjTkRS38",
+   "type": "video",
+   "title": "ABW All Balboa Weekend 2011: Open ACBC - Final All Skate",
+   "artist": "allbalboaweekend",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2011,
+   "durationSec": 172,
+   "popularity": 53,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "0KJvjTkRS38"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-sOpiXMeDNIg",
+   "type": "video",
+   "title": "Lindy Hop #dance #swingdance #lindyhop #korea",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 58,
+   "popularity": 50,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "sOpiXMeDNIg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0tEsFJKlb5Q",
+   "type": "video",
+   "title": "Master the CHARLESTON & COWTAIL MOVES 🔥",
+   "artist": "Shufflea",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 396,
+   "popularity": 49,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "0tEsFJKlb5Q"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-wgbQK2OcqEA",
+   "type": "video",
+   "title": "Lindyhop Basic Figures (6-Count)",
+   "artist": "JACKPARK VIDEOGRAPHY",
+   "styles": [
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2011,
+   "durationSec": 84,
+   "popularity": 48,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "wgbQK2OcqEA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-WIag7Dw42xM",
+   "type": "video",
+   "title": "Balboa TWISTS, TWIRLS, STYLE by Legend LAURA KEAT",
+   "artist": "Justin Montgomery",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 164,
+   "popularity": 38,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "WIag7Dw42xM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-zX6v1tHbiy0",
+   "type": "tutorial",
+   "title": "Collegiate Shag for Beginners #3 | 4 Classics: 🐟 Outa 🌊, Bunny Hops, Collegiate Kicks, & Cross Overs",
+   "artist": "Nicholas Tapia | Shag, Balboa, Lindy, Tango",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 144,
+   "popularity": 37,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "zX6v1tHbiy0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-a9ZAOpNKyzg",
+   "type": "video",
+   "title": "Lindy-Charleston-Solo routine #jazz #swingdance #搖擺舞 #排舞",
+   "artist": "Switch Taipei",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 81,
+   "popularity": 30,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "a9ZAOpNKyzg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-FK9DfbdQO_Q",
+   "type": "video",
+   "title": "Using 6-count patterns in Slow Lindy in Lindy Hop(Swing Dance) 6카운트 린디합",
+   "artist": "플라잉 몬스터(Flying Monster)",
+   "styles": [
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 108,
+   "popularity": 29,
+   "addedAt": "2026-11-30",
+   "source": {
+    "platform": "youtube",
+    "id": "FK9DfbdQO_Q"
+   },
+   "curated": false
+  },
   {
    "id": "yt-gcK446vD80A",
    "type": "music",
@@ -535,7 +706,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 64,
-   "popularity": 46,
+   "popularity": 47,
    "addedAt": "2026-11-28",
    "source": {
     "platform": "youtube",
@@ -1496,7 +1667,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 51,
-   "popularity": 71,
+   "popularity": 72,
    "addedAt": "2026-11-22",
    "source": {
     "platform": "youtube",
@@ -1919,7 +2090,8 @@
    "artist": "Ken & Bryn",
    "styles": [
     "wcs",
-    "lindy8"
+    "lindy8",
+    "jitterbug"
    ],
    "bpm": null,
    "year": 2026,
@@ -4113,7 +4285,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 283,
-   "popularity": 40,
+   "popularity": 41,
    "addedAt": "2026-11-05",
    "source": {
     "platform": "youtube",
@@ -5169,7 +5341,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 62,
-   "popularity": 55,
+   "popularity": 56,
    "addedAt": "2026-10-30",
    "source": {
     "platform": "youtube",
@@ -13357,7 +13529,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 286,
-   "popularity": 37,
+   "popularity": 38,
    "addedAt": "2026-09-26",
    "source": {
     "platform": "youtube",
@@ -19884,7 +20056,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 114,
-   "popularity": 50,
+   "popularity": 51,
    "addedAt": "2026-09-09",
    "source": {
     "platform": "youtube",
@@ -20368,6 +20540,23 @@
    "curated": false
   },
   {
+   "id": "yt-Y62in_MbJx4",
+   "type": "music",
+   "title": "Big Band Swing Music - Relaxing Retro 1940s Jazz Instrumental – Swing Era Vibes & Big Band Groove",
+   "artist": "Jazz Through The Ages",
+   "styles": [],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 152,
+   "popularity": 55,
+   "addedAt": "2026-09-08",
+   "source": {
+    "platform": "youtube",
+    "id": "Y62in_MbJx4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-fsasq_4vHd0",
    "type": "music",
    "title": "Swing Jazz Classics from the 1930s 1940s 🎷 Timeless Big Band Hits for a Vintage Night of Nostalgia",
@@ -20401,23 +20590,6 @@
    "source": {
     "platform": "youtube",
     "id": "f18WL4kuSTA"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Y62in_MbJx4",
-   "type": "music",
-   "title": "Big Band Swing Music - Relaxing Retro 1940s Jazz Instrumental – Swing Era Vibes & Big Band Groove",
-   "artist": "Jazz Through The Ages",
-   "styles": [],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 152,
-   "popularity": 54,
-   "addedAt": "2026-09-08",
-   "source": {
-    "platform": "youtube",
-    "id": "Y62in_MbJx4"
    },
    "curated": false
   },
@@ -24256,7 +24428,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 72,
-   "popularity": 50,
+   "popularity": 51,
    "addedAt": "2026-08-28",
    "source": {
     "platform": "youtube",
@@ -29716,6 +29888,25 @@
    "curated": false
   },
   {
+   "id": "yt-U5G6-fGaxys",
+   "type": "tutorial",
+   "title": "Jitterbug Swing Lesson Overview | Steps, Rhythm & Connection",
+   "artist": "DrDanceRight",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 117,
+   "popularity": 39,
+   "addedAt": "2026-08-10",
+   "source": {
+    "platform": "youtube",
+    "id": "U5G6-fGaxys"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-ZhC5tRUaWaA",
    "type": "video",
    "title": "Pingoletus 2020 - Showcase The Old Soulz Swing Dance Reaction Videos | Lindy Hop",
@@ -29769,25 +29960,6 @@
    "source": {
     "platform": "youtube",
     "id": "YpQZ8iEJbgU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-U5G6-fGaxys",
-   "type": "tutorial",
-   "title": "Jitterbug Swing Lesson Overview | Steps, Rhythm & Connection",
-   "artist": "DrDanceRight",
-   "styles": [
-    "jitterbug"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 117,
-   "popularity": 38,
-   "addedAt": "2026-08-10",
-   "source": {
-    "platform": "youtube",
-    "id": "U5G6-fGaxys"
    },
    "curated": false
   },
@@ -31842,7 +32014,7 @@
   },
   {
    "id": "yt-w-_cMoscSuc",
-   "type": "music",
+   "type": "video",
    "title": "Unbelievable improvised West Coast Swing performance",
    "artist": "The Urban Herald",
    "styles": [
@@ -33172,7 +33344,7 @@
   },
   {
    "id": "yt-9Ow_k01VfSg",
-   "type": "video",
+   "type": "music",
    "title": "Did not expect the hotel room key move mid-improv 😂 Well done Markus 🙌🏼 #dance #westcoastswing",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -34056,6 +34228,23 @@
    "curated": false
   },
   {
+   "id": "yt-j_Qc8s0h4gg",
+   "type": "music",
+   "title": "1940s Swing & Boogie-Woogie🎺 \"As Time goes by\"🎶 Music Video 📹 + Authentic Song Lyrics from 1931✍️",
+   "artist": "videofab",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 166,
+   "popularity": 80,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "j_Qc8s0h4gg"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-y1Ss9JSA0_Y",
    "type": "video",
    "title": "Léo Lorenzo & Tara Trafzer \"Pony\" - DJ Battle  - TAP 2022 - The After Party 2022",
@@ -34107,23 +34296,6 @@
    "source": {
     "platform": "youtube",
     "id": "BVxcfGZMJK0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-j_Qc8s0h4gg",
-   "type": "music",
-   "title": "1940s Swing & Boogie-Woogie🎺 \"As Time goes by\"🎶 Music Video 📹 + Authentic Song Lyrics from 1931✍️",
-   "artist": "videofab",
-   "styles": [],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 166,
-   "popularity": 79,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "j_Qc8s0h4gg"
    },
    "curated": false
   },
@@ -34694,7 +34866,7 @@
    "bpm": null,
    "year": 2017,
    "durationSec": 198,
-   "popularity": 73,
+   "popularity": 74,
    "addedAt": "2026-08-05",
    "source": {
     "platform": "youtube",
@@ -44770,7 +44942,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "music",
+   "type": "video",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -47320,7 +47492,7 @@
   },
   {
    "id": "yt-PyzkLRrZTCQ",
-   "type": "video",
+   "type": "music",
    "title": "Can’t believe we literally just met 😅 #westcoastswing #dance #competition #improv #randomsong",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -53564,7 +53736,7 @@
   },
   {
    "id": "yt-alLi8i9BQK4",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2018 - Nils & Bianca",
    "artist": "RockThatSwing",
    "styles": [
@@ -53995,7 +54167,7 @@
   },
   {
    "id": "yt-JdRin5YUORk",
-   "type": "music",
+   "type": "video",
    "title": "Mr and Mrs Smooth demonstrating the art of Simply Smooth Swagger - Watch! Be Cool",
    "artist": "Joe N Dancer",
    "styles": [
@@ -57720,7 +57892,7 @@
   },
   {
    "id": "yt-H9E4Aq4K_p8",
-   "type": "video",
+   "type": "music",
    "title": "Early Savoy Lindy Hop",
    "artist": "Richard Powers",
    "styles": [
@@ -60877,6 +61049,25 @@
    "curated": false
   },
   {
+   "id": "yt-htuCkVEh04s",
+   "type": "video",
+   "title": "Savoy Cup 2025 - Balboa Contest Final with Martin Burguez & His Rhythm Combo",
+   "artist": "Savoy Cup",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 478,
+   "popularity": 59,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "htuCkVEh04s"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-VWNQpsC4tvE",
    "type": "video",
    "title": "2nd Place: Frida & Remy - Invitational Draw - ILHC 2024",
@@ -61069,25 +61260,6 @@
    "source": {
     "platform": "youtube",
     "id": "1bG8VPkz4W0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-htuCkVEh04s",
-   "type": "video",
-   "title": "Savoy Cup 2025 - Balboa Contest Final with Martin Burguez & His Rhythm Combo",
-   "artist": "Savoy Cup",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 478,
-   "popularity": 58,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "htuCkVEh04s"
    },
    "curated": false
   },
