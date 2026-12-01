@@ -1,6 +1,101 @@
 {
- "exportedAt": "2026-11-30T18:17:10.282Z",
+ "exportedAt": "2026-12-01T18:21:11.417Z",
  "items": [
+  {
+   "id": "yt-a082SQrBDqk",
+   "type": "tutorial",
+   "title": "1st place - Maria Ferrer & Aurélien Darbellay - Challenge Classic Routine - ILHC EUROPE 2026",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 167,
+   "popularity": 52,
+   "addedAt": "2026-12-01",
+   "source": {
+    "platform": "youtube",
+    "id": "a082SQrBDqk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-mN3vQh3oBSo",
+   "type": "tutorial",
+   "title": "Collegiate Shag Level 1 Class Recap #스윙댄스 #dance #린디합 #lindyhop #swingdance #dancer #shag",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 48,
+   "popularity": 47,
+   "addedAt": "2026-12-01",
+   "source": {
+    "platform": "youtube",
+    "id": "mN3vQh3oBSo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-EQwb7erN0cY",
+   "type": "tutorial",
+   "title": "Wednesday Swing Charleston Lesson 11/11/26",
+   "artist": "Dance With Suze",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 68,
+   "popularity": 36,
+   "addedAt": "2026-12-01",
+   "source": {
+    "platform": "youtube",
+    "id": "EQwb7erN0cY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-VOGsC0lXbEI",
+   "type": "video",
+   "title": "Attila Pártos & Emilia Jaskot - All-Stars Jack&Jill Finals - Warsaw Halloween Swing 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 164,
+   "popularity": 33,
+   "addedAt": "2026-12-01",
+   "source": {
+    "platform": "youtube",
+    "id": "VOGsC0lXbEI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-BlrCZTV1SXw",
+   "type": "video",
+   "title": "TBK Final Showdown 2026 - Balboa Open M&M Final",
+   "artist": "[SWING IT EVENTS] CSI, BSF, The Battle Series, etc.",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 196,
+   "popularity": 28,
+   "addedAt": "2026-12-01",
+   "source": {
+    "platform": "youtube",
+    "id": "BlrCZTV1SXw"
+   },
+   "curated": false
+  },
   {
    "id": "yt-37l1WKGWzck",
    "type": "video",
@@ -536,7 +631,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 593,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-11-29",
    "source": {
     "platform": "youtube",
@@ -820,7 +915,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 122,
-   "popularity": 30,
+   "popularity": 31,
    "addedAt": "2026-11-28",
    "source": {
     "platform": "youtube",
@@ -1384,7 +1479,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 446,
-   "popularity": 33,
+   "popularity": 34,
    "addedAt": "2026-11-25",
    "source": {
     "platform": "youtube",
@@ -1403,7 +1498,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 191,
-   "popularity": 30,
+   "popularity": 31,
    "addedAt": "2026-11-25",
    "source": {
     "platform": "youtube",
@@ -11605,7 +11700,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1272,
-   "popularity": 45,
+   "popularity": 46,
    "addedAt": "2026-10-03",
    "source": {
     "platform": "youtube",
@@ -31590,6 +31685,25 @@
    "curated": false
   },
   {
+   "id": "yt-UnEUcRAeHKM",
+   "type": "tutorial",
+   "title": "Beginning West Coast Swing with Sean & Alyssa McKeever - Lesson 1",
+   "artist": "Sean & Alyssa McKeever",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1427,
+   "popularity": 59,
+   "addedAt": "2026-08-07",
+   "source": {
+    "platform": "youtube",
+    "id": "UnEUcRAeHKM"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-MYH15vT3bgc",
    "type": "video",
    "title": "3 Drills to Improve your WCS",
@@ -31605,25 +31719,6 @@
    "source": {
     "platform": "youtube",
     "id": "MYH15vT3bgc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-UnEUcRAeHKM",
-   "type": "tutorial",
-   "title": "Beginning West Coast Swing with Sean & Alyssa McKeever - Lesson 1",
-   "artist": "Sean & Alyssa McKeever",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 1427,
-   "popularity": 58,
-   "addedAt": "2026-08-07",
-   "source": {
-    "platform": "youtube",
-    "id": "UnEUcRAeHKM"
    },
    "curated": false
   },
@@ -53917,7 +54012,7 @@
   },
   {
    "id": "yt-FIawVClaMgI",
-   "type": "video",
+   "type": "music",
    "title": "Jordan Frisbee & Emeline Rochefeuille - Champions Jack&Jill - Budafest 2020 \"Macarena\"",
    "artist": "West Coast Swing",
    "styles": [
@@ -54619,7 +54714,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "video",
+   "type": "music",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -54630,7 +54725,7 @@
    "bpm": null,
    "year": 2019,
    "durationSec": 211,
-   "popularity": 90,
+   "popularity": 91,
    "addedAt": "2026-07-04",
    "source": {
     "platform": "youtube",
@@ -55085,7 +55180,7 @@
   },
   {
    "id": "yt-egopcBsOPIU",
-   "type": "video",
+   "type": "music",
    "title": "A Day at the Races - Lindy Hop scene in color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -56236,7 +56331,7 @@
   },
   {
    "id": "yt-7PBCS3v9B8M",
-   "type": "video",
+   "type": "music",
    "title": "Irina & Anthony - social lindy hop demo at Havelhop 2023",
    "artist": "Slava Bogatov",
    "styles": [
@@ -56863,7 +56958,7 @@
   },
   {
    "id": "yt-Clw_O6Aoi5Q",
-   "type": "video",
+   "type": "music",
    "title": "Intro to Swing - basic patterns in 8-count for Lindy hop",
    "artist": "Rhythm City Dance",
    "styles": [
@@ -57892,7 +57987,7 @@
   },
   {
    "id": "yt-H9E4Aq4K_p8",
-   "type": "music",
+   "type": "video",
    "title": "Early Savoy Lindy Hop",
    "artist": "Richard Powers",
    "styles": [
@@ -62677,6 +62772,25 @@
    "curated": false
   },
   {
+   "id": "yt-0DPHwlgqaMY",
+   "type": "tutorial",
+   "title": "Balboa | Todd & Irina – Lesson 1 \"Follower Denise Paulino Lollies Styling\"",
+   "artist": "Summer Jamboree Dance Academy",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 438,
+   "popularity": 53,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "0DPHwlgqaMY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bpoASH6KcB0",
    "type": "video",
    "title": "Boulder Swing Dance Savoy Style Lindy Hop Week 1",
@@ -62846,25 +62960,6 @@
    "source": {
     "platform": "youtube",
     "id": "0pApX7YxZnk"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0DPHwlgqaMY",
-   "type": "tutorial",
-   "title": "Balboa | Todd & Irina – Lesson 1 \"Follower Denise Paulino Lollies Styling\"",
-   "artist": "Summer Jamboree Dance Academy",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 438,
-   "popularity": 52,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "0DPHwlgqaMY"
    },
    "curated": false
   },
@@ -64649,6 +64744,25 @@
    "curated": false
   },
   {
+   "id": "yt-uGsFvyqhTww",
+   "type": "tutorial",
+   "title": "Shag intermediate - class 8 - shag/collegiate kicks (6 count) + breakaway + sliding doors",
+   "artist": "SwingStreet.nl",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 139,
+   "popularity": 47,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "uGsFvyqhTww"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-NHH_byIebDo",
    "type": "video",
    "title": "Lindyhop Social dancing - Nalla & Kelly @ASIABALBOA ABX 2025 #lindyhop #BALBOA #swingdance",
@@ -64760,25 +64874,6 @@
    "source": {
     "platform": "youtube",
     "id": "RZTMk4LXE90"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-uGsFvyqhTww",
-   "type": "tutorial",
-   "title": "Shag intermediate - class 8 - shag/collegiate kicks (6 count) + breakaway + sliding doors",
-   "artist": "SwingStreet.nl",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2019,
-   "durationSec": 139,
-   "popularity": 46,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "uGsFvyqhTww"
    },
    "curated": false
   },
@@ -66775,6 +66870,25 @@
    "curated": false
   },
   {
+   "id": "yt-cc62xK3-x_Y",
+   "type": "tutorial",
+   "title": "CalBal Classic 2026 - Pure Balboa Prelims",
+   "artist": "California Balboa Classic",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1230,
+   "popularity": 40,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "cc62xK3-x_Y"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-4iBQDJ2_9FE",
    "type": "video",
    "title": "Camp Hollywood 2000 - Collegiate Shag Finals",
@@ -66928,25 +67042,6 @@
    "curated": false
   },
   {
-   "id": "yt-cc62xK3-x_Y",
-   "type": "tutorial",
-   "title": "CalBal Classic 2026 - Pure Balboa Prelims",
-   "artist": "California Balboa Classic",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 1230,
-   "popularity": 39,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "cc62xK3-x_Y"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-wlq0iVs05So",
    "type": "video",
    "title": "Pure Balboa Inspiration",
@@ -67019,6 +67114,25 @@
    "source": {
     "platform": "youtube",
     "id": "-aGImMOA824"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bemZygvf2Vw",
+   "type": "tutorial",
+   "title": "How to do the Uphold Basic in Balboa @ednalucero1 #balboadance #Balboadancelesson",
+   "artist": "Balboa the dance",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 204,
+   "popularity": 39,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "bemZygvf2Vw"
    },
    "curated": false
   },
@@ -67152,25 +67266,6 @@
    "source": {
     "platform": "youtube",
     "id": "i1mT7Q1R9Zc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-bemZygvf2Vw",
-   "type": "tutorial",
-   "title": "How to do the Uphold Basic in Balboa @ednalucero1 #balboadance #Balboadancelesson",
-   "artist": "Balboa the dance",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 204,
-   "popularity": 38,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "bemZygvf2Vw"
    },
    "curated": false
   },
