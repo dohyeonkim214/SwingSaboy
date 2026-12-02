@@ -1,6 +1,207 @@
 {
- "exportedAt": "2026-12-01T18:21:11.417Z",
+ "exportedAt": "2026-12-02T18:21:58.322Z",
  "items": [
+  {
+   "id": "yt-AlYdp8P1s6c",
+   "type": "music",
+   "title": "【Clover】 Still Dancing (Music Video)",
+   "artist": "OR3O",
+   "styles": [],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 234,
+   "popularity": 100,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "AlYdp8P1s6c"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-pDxEYDAz_uM",
+   "type": "tutorial",
+   "title": "ILHC 2016 - Pro Classic - Remy Kouakou Kouame & Ramona Staffeld (France & US)",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2016,
+   "durationSec": 237,
+   "popularity": 77,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "pDxEYDAz_uM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-wEhtPFUuSIU",
+   "type": "music",
+   "title": "Swing - 10 Minutes Drumless Trading Four's at 140 Bpm With Click",
+   "artist": "Jazz Drumless Backing Tracks",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 631,
+   "popularity": 77,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "wEhtPFUuSIU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-MBetrpkByc8",
+   "type": "video",
+   "title": "Alllll the boys 😜😂🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 74,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "MBetrpkByc8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-wYNThRc7dQA",
+   "type": "video",
+   "title": "RTSF 2014 - Lindy Hop World Cup Showcase - William & Maeva",
+   "artist": "RockThatSwing",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2014,
+   "durationSec": 172,
+   "popularity": 67,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "wYNThRc7dQA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-vnqnuNrgGps",
+   "type": "video",
+   "title": "Invitational Solo Jazz - ILHC 2024",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 706,
+   "popularity": 60,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "vnqnuNrgGps"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-CLpvpWIxV9Y",
+   "type": "video",
+   "title": "The One Place I Don't Have to Lead 💃 #swingdance  #danceshorts",
+   "artist": "silhouettesynonym",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 73,
+   "popularity": 39,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "CLpvpWIxV9Y"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-atdXJtvIHpA",
+   "type": "video",
+   "title": "Collegiate Shag M&M Finals - All Skate - BAL&HOP 2025",
+   "artist": "BAL&HOP",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 100,
+   "popularity": 39,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "atdXJtvIHpA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-pb5Dz9sL68A",
+   "type": "video",
+   "title": "WORLD DANCE CHAMPIONSHIPS (PART 3) 🔥",
+   "artist": "Léo Lorenzo",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 59,
+   "popularity": 36,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "pb5Dz9sL68A"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-ViwwDLFMZBM",
+   "type": "music",
+   "title": "Days of Wine and Roses (Medium Swing) | Jazz Backing Track | F major, 150 BPM | The House Band",
+   "artist": "PRACTICE JAZZ",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 176,
+   "popularity": 35,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "ViwwDLFMZBM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Rpv7qLmv4ZI",
+   "type": "music",
+   "title": "Vintage Study Music 🍂 1930s–1940s Relaxing Jazz & Swing | Cozy Autumn Ambience (1 Hour)",
+   "artist": "The Golden Hour Radio",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 152,
+   "popularity": 30,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "Rpv7qLmv4ZI"
+   },
+   "curated": false
+  },
   {
    "id": "yt-a082SQrBDqk",
    "type": "tutorial",
@@ -2191,7 +2392,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 75,
+   "popularity": 76,
    "addedAt": "2026-11-19",
    "source": {
     "platform": "youtube",
@@ -2415,7 +2616,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 48,
-   "popularity": 63,
+   "popularity": 64,
    "addedAt": "2026-11-18",
    "source": {
     "platform": "youtube",
@@ -3767,6 +3968,25 @@
    "curated": false
   },
   {
+   "id": "yt-OKPsXOjzECQ",
+   "type": "video",
+   "title": "Teachers Presentation at Balboa Delight 2026",
+   "artist": "Basel Jitterbugs",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 416,
+   "popularity": 35,
+   "addedAt": "2026-11-11",
+   "source": {
+    "platform": "youtube",
+    "id": "OKPsXOjzECQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-9JB4uE1Cdps",
    "type": "video",
    "title": "Chester's Lindy Routine Swingin' at the Savoy '14",
@@ -3782,25 +4002,6 @@
    "source": {
     "platform": "youtube",
     "id": "9JB4uE1Cdps"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-OKPsXOjzECQ",
-   "type": "video",
-   "title": "Teachers Presentation at Balboa Delight 2026",
-   "artist": "Basel Jitterbugs",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 416,
-   "popularity": 34,
-   "addedAt": "2026-11-11",
-   "source": {
-    "platform": "youtube",
-    "id": "OKPsXOjzECQ"
    },
    "curated": false
   },
@@ -4437,7 +4638,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 138,
-   "popularity": 33,
+   "popularity": 34,
    "addedAt": "2026-11-05",
    "source": {
     "platform": "youtube",
@@ -4860,6 +5061,25 @@
    "curated": false
   },
   {
+   "id": "yt-GK0JI1VmeBE",
+   "type": "video",
+   "title": "KP Rutland & Bryn Anderson - WoW Show - SwingTime Denver 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 135,
+   "popularity": 57,
+   "addedAt": "2026-11-02",
+   "source": {
+    "platform": "youtube",
+    "id": "GK0JI1VmeBE"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Ye7kU_ENYag",
    "type": "video",
    "title": "Christian Frommelt & Jenny Shirar at Moscow Lindy Hop and St. Louis Shag Weekend 2016",
@@ -4875,25 +5095,6 @@
    "source": {
     "platform": "youtube",
     "id": "Ye7kU_ENYag"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-GK0JI1VmeBE",
-   "type": "video",
-   "title": "KP Rutland & Bryn Anderson - WoW Show - SwingTime Denver 2026",
-   "artist": "West Coast Swing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 135,
-   "popularity": 56,
-   "addedAt": "2026-11-02",
-   "source": {
-    "platform": "youtube",
-    "id": "GK0JI1VmeBE"
    },
    "curated": false
   },
@@ -14378,7 +14579,7 @@
    "bpm": null,
    "year": 2019,
    "durationSec": 307,
-   "popularity": 62,
+   "popularity": 63,
    "addedAt": "2026-09-21",
    "source": {
     "platform": "youtube",
@@ -14869,7 +15070,7 @@
    "bpm": null,
    "year": 2020,
    "durationSec": 359,
-   "popularity": 60,
+   "popularity": 61,
    "addedAt": "2026-09-20",
    "source": {
     "platform": "youtube",
@@ -27527,7 +27728,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "video",
+   "type": "music",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -31512,7 +31713,7 @@
    "id": "yt-1-6dKms9D6Q",
    "type": "music",
    "title": "Fly Me To The Moon Backing Track For Bass (Swing Style BPM 120)",
-   "artist": "BaBoSound",
+   "artist": "BBsound",
    "styles": [],
    "bpm": null,
    "year": 2020,
@@ -31619,7 +31820,7 @@
    "bpm": null,
    "year": 2023,
    "durationSec": 430,
-   "popularity": 71,
+   "popularity": 72,
    "addedAt": "2026-08-07",
    "source": {
     "platform": "youtube",
@@ -33049,7 +33250,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -33439,7 +33640,7 @@
   },
   {
    "id": "yt-9Ow_k01VfSg",
-   "type": "music",
+   "type": "video",
    "title": "Did not expect the hotel room key move mid-improv 😂 Well done Markus 🙌🏼 #dance #westcoastswing",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -33967,7 +34168,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "video",
+   "type": "music",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -34881,6 +35082,23 @@
    "curated": false
   },
   {
+   "id": "yt-N06volSgTwk",
+   "type": "music",
+   "title": "There Will Never Be Another You | 200 bpm | Jazz Swing | Play-Along Backing Track",
+   "artist": "Edwin’s Jazz Jam",
+   "styles": [],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 282,
+   "popularity": 75,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "N06volSgTwk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-pSsGSeK59Ag",
    "type": "tutorial",
    "title": "Jakub Jakoubek & Emeline Rochefeuille - The Open 2025 - Classic Division 5th Place",
@@ -34932,23 +35150,6 @@
    "source": {
     "platform": "youtube",
     "id": "bwiSeIw64RE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-N06volSgTwk",
-   "type": "music",
-   "title": "There Will Never Be Another You | 200 bpm | Jazz Swing | Play-Along Backing Track",
-   "artist": "Edwin’s Jazz Jam",
-   "styles": [],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 282,
-   "popularity": 74,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "N06volSgTwk"
    },
    "curated": false
   },
@@ -37751,7 +37952,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "music",
+   "type": "tutorial",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -37811,7 +38012,7 @@
   },
   {
    "id": "yt-kI3KpdD2X0U",
-   "type": "music",
+   "type": "video",
    "title": "1ST PLACE - Keerigan & Mia - Wild Wild Westie 2025",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -37965,7 +38166,7 @@
   },
   {
    "id": "yt-slWpbHrOxow",
-   "type": "music",
+   "type": "video",
    "title": "Swing | Awitin Mo At Isasayaw Ko",
    "artist": "De Guzman Ignacio III P.",
    "styles": [
@@ -40546,7 +40747,8 @@
    "title": "Lindy 8 Count Combo - Swing Out from Closed - Heel Dig - Texas Tommy",
    "artist": "SwingDance UK",
    "styles": [
-    "lindy8"
+    "lindy8",
+    "lindy6"
    ],
    "bpm": null,
    "year": 2018,
@@ -41343,7 +41545,7 @@
   },
   {
    "id": "yt-LQxHfEjBhh0",
-   "type": "video",
+   "type": "music",
    "title": "She lit up the ballroom 🤩🔥😍 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -45037,7 +45239,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "video",
+   "type": "music",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -47587,7 +47789,7 @@
   },
   {
    "id": "yt-PyzkLRrZTCQ",
-   "type": "music",
+   "type": "video",
    "title": "Can’t believe we literally just met 😅 #westcoastswing #dance #competition #improv #randomsong",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -52953,7 +53155,7 @@
   },
   {
    "id": "yt-rb7rp9FhD64",
-   "type": "music",
+   "type": "video",
    "title": "The way the crowd went oooOOOH 😆 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -53806,7 +54008,7 @@
   },
   {
    "id": "yt-krlwzuCQvM4",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2020 Rock That Swing Ball (Saturday) – Rockabilly Jive / Boogie Woogie – Dietmar & Nellia",
    "artist": "RockThatSwing",
    "styles": [
@@ -53875,7 +54077,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -53899,7 +54101,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "music",
+   "type": "video",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -53989,7 +54191,7 @@
   },
   {
    "id": "yt-mw2QbbD5rc8",
-   "type": "music",
+   "type": "video",
    "title": "🧊🧊👶 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -54012,7 +54214,7 @@
   },
   {
    "id": "yt-FIawVClaMgI",
-   "type": "music",
+   "type": "video",
    "title": "Jordan Frisbee & Emeline Rochefeuille - Champions Jack&Jill - Budafest 2020 \"Macarena\"",
    "artist": "West Coast Swing",
    "styles": [
@@ -54530,7 +54732,7 @@
   },
   {
    "id": "yt-m01f4uAn1AA",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2016 - The Nitty Gritty - Chanzie & Stephen",
    "artist": "RockThatSwing",
    "styles": [
@@ -54714,7 +54916,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "music",
+   "type": "video",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -55180,7 +55382,7 @@
   },
   {
    "id": "yt-egopcBsOPIU",
-   "type": "music",
+   "type": "video",
    "title": "A Day at the Races - Lindy Hop scene in color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -55361,7 +55563,7 @@
   },
   {
    "id": "yt-VjAoG3fgjkc",
-   "type": "music",
+   "type": "tutorial",
    "title": "Lindy hop basic footwork",
    "artist": "Lindybeige",
    "styles": [
@@ -56331,7 +56533,7 @@
   },
   {
    "id": "yt-7PBCS3v9B8M",
-   "type": "music",
+   "type": "video",
    "title": "Irina & Anthony - social lindy hop demo at Havelhop 2023",
    "artist": "Slava Bogatov",
    "styles": [
@@ -56958,7 +57160,7 @@
   },
   {
    "id": "yt-Clw_O6Aoi5Q",
-   "type": "music",
+   "type": "video",
    "title": "Intro to Swing - basic patterns in 8-count for Lindy hop",
    "artist": "Rhythm City Dance",
    "styles": [
@@ -57418,7 +57620,7 @@
    "bpm": null,
    "year": 2020,
    "durationSec": 2358,
-   "popularity": 71,
+   "popularity": 72,
    "addedAt": "2026-07-04",
    "source": {
     "platform": "youtube",
@@ -59609,6 +59811,25 @@
    "curated": false
   },
   {
+   "id": "yt-YIaUcoerZ-M",
+   "type": "tutorial",
+   "title": "CalBal Classic 2025 - The Open Classic COMPLETE CONTEST",
+   "artist": "California Balboa Classic",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 1710,
+   "popularity": 64,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "YIaUcoerZ-M"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Xzffomp9PsI",
    "type": "video",
    "title": "Five Tips for Leaders (swing dance)",
@@ -59645,25 +59866,6 @@
    "source": {
     "platform": "youtube",
     "id": "D4UL6wBVmKg"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-YIaUcoerZ-M",
-   "type": "tutorial",
-   "title": "CalBal Classic 2025 - The Open Classic COMPLETE CONTEST",
-   "artist": "California Balboa Classic",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 1710,
-   "popularity": 63,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "YIaUcoerZ-M"
    },
    "curated": false
   },
@@ -62308,7 +62510,7 @@
   },
   {
    "id": "yt-yfUSsLMjjIw",
-   "type": "music",
+   "type": "video",
    "title": "Strictly Lindy Final | Lindy Hop Competition – Sofia Swing Dance Festival 2025",
    "artist": "Lindy Hop Bulgaria",
    "styles": [
@@ -62596,6 +62798,27 @@
    "curated": false
   },
   {
+   "id": "yt--eEJtxcZ-_o",
+   "type": "video",
+   "title": "OPEN LINDY FINAL 2025 Camp Hollywood and the National Jitterbug Championships",
+   "artist": "Joe N Dancer",
+   "styles": [
+    "lindy",
+    "jitterbug",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 434,
+   "popularity": 54,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "-eEJtxcZ-_o"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-iPvhbZR0vos",
    "type": "video",
    "title": "Nevermore Jazz Ball 2014 St. Louis Shag Contest",
@@ -62689,27 +62912,6 @@
    "source": {
     "platform": "youtube",
     "id": "hOiUAFZJVuU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt--eEJtxcZ-_o",
-   "type": "video",
-   "title": "OPEN LINDY FINAL 2025 Camp Hollywood and the National Jitterbug Championships",
-   "artist": "Joe N Dancer",
-   "styles": [
-    "lindy",
-    "jitterbug",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 434,
-   "popularity": 53,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "-eEJtxcZ-_o"
    },
    "curated": false
   },
@@ -64095,6 +64297,25 @@
    "curated": false
   },
   {
+   "id": "yt-77damAQZYwM",
+   "type": "tutorial",
+   "title": "St Louis Shag basics",
+   "artist": "C W",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2016,
+   "durationSec": 135,
+   "popularity": 49,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "77damAQZYwM"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-2FpkXVvVMBc",
    "type": "video",
    "title": "Savoy Ballroom Exhibit - 1939 NY Worlds Fair (Lindy Hop)  Part1",
@@ -64244,25 +64465,6 @@
    "source": {
     "platform": "youtube",
     "id": "B8wW_gbU0aE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-77damAQZYwM",
-   "type": "tutorial",
-   "title": "St Louis Shag basics",
-   "artist": "C W",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2016,
-   "durationSec": 135,
-   "popularity": 48,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "77damAQZYwM"
    },
    "curated": false
   },
