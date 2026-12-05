@@ -1,6 +1,188 @@
 {
- "exportedAt": "2026-12-04T18:15:54.758Z",
+ "exportedAt": "2026-12-05T18:13:39.516Z",
  "items": [
+  {
+   "id": "yt-XkGRGiYFjRs",
+   "type": "music",
+   "title": "Autumn Leaves / Swing Jazz / Solo Piano / Sheet Music",
+   "artist": "LamiPiano 라미피아노",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 237,
+   "popularity": 82,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "XkGRGiYFjRs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-OfgFiQFFWXA",
+   "type": "music",
+   "title": "Cozy Jazz ☕ Home Cafe Mood #slowswing #1940sjazz  #music #jazz",
+   "artist": "OdelierJazz",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 130,
+   "popularity": 72,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "OfgFiQFFWXA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-HOS4EPN-QuA",
+   "type": "video",
+   "title": "LINDY HOP DANCE - Sondre & Tanya",
+   "artist": "Sondre & Tanya",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 146,
+   "popularity": 71,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "HOS4EPN-QuA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-MOOKgHq854w",
+   "type": "music",
+   "title": "Cherry Poppin' Daddies - That Lindy Hop [Official Video]",
+   "artist": "Cherry Poppin Daddies",
+   "styles": [],
+   "bpm": null,
+   "year": 2016,
+   "durationSec": 148,
+   "popularity": 70,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "MOOKgHq854w"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-tgHrwiQo8Fo",
+   "type": "video",
+   "title": "Solo Jazz Routine By The W Project",
+   "artist": "Alain Wong",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2012,
+   "durationSec": 178,
+   "popularity": 69,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "tgHrwiQo8Fo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-OwS7XqjQQDk",
+   "type": "video",
+   "title": "Everybody's talking about these spins 😍🔥😍 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 54,
+   "popularity": 67,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "OwS7XqjQQDk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt--cPdi_akNho",
+   "type": "music",
+   "title": "Empires of the Undergrowth - \"Cold Blood\" Big Band Swing",
+   "artist": "Tally Ho Tuba",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 332,
+   "popularity": 66,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "-cPdi_akNho"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-4j7UsyXTMMc",
+   "type": "tutorial",
+   "title": "사교댄스 지루박 23번~24번 배우기(Social Dance Jitterbug)",
+   "artist": "와이트리댄스스쿨OIO-49I6-3OO3",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 82,
+   "popularity": 55,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "4j7UsyXTMMc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-ZqfSNMarEOc",
+   "type": "tutorial",
+   "title": "SOUTHERN FRIED SWING, 2015-09-27, Classes, 01B, Partner Charleston",
+   "artist": "itsaboutmomentum",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 101,
+   "popularity": 39,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "ZqfSNMarEOc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-UPEU9Q6lbWg",
+   "type": "video",
+   "title": "OSU Lindy Hop Fall 26 Showcase 12-3-26",
+   "artist": "Swing Dancing at Oregon State University",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 106,
+   "popularity": 26,
+   "addedAt": "2026-12-05",
+   "source": {
+    "platform": "youtube",
+    "id": "UPEU9Q6lbWg"
+   },
+   "curated": false
+  },
   {
    "id": "yt-Nby3N3a6xZc",
    "type": "music",
@@ -152,6 +334,25 @@
    "curated": false
   },
   {
+   "id": "yt-a-OX0I6pUvI",
+   "type": "video",
+   "title": "Our most vulnerable piece to-date. part 1 ❤️ #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 70,
+   "addedAt": "2026-12-03",
+   "source": {
+    "platform": "youtube",
+    "id": "a-OX0I6pUvI"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-wdgUf3vtjF4",
    "type": "video",
    "title": "Benji Schwimmer & Nicole Ramirez - 1st Place Champions Strictly - Desert City Swing 2025",
@@ -167,25 +368,6 @@
    "source": {
     "platform": "youtube",
     "id": "wdgUf3vtjF4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-a-OX0I6pUvI",
-   "type": "video",
-   "title": "Our most vulnerable piece to-date. part 1 ❤️ #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 60,
-   "popularity": 69,
-   "addedAt": "2026-12-03",
-   "source": {
-    "platform": "youtube",
-    "id": "a-OX0I6pUvI"
    },
    "curated": false
   },
@@ -395,6 +577,25 @@
    "curated": false
   },
   {
+   "id": "yt-MBetrpkByc8",
+   "type": "video",
+   "title": "Alllll the boys 😜😂🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 78,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "MBetrpkByc8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-pDxEYDAz_uM",
    "type": "tutorial",
    "title": "ILHC 2016 - Pro Classic - Remy Kouakou Kouame & Ramona Staffeld (France & US)",
@@ -427,25 +628,6 @@
    "source": {
     "platform": "youtube",
     "id": "wEhtPFUuSIU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-MBetrpkByc8",
-   "type": "video",
-   "title": "Alllll the boys 😜😂🤣 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 60,
-   "popularity": 77,
-   "addedAt": "2026-12-02",
-   "source": {
-    "platform": "youtube",
-    "id": "MBetrpkByc8"
    },
    "curated": false
   },
@@ -5118,6 +5300,25 @@
    "curated": false
   },
   {
+   "id": "yt-qj0dFA5jeHk",
+   "type": "video",
+   "title": "Open Strictly Final with Carolina Reapers Swing - ILHC EUROPE 2026",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 755,
+   "popularity": 49,
+   "addedAt": "2026-11-04",
+   "source": {
+    "platform": "youtube",
+    "id": "qj0dFA5jeHk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-CZBjCbq5qZc",
    "type": "video",
    "title": "Lindy Eight Count Recap Nov 2 - Inside turn to Swivel Swingout",
@@ -5171,25 +5372,6 @@
    "source": {
     "platform": "youtube",
     "id": "cbwBDGojBT0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-qj0dFA5jeHk",
-   "type": "video",
-   "title": "Open Strictly Final with Carolina Reapers Swing - ILHC EUROPE 2026",
-   "artist": "The International Lindy Hop Championships",
-   "styles": [
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 755,
-   "popularity": 43,
-   "addedAt": "2026-11-04",
-   "source": {
-    "platform": "youtube",
-    "id": "qj0dFA5jeHk"
    },
    "curated": false
   },
@@ -5580,7 +5762,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 7660,
-   "popularity": 32,
+   "popularity": 33,
    "addedAt": "2026-11-02",
    "source": {
     "platform": "youtube",
@@ -6343,6 +6525,25 @@
    "curated": false
   },
   {
+   "id": "yt-0oCHWhH6ztw",
+   "type": "video",
+   "title": "Nelson is a fabulous follower 🤩🔥😍 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 86,
+   "addedAt": "2026-10-29",
+   "source": {
+    "platform": "youtube",
+    "id": "0oCHWhH6ztw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-3vMMbrFS_4k",
    "type": "music",
    "title": "Jazz Backing Track #1 – C Minor Modal Groove 93 BPM of Smooth Jazz",
@@ -6373,25 +6574,6 @@
    "source": {
     "platform": "youtube",
     "id": "gb58lGHtwMQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0oCHWhH6ztw",
-   "type": "video",
-   "title": "Nelson is a fabulous follower 🤩🔥😍 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 58,
-   "popularity": 78,
-   "addedAt": "2026-10-29",
-   "source": {
-    "platform": "youtube",
-    "id": "0oCHWhH6ztw"
    },
    "curated": false
   },
@@ -7779,7 +7961,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 204,
-   "popularity": 35,
+   "popularity": 36,
    "addedAt": "2026-10-23",
    "source": {
     "platform": "youtube",
@@ -9989,7 +10171,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 128,
-   "popularity": 35,
+   "popularity": 36,
    "addedAt": "2026-10-12",
    "source": {
     "platform": "youtube",
@@ -13762,12 +13944,13 @@
    "title": "16 Swing Outs in 1 Min #swingdance #스윙댄스 #lindyhop #dancetutorial #dance #jazz #린디합 #dancer #swing",
    "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
    "styles": [
-    "lindy6"
+    "lindy6",
+    "lindy8"
    ],
    "bpm": null,
    "year": 2026,
    "durationSec": 62,
-   "popularity": 58,
+   "popularity": 61,
    "addedAt": "2026-09-27",
    "source": {
     "platform": "youtube",
@@ -21178,6 +21361,23 @@
    "curated": false
   },
   {
+   "id": "yt-Y62in_MbJx4",
+   "type": "music",
+   "title": "Big Band Swing Music - Relaxing Retro 1940s Jazz Instrumental – Swing Era Vibes & Big Band Groove",
+   "artist": "Jazz Through The Ages",
+   "styles": [],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 152,
+   "popularity": 56,
+   "addedAt": "2026-09-08",
+   "source": {
+    "platform": "youtube",
+    "id": "Y62in_MbJx4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-dltXDgntr6Y",
    "type": "music",
    "title": "Patti Austin: \"ELLINGTON MEDLEY\" | Frankfurt Radio Big Band | Ella Fitzgerald | Swing | Jazz",
@@ -21208,23 +21408,6 @@
    "source": {
     "platform": "youtube",
     "id": "9u6SoW7ezoE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Y62in_MbJx4",
-   "type": "music",
-   "title": "Big Band Swing Music - Relaxing Retro 1940s Jazz Instrumental – Swing Era Vibes & Big Band Groove",
-   "artist": "Jazz Through The Ages",
-   "styles": [],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 152,
-   "popularity": 55,
-   "addedAt": "2026-09-08",
-   "source": {
-    "platform": "youtube",
-    "id": "Y62in_MbJx4"
    },
    "curated": false
   },
@@ -26009,6 +26192,26 @@
    "curated": false
   },
   {
+   "id": "yt-N-cGkKamrB8",
+   "type": "tutorial",
+   "title": "Lindy Hop #swingdance #dance #스윙댄스 #lindyhop #dancestudio #dancer #balboa #jazz #린디합 #dancetutorial",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "balboa",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 46,
+   "popularity": 58,
+   "addedAt": "2026-08-21",
+   "source": {
+    "platform": "youtube",
+    "id": "N-cGkKamrB8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-FW4Yt7_whts",
    "type": "video",
    "title": "Charleston Solo, Jazz Steps, Vernacular Jazz Dance",
@@ -26062,25 +26265,6 @@
    "source": {
     "platform": "youtube",
     "id": "RrJQQjFJB4M"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-N-cGkKamrB8",
-   "type": "tutorial",
-   "title": "Lindy Hop #swingdance #dance #스윙댄스 #lindyhop #dancestudio #dancer #balboa #jazz #린디합 #dancetutorial",
-   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 46,
-   "popularity": 40,
-   "addedAt": "2026-08-21",
-   "source": {
-    "platform": "youtube",
-    "id": "N-cGkKamrB8"
    },
    "curated": false
   },
@@ -31179,6 +31363,25 @@
    "curated": false
   },
   {
+   "id": "yt-2Jubv8TTtUk",
+   "type": "tutorial",
+   "title": "Beginner West Coast Swing - Full Routine  - 2013",
+   "artist": "Lite On Your Feet Dance Studio",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2013,
+   "durationSec": 62,
+   "popularity": 53,
+   "addedAt": "2026-08-09",
+   "source": {
+    "platform": "youtube",
+    "id": "2Jubv8TTtUk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-D4BFGoNRoIM",
    "type": "video",
    "title": "Jaden Pfeiffer & Sharon Her | 1st Place All-Star Jack & Jill | Capital Swing 2026",
@@ -31194,25 +31397,6 @@
    "source": {
     "platform": "youtube",
     "id": "D4BFGoNRoIM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-2Jubv8TTtUk",
-   "type": "tutorial",
-   "title": "Beginner West Coast Swing - Full Routine  - 2013",
-   "artist": "Lite On Your Feet Dance Studio",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2013,
-   "durationSec": 62,
-   "popularity": 52,
-   "addedAt": "2026-08-09",
-   "source": {
-    "platform": "youtube",
-    "id": "2Jubv8TTtUk"
    },
    "curated": false
   },
@@ -34545,7 +34729,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "video",
+   "type": "music",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -35676,6 +35860,25 @@
    "curated": false
   },
   {
+   "id": "yt-zsle7AwtEYk",
+   "type": "video",
+   "title": "Learn to Dance West Coast Swing in 5 Minutes!",
+   "artist": "Thibault and Nicole Ramirez",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 395,
+   "popularity": 72,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "zsle7AwtEYk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-hO1wab7pRCM",
    "type": "tutorial",
    "title": "HOW TO DANCE WEST COAST SWING! The secret no one is telling you",
@@ -35746,25 +35949,6 @@
    "source": {
     "platform": "youtube",
     "id": "kQIUIp1Y9fw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-zsle7AwtEYk",
-   "type": "video",
-   "title": "Learn to Dance West Coast Swing in 5 Minutes!",
-   "artist": "Thibault and Nicole Ramirez",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 395,
-   "popularity": 71,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "zsle7AwtEYk"
    },
    "curated": false
   },
@@ -36187,7 +36371,7 @@
    "id": "yt-rex3E2LZVEg",
    "type": "video",
    "title": "East Coast Swing vs Lindy Hop | by Jamin Jackson",
-   "artist": "Street Smart Swing",
+   "artist": "Street Smart Swing Stories",
    "styles": [
     "lindy6",
     "lindy8"
@@ -37247,6 +37431,25 @@
    "curated": false
   },
   {
+   "id": "yt-2jXs3oRkKaM",
+   "type": "video",
+   "title": "Stuck in West Coast Swing? Learn These 3 Moves",
+   "artist": "West Coast Swing Online",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 277,
+   "popularity": 51,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "2jXs3oRkKaM"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-HlC05XZZdEA",
    "type": "tutorial",
    "title": "Lindy Hop - Lead 8 Count Footwork",
@@ -37300,25 +37503,6 @@
    "source": {
     "platform": "youtube",
     "id": "trhIm-emqvQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-2jXs3oRkKaM",
-   "type": "video",
-   "title": "Stuck in West Coast Swing? Learn These 3 Moves",
-   "artist": "West Coast Swing Online",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 277,
-   "popularity": 50,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "2jXs3oRkKaM"
    },
    "curated": false
   },
@@ -41276,6 +41460,26 @@
    "curated": false
   },
   {
+   "id": "yt-HHfmYtor5Dc",
+   "type": "tutorial",
+   "title": "01 Learn Lindy Hop Basics: 6 Count & 8 Count Triple Steps Made Simple",
+   "artist": "Lindy Jazz (Joo-Lee)",
+   "styles": [
+    "lindy6",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 161,
+   "popularity": 41,
+   "addedAt": "2026-08-03",
+   "source": {
+    "platform": "youtube",
+    "id": "HHfmYtor5Dc"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-w1cTP-C_0bo",
    "type": "tutorial",
    "title": "🎷 [150–159 BPM] Balboa Dance Music Playlist 💃🕺 | Beginner & Warm-Up Edition",
@@ -41291,26 +41495,6 @@
    "source": {
     "platform": "youtube",
     "id": "w1cTP-C_0bo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-HHfmYtor5Dc",
-   "type": "tutorial",
-   "title": "01 Learn Lindy Hop Basics: 6 Count & 8 Count Triple Steps Made Simple",
-   "artist": "Lindy Jazz (Joo-Lee)",
-   "styles": [
-    "lindy6",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 161,
-   "popularity": 40,
-   "addedAt": "2026-08-03",
-   "source": {
-    "platform": "youtube",
-    "id": "HHfmYtor5Dc"
    },
    "curated": false
   },
@@ -46942,7 +47126,7 @@
    "bpm": null,
    "year": 2017,
    "durationSec": 101,
-   "popularity": 57,
+   "popularity": 58,
    "addedAt": "2026-07-17",
    "source": {
     "platform": "youtube",
@@ -53932,6 +54116,26 @@
    "curated": false
   },
   {
+   "id": "yt-aZ9UqZzcT0E",
+   "type": "tutorial",
+   "title": "1 min Solo Jazz challenge #스윙댄스 #dance #swingdance #dancetutorial #lindyhop #dancestudio",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "lindy",
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 69,
+   "popularity": 52,
+   "addedAt": "2026-07-05",
+   "source": {
+    "platform": "youtube",
+    "id": "aZ9UqZzcT0E"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-we91ziKVr0Y",
    "type": "video",
    "title": "Pure Balboa Finals - Great Lakes Balboa Escape 2024",
@@ -53947,26 +54151,6 @@
    "source": {
     "platform": "youtube",
     "id": "we91ziKVr0Y"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-aZ9UqZzcT0E",
-   "type": "tutorial",
-   "title": "1 min Solo Jazz challenge #스윙댄스 #dance #swingdance #dancetutorial #lindyhop #dancestudio",
-   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
-   "styles": [
-    "lindy",
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 69,
-   "popularity": 51,
-   "addedAt": "2026-07-05",
-   "source": {
-    "platform": "youtube",
-    "id": "aZ9UqZzcT0E"
    },
    "curated": false
   },
@@ -54439,7 +54623,7 @@
   },
   {
    "id": "yt-qzc7vY9VTnk",
-   "type": "music",
+   "type": "video",
    "title": "Hellzapoppin' in full color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -58574,7 +58758,7 @@
   },
   {
    "id": "yt-H9E4Aq4K_p8",
-   "type": "music",
+   "type": "video",
    "title": "Early Savoy Lindy Hop",
    "artist": "Richard Powers",
    "styles": [
@@ -59104,6 +59288,26 @@
    "curated": false
   },
   {
+   "id": "yt-zRj-Qf3bjaA",
+   "type": "video",
+   "title": "Lindy Hop and Charleston Performance - Sondre & Tanya",
+   "artist": "Sondre & Tanya",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 129,
+   "popularity": 68,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "zRj-Qf3bjaA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-D9aOifM0CWs",
    "type": "video",
    "title": "Midwest Lindyfest 2013 - Social Lindy Hop - Ryan Calloway & Ann Mony",
@@ -59394,26 +59598,6 @@
    "source": {
     "platform": "youtube",
     "id": "5mcyDwSBOgg"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-zRj-Qf3bjaA",
-   "type": "video",
-   "title": "Lindy Hop and Charleston Performance - Sondre & Tanya",
-   "artist": "Sondre & Tanya",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 129,
-   "popularity": 67,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "zRj-Qf3bjaA"
    },
    "curated": false
   },
@@ -62681,6 +62865,26 @@
    "curated": false
   },
   {
+   "id": "yt-yfUSsLMjjIw",
+   "type": "video",
+   "title": "Strictly Lindy Final | Lindy Hop Competition – Sofia Swing Dance Festival 2025",
+   "artist": "Lindy Hop Bulgaria",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 629,
+   "popularity": 56,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "yfUSsLMjjIw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-dP8jiwmcV9U",
    "type": "tutorial",
    "title": "Difference between Lindy Hop and Charleston | Online Swing Dance Lessons | Street Smart Swing",
@@ -62890,26 +63094,6 @@
    "source": {
     "platform": "youtube",
     "id": "TtDlqmQAq88"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-yfUSsLMjjIw",
-   "type": "video",
-   "title": "Strictly Lindy Final | Lindy Hop Competition – Sofia Swing Dance Festival 2025",
-   "artist": "Lindy Hop Bulgaria",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 629,
-   "popularity": 55,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "yfUSsLMjjIw"
    },
    "curated": false
   },
