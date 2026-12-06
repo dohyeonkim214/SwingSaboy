@@ -1,6 +1,175 @@
 {
- "exportedAt": "2026-12-05T18:13:39.516Z",
+ "exportedAt": "2026-12-06T18:13:24.246Z",
  "items": [
+  {
+   "id": "yt-BQNeV2hR7BY",
+   "type": "video",
+   "title": "Teachers' Dance Crew - The Charleston",
+   "artist": "Tóth László",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2014,
+   "durationSec": 231,
+   "popularity": 81,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "BQNeV2hR7BY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-H1K5M5xluZs",
+   "type": "video",
+   "title": "The Big Apple / Keep Punching (1939) in full color | Colorized with DeOldify",
+   "artist": "Black Pepper Swing",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 226,
+   "popularity": 76,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "H1K5M5xluZs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bK6HSM3UYGE",
+   "type": "video",
+   "title": "Stephen and Chanzie 6 count and sugar pushes",
+   "artist": "Anna Leavitt",
+   "styles": [
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2016,
+   "durationSec": 151,
+   "popularity": 72,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "bK6HSM3UYGE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-5_H6stvvCKw",
+   "type": "tutorial",
+   "title": "How to Put Vernacular Jazz Into Your Partner Dancing - for Lindy Hop & Swing Dance",
+   "artist": "Laura Glaess",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 483,
+   "popularity": 66,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "5_H6stvvCKw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-_Y1HRfrNETs",
+   "type": "video",
+   "title": "WORLD DANCE CHAMPIONSHIPS (PART 1) 🔥",
+   "artist": "Léo Lorenzo",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 59,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "_Y1HRfrNETs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-mlTdJWJeARo",
+   "type": "music",
+   "title": "Storm In My Heart - 1970s Retro Swing Dance Vibes 💃🕺#shorts #short #viral",
+   "artist": "DanceTV-M8U",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 59,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "mlTdJWJeARo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-jXddfEsmOO0",
+   "type": "video",
+   "title": "West Coast Swing Improv Dance! @ Jack & Jill O'rama! Austin Kois & Bryn Anderson Song 1",
+   "artist": "Jack & Jill O'Rama",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 53,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "jXddfEsmOO0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-kuzkYcGkylg",
+   "type": "video",
+   "title": "NATALIYA🇺🇦&KEVIN KANE🇺🇸 - 2nd place Showcase West Coast Swing with lifts at The Open 2026",
+   "artist": "Kane Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 252,
+   "popularity": 47,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "kuzkYcGkylg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-m_9y0HtEWiw",
+   "type": "tutorial",
+   "title": "Class Recap - Bal Swing week 2",
+   "artist": "RVAswing",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 380,
+   "popularity": 35,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "m_9y0HtEWiw"
+   },
+   "curated": false
+  },
   {
    "id": "yt-XkGRGiYFjRs",
    "type": "music",
@@ -175,7 +344,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 106,
-   "popularity": 26,
+   "popularity": 28,
    "addedAt": "2026-12-05",
    "source": {
     "platform": "youtube",
@@ -282,7 +451,8 @@
    "title": "Swing Dancing: Flips and Lifts",
    "artist": "JESSIE POOLE",
    "styles": [
-    "charleston"
+    "charleston",
+    "jitterbug"
    ],
    "bpm": null,
    "year": 2018,
@@ -344,7 +514,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 70,
+   "popularity": 71,
    "addedAt": "2026-12-03",
    "source": {
     "platform": "youtube",
@@ -587,7 +757,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 78,
+   "popularity": 79,
    "addedAt": "2026-12-02",
    "source": {
     "platform": "youtube",
@@ -670,6 +840,25 @@
    "curated": false
   },
   {
+   "id": "yt-pb5Dz9sL68A",
+   "type": "video",
+   "title": "WORLD DANCE CHAMPIONSHIPS (PART 3) 🔥",
+   "artist": "Léo Lorenzo",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 59,
+   "popularity": 55,
+   "addedAt": "2026-12-02",
+   "source": {
+    "platform": "youtube",
+    "id": "pb5Dz9sL68A"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-CLpvpWIxV9Y",
    "type": "video",
    "title": "The One Place I Don't Have to Lead 💃 #swingdance  #danceshorts",
@@ -721,25 +910,6 @@
    "source": {
     "platform": "youtube",
     "id": "ViwwDLFMZBM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-pb5Dz9sL68A",
-   "type": "video",
-   "title": "WORLD DANCE CHAMPIONSHIPS (PART 3) 🔥",
-   "artist": "Léo Lorenzo",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 59,
-   "popularity": 36,
-   "addedAt": "2026-12-02",
-   "source": {
-    "platform": "youtube",
-    "id": "pb5Dz9sL68A"
    },
    "curated": false
   },
@@ -923,7 +1093,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 396,
-   "popularity": 49,
+   "popularity": 50,
    "addedAt": "2026-11-30",
    "source": {
     "platform": "youtube",
@@ -1921,7 +2091,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 256,
-   "popularity": 31,
+   "popularity": 34,
    "addedAt": "2026-11-27",
    "source": {
     "platform": "youtube",
@@ -2238,7 +2408,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 446,
-   "popularity": 34,
+   "popularity": 35,
    "addedAt": "2026-11-25",
    "source": {
     "platform": "youtube",
@@ -2521,7 +2691,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 51,
-   "popularity": 72,
+   "popularity": 73,
    "addedAt": "2026-11-22",
    "source": {
     "platform": "youtube",
@@ -4572,7 +4742,7 @@
    "bpm": null,
    "year": 2019,
    "durationSec": 334,
-   "popularity": 76,
+   "popularity": 77,
    "addedAt": "2026-11-10",
    "source": {
     "platform": "youtube",
@@ -5158,7 +5328,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 55,
-   "popularity": 38,
+   "popularity": 39,
    "addedAt": "2026-11-05",
    "source": {
     "platform": "youtube",
@@ -7075,7 +7245,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 188,
-   "popularity": 61,
+   "popularity": 62,
    "addedAt": "2026-10-26",
    "source": {
     "platform": "youtube",
@@ -14204,6 +14374,25 @@
    "curated": false
   },
   {
+   "id": "yt-098fIydI9XA",
+   "type": "video",
+   "title": "Uptown Swing Solo Jazz (Charleston) 6/1/2026",
+   "artist": "Uptown Swing",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 31,
+   "addedAt": "2026-09-27",
+   "source": {
+    "platform": "youtube",
+    "id": "098fIydI9XA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-dRxGHrWE6G0",
    "type": "video",
    "title": "Lindy Hop Team Winter Show Performance 2017",
@@ -14219,25 +14408,6 @@
    "source": {
     "platform": "youtube",
     "id": "dRxGHrWE6G0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-098fIydI9XA",
-   "type": "video",
-   "title": "Uptown Swing Solo Jazz (Charleston) 6/1/2026",
-   "artist": "Uptown Swing",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 56,
-   "popularity": 30,
-   "addedAt": "2026-09-27",
-   "source": {
-    "platform": "youtube",
-    "id": "098fIydI9XA"
    },
    "curated": false
   },
@@ -28289,7 +28459,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "music",
+   "type": "video",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -32466,6 +32636,25 @@
    "curated": false
   },
   {
+   "id": "yt-nGU7E-sN7_U",
+   "type": "tutorial",
+   "title": "Learn West Coast Swing Basic Steps – (5-Minute Beginner Guide)",
+   "artist": "West Coast Swing Online",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 366,
+   "popularity": 59,
+   "addedAt": "2026-08-07",
+   "source": {
+    "platform": "youtube",
+    "id": "nGU7E-sN7_U"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-MYH15vT3bgc",
    "type": "video",
    "title": "3 Drills to Improve your WCS",
@@ -32481,25 +32670,6 @@
    "source": {
     "platform": "youtube",
     "id": "MYH15vT3bgc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-nGU7E-sN7_U",
-   "type": "tutorial",
-   "title": "Learn West Coast Swing Basic Steps – (5-Minute Beginner Guide)",
-   "artist": "West Coast Swing Online",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 366,
-   "popularity": 58,
-   "addedAt": "2026-08-07",
-   "source": {
-    "platform": "youtube",
-    "id": "nGU7E-sN7_U"
    },
    "curated": false
   },
@@ -33488,6 +33658,23 @@
    "curated": false
   },
   {
+   "id": "yt-cCYGyg1H56s",
+   "type": "music",
+   "title": "Artie Shaw  - Beguin The Beguine ( Cole Porter )",
+   "artist": "Arnold Beltran",
+   "styles": [],
+   "bpm": null,
+   "year": 2013,
+   "durationSec": 199,
+   "popularity": 100,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "cCYGyg1H56s"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-QRSkiUNDjiw",
    "type": "video",
    "title": "Awesome Impro to \"Me Too\" by Meghan Trainor of Lauren Jones & James Bartlett",
@@ -33524,23 +33711,6 @@
    "source": {
     "platform": "youtube",
     "id": "YcK8zSxVxG4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-cCYGyg1H56s",
-   "type": "music",
-   "title": "Artie Shaw  - Beguin The Beguine ( Cole Porter )",
-   "artist": "Arnold Beltran",
-   "styles": [],
-   "bpm": null,
-   "year": 2013,
-   "durationSec": 199,
-   "popularity": 99,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "cCYGyg1H56s"
    },
    "curated": false
   },
@@ -38497,7 +38667,7 @@
   },
   {
    "id": "yt-w1GaZgLQIv4",
-   "type": "video",
+   "type": "music",
    "title": "‘Swing Dance’ - HOPE Performance Task (STEM 11A- Obsidian)",
    "artist": "edralyn",
    "styles": [
@@ -38516,7 +38686,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "tutorial",
+   "type": "music",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -45804,7 +45974,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "music",
+   "type": "video",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -54623,7 +54793,7 @@
   },
   {
    "id": "yt-qzc7vY9VTnk",
-   "type": "video",
+   "type": "music",
    "title": "Hellzapoppin' in full color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -54645,7 +54815,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -55484,7 +55654,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "video",
+   "type": "music",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -56433,6 +56603,25 @@
    "curated": false
   },
   {
+   "id": "yt-swXhr9xzEwQ",
+   "type": "video",
+   "title": "The Best Charleston 1920s Dance Songs, The Roaring Twenties, Dance Music Of The Charleston Era NO AI",
+   "artist": "Classical Tunes",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 7835,
+   "popularity": 82,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "swXhr9xzEwQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-q0U_rxtwJrI",
    "type": "video",
    "title": "Rhys Stephenson and Nancy Xu Charleston ✨ BBC Strictly 2021",
@@ -56467,25 +56656,6 @@
    "source": {
     "platform": "youtube",
     "id": "HmyoO43xSDo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-swXhr9xzEwQ",
-   "type": "video",
-   "title": "The Best Charleston 1920s Dance Songs, The Roaring Twenties, Dance Music Of The Charleston Era NO AI",
-   "artist": "Classical Tunes",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 7835,
-   "popularity": 81,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "swXhr9xzEwQ"
    },
    "curated": false
   },
@@ -56906,6 +57076,25 @@
    "curated": false
   },
   {
+   "id": "yt-Zw9b4mswmXc",
+   "type": "video",
+   "title": "Mugsy Baloney - Charleston - Just Dance Now (720p HD)",
+   "artist": "Syazwan (wrigley)",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2014,
+   "durationSec": 134,
+   "popularity": 78,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "Zw9b4mswmXc"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-6fDIPCuGpjE",
    "type": "video",
    "title": "What is Lindy Hop?",
@@ -57038,25 +57227,6 @@
    "source": {
     "platform": "youtube",
     "id": "Lx2yz-bIPYM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Zw9b4mswmXc",
-   "type": "video",
-   "title": "Mugsy Baloney - Charleston - Just Dance Now (720p HD)",
-   "artist": "Syazwan (wrigley)",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2014,
-   "durationSec": 134,
-   "popularity": 77,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "Zw9b4mswmXc"
    },
    "curated": false
   },
@@ -61501,6 +61671,26 @@
    "curated": false
   },
   {
+   "id": "yt-PDoAgmLphLg",
+   "type": "tutorial",
+   "title": "How to Savoy Twist #lindyhop  #swingdance #dancebreakdown",
+   "artist": "Laura Glaess",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 51,
+   "popularity": 60,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "PDoAgmLphLg"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-DK4-ph2ehYA",
    "type": "tutorial",
    "title": "2nd Place: Alice & Remy - World Finals Classic - ILHC 2024",
@@ -61538,26 +61728,6 @@
    "source": {
     "platform": "youtube",
     "id": "AZZClhYtCY8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-PDoAgmLphLg",
-   "type": "tutorial",
-   "title": "How to Savoy Twist #lindyhop  #swingdance #dancebreakdown",
-   "artist": "Laura Glaess",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 51,
-   "popularity": 59,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "PDoAgmLphLg"
    },
    "curated": false
   },
@@ -64562,6 +64732,25 @@
    "curated": false
   },
   {
+   "id": "yt-DylJNRfsMlQ",
+   "type": "video",
+   "title": "Shag Mix & Match Final (Spotlights) - Camp Hollywood 2025",
+   "artist": "camphollywood",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 705,
+   "popularity": 50,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "DylJNRfsMlQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-JQ2pN5OJr1w",
    "type": "video",
    "title": "Sylvia's \"Frankie Move\"",
@@ -64805,25 +64994,6 @@
    "source": {
     "platform": "youtube",
     "id": "fN7yND47Tqk"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-DylJNRfsMlQ",
-   "type": "video",
-   "title": "Shag Mix & Match Final (Spotlights) - Camp Hollywood 2025",
-   "artist": "camphollywood",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 705,
-   "popularity": 49,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "DylJNRfsMlQ"
    },
    "curated": false
   },
