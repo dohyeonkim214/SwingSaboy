@@ -1,6 +1,213 @@
 {
- "exportedAt": "2026-12-06T18:13:24.246Z",
+ "exportedAt": "2026-12-07T18:15:49.743Z",
  "items": [
+  {
+   "id": "yt-grDYvkjIACw",
+   "type": "video",
+   "title": "Learn the Big Apple Part 1 - Lindy Hop and Swing Dance",
+   "artist": "Laura Glaess",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 2293,
+   "popularity": 68,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "grDYvkjIACw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-9byQWiBFhdw",
+   "type": "video",
+   "title": "So much tension into the home stretch 😮 Part 3 #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 51,
+   "popularity": 65,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "9byQWiBFhdw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0_z5jz6YfKs",
+   "type": "music",
+   "title": "Storm In My Heart - 1970s Retro Swing Dance Vibes #shorts #short #viral",
+   "artist": "DanceTV-M8U",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 48,
+   "popularity": 65,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "0_z5jz6YfKs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-tLOq5v8My2Y",
+   "type": "video",
+   "title": "The feeling when you hit the ending pose ✨❤️ #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 61,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "tLOq5v8My2Y"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-TWj-qUUFl80",
+   "type": "video",
+   "title": "All Style 3 VS 3 Team Battle Final - ILHC EUROPE 2026",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 417,
+   "popularity": 49,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "TWj-qUUFl80"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-yNGnYH_2POI",
+   "type": "video",
+   "title": "Solo Jazz Routine - JoJe (The Groove) | Rhythm Is Our Business #swingdance #solojazz",
+   "artist": "Joje_SwingJazz",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 48,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "yNGnYH_2POI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-1YhiIFbkDgM",
+   "type": "video",
+   "title": "Lindy Hop #스윙댄스 #swingdance",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 84,
+   "popularity": 47,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "1YhiIFbkDgM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-d0kf75qE-AY",
+   "type": "video",
+   "title": "My sister + 'Boogie in Motion' Team won 1st place! US Open World Swing Dance Championships 💃🎉",
+   "artist": "The OG Dutchess 👑 ",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 47,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "d0kf75qE-AY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-WI-NuLNw1-4",
+   "type": "video",
+   "title": "Larissa & Heiko: Shag demo #shorts",
+   "artist": "Basel Jitterbugs",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 149,
+   "popularity": 45,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "WI-NuLNw1-4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-3LEe08JQk3Y",
+   "type": "video",
+   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Shayla Bouise",
+   "artist": "Ben Morris",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 55,
+   "popularity": 40,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "3LEe08JQk3Y"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-WVVRWTy_vqA",
+   "type": "video",
+   "title": "HRH 2026 - Advanced Shag Strictly Finals - Julie & Jeremy",
+   "artist": "Hot Rhythm Foundation",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 114,
+   "popularity": 33,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "WVVRWTy_vqA"
+   },
+   "curated": false
+  },
   {
    "id": "yt-BQNeV2hR7BY",
    "type": "video",
@@ -88,7 +295,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 56,
-   "popularity": 59,
+   "popularity": 60,
    "addedAt": "2026-12-06",
    "source": {
     "platform": "youtube",
@@ -344,7 +551,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 106,
-   "popularity": 28,
+   "popularity": 29,
    "addedAt": "2026-12-05",
    "source": {
     "platform": "youtube",
@@ -514,7 +721,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 71,
+   "popularity": 72,
    "addedAt": "2026-12-03",
    "source": {
     "platform": "youtube",
@@ -3437,7 +3644,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 150,
-   "popularity": 34,
+   "popularity": 35,
    "addedAt": "2026-11-18",
    "source": {
     "platform": "youtube",
@@ -6384,7 +6591,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 52,
-   "popularity": 53,
+   "popularity": 54,
    "addedAt": "2026-10-30",
    "source": {
     "platform": "youtube",
@@ -7414,7 +7621,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 129,
-   "popularity": 74,
+   "popularity": 75,
    "addedAt": "2026-10-25",
    "source": {
     "platform": "youtube",
@@ -22954,6 +23161,23 @@
    "curated": false
   },
   {
+   "id": "yt-IjT9ssaLpWw",
+   "type": "music",
+   "title": "🇬🇧 This Is What the Hits of the 1930s Sounded Like🇺🇸 #shorts",
+   "artist": "JAMILDARK22",
+   "styles": [],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 59,
+   "popularity": 65,
+   "addedAt": "2026-09-06",
+   "source": {
+    "platform": "youtube",
+    "id": "IjT9ssaLpWw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Brwuf-k5QN8",
    "type": "video",
    "title": "Fireball! West Coast Swing Dance Improv!",
@@ -22988,23 +23212,6 @@
    "source": {
     "platform": "youtube",
     "id": "jIV3pds5V8g"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-IjT9ssaLpWw",
-   "type": "music",
-   "title": "🇬🇧 This Is What the Hits of the 1930s Sounded Like🇺🇸 #shorts",
-   "artist": "JAMILDARK22",
-   "styles": [],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 59,
-   "popularity": 64,
-   "addedAt": "2026-09-06",
-   "source": {
-    "platform": "youtube",
-    "id": "IjT9ssaLpWw"
    },
    "curated": false
   },
@@ -29133,7 +29340,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 126,
-   "popularity": 11,
+   "popularity": 24,
    "addedAt": "2026-08-14",
    "source": {
     "platform": "youtube",
@@ -31989,7 +32196,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 397,
-   "popularity": 55,
+   "popularity": 56,
    "addedAt": "2026-08-08",
    "source": {
     "platform": "youtube",
@@ -33787,7 +33994,7 @@
   },
   {
    "id": "yt-jB6pd-kTbGo",
-   "type": "music",
+   "type": "video",
    "title": "She KNEW this song 🤩 #improv #westcoastswing with Tren Veal",
    "artist": "Ken & Bryn",
    "styles": [
@@ -34380,7 +34587,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 60,
-   "popularity": 90,
+   "popularity": 91,
    "addedAt": "2026-08-05",
    "source": {
     "platform": "youtube",
@@ -35182,6 +35389,23 @@
    "curated": false
   },
   {
+   "id": "yt-FZpHCjCY-9w",
+   "type": "music",
+   "title": "[BackingTrack] Jazz Swing ii-V-i A minor BPM180",
+   "artist": "Studio Closet",
+   "styles": [],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 733,
+   "popularity": 81,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "FZpHCjCY-9w"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-L--9LSCG6QQ",
    "type": "video",
    "title": "Surprise dance when Jordan Frisbee draws Tatiana Mollmann | West Coast Swing (Sweden 2017)",
@@ -35216,23 +35440,6 @@
    "source": {
     "platform": "youtube",
     "id": "eNo7n53pRw0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-FZpHCjCY-9w",
-   "type": "music",
-   "title": "[BackingTrack] Jazz Swing ii-V-i A minor BPM180",
-   "artist": "Studio Closet",
-   "styles": [],
-   "bpm": null,
-   "year": 2021,
-   "durationSec": 733,
-   "popularity": 80,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "FZpHCjCY-9w"
    },
    "curated": false
   },
@@ -38686,7 +38893,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "music",
+   "type": "tutorial",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -50256,6 +50463,25 @@
    "curated": false
   },
   {
+   "id": "yt-OJLCUEWHeZU",
+   "type": "tutorial",
+   "title": "Balboa Dance Basic Steps for Beginners | Day 1 of 4",
+   "artist": "Nicholas Tapia | Shag, Balboa, Lindy, Tango",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 91,
+   "popularity": 44,
+   "addedAt": "2026-07-10",
+   "source": {
+    "platform": "youtube",
+    "id": "OJLCUEWHeZU"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-eT7zHsIl5IU",
    "type": "video",
    "title": "LA Shag Festival 2019 - Shag Competition",
@@ -50271,25 +50497,6 @@
    "source": {
     "platform": "youtube",
     "id": "eT7zHsIl5IU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-OJLCUEWHeZU",
-   "type": "tutorial",
-   "title": "Balboa Dance Basic Steps for Beginners | Day 1 of 4",
-   "artist": "Nicholas Tapia | Shag, Balboa, Lindy, Tango",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 91,
-   "popularity": 43,
-   "addedAt": "2026-07-10",
-   "source": {
-    "platform": "youtube",
-    "id": "OJLCUEWHeZU"
    },
    "curated": false
   },
@@ -54815,7 +55022,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -56182,7 +56389,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "music",
+   "type": "video",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -56464,6 +56671,25 @@
    "curated": false
   },
   {
+   "id": "yt-jVuORtaBO_8",
+   "type": "tutorial",
+   "title": "How To Charleston 1920's style - Lesson 1 (Solo Charleston)",
+   "artist": "jazzswingdance",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2011,
+   "durationSec": 383,
+   "popularity": 83,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "jVuORtaBO_8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-XAGorQO8kAc",
    "type": "video",
    "title": "RTSF 2017 - Balboa Showcase",
@@ -56481,25 +56707,6 @@
    "source": {
     "platform": "youtube",
     "id": "XAGorQO8kAc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-jVuORtaBO_8",
-   "type": "tutorial",
-   "title": "How To Charleston 1920's style - Lesson 1 (Solo Charleston)",
-   "artist": "jazzswingdance",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2011,
-   "durationSec": 383,
-   "popularity": 82,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "jVuORtaBO_8"
    },
    "curated": false
   },
@@ -64367,6 +64574,26 @@
    "curated": false
   },
   {
+   "id": "yt-hWZrL7mX9BI",
+   "type": "video",
+   "title": "Swing It Seattle - Frankie Manning Lindy Hop Performance 1992",
+   "artist": "Swing It Seattle",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 55,
+   "popularity": 51,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "hWZrL7mX9BI"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-zU8EjY2JfNM",
    "type": "video",
    "title": "The Big Apple at the Savoy, 1938",
@@ -64613,26 +64840,6 @@
    "source": {
     "platform": "youtube",
     "id": "VUBIdtBaLkc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-hWZrL7mX9BI",
-   "type": "video",
-   "title": "Swing It Seattle - Frankie Manning Lindy Hop Performance 1992",
-   "artist": "Swing It Seattle",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2021,
-   "durationSec": 55,
-   "popularity": 50,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "hWZrL7mX9BI"
    },
    "curated": false
   },
@@ -65055,6 +65262,25 @@
    "curated": false
   },
   {
+   "id": "yt-eB0kqzAfWxY",
+   "type": "video",
+   "title": "Balboa Swing Dance Playlist | 170–179 BPM",
+   "artist": "Balboa Music Station",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 7493,
+   "popularity": 49,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "eB0kqzAfWxY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-2FpkXVvVMBc",
    "type": "video",
    "title": "Savoy Ballroom Exhibit - 1939 NY Worlds Fair (Lindy Hop)  Part1",
@@ -65356,25 +65582,6 @@
    "source": {
     "platform": "youtube",
     "id": "IA6wyZH1KxE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-eB0kqzAfWxY",
-   "type": "video",
-   "title": "🎷 [170–179 BPM] Balboa Dance Music Playlist 💃🕺 | Energetic Swing Grooves",
-   "artist": "Balboa Music Station",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 7493,
-   "popularity": 48,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "eB0kqzAfWxY"
    },
    "curated": false
   },
