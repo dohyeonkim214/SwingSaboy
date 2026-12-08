@@ -1,6 +1,63 @@
 {
- "exportedAt": "2026-12-07T18:15:49.743Z",
+ "exportedAt": "2026-12-08T18:15:47.886Z",
  "items": [
+  {
+   "id": "yt-apUlu_Cqdg4",
+   "type": "tutorial",
+   "title": "Shag Training Class Recap🎵 #shorts #swingdance #shag #스윙댄스 #jazz",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 89,
+   "popularity": 51,
+   "addedAt": "2026-12-08",
+   "source": {
+    "platform": "youtube",
+    "id": "apUlu_Cqdg4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-zIDzQXzE1RM",
+   "type": "video",
+   "title": "Balboa Vocabulary, 83 moves by Marina & Dasha",
+   "artist": "Daria Berdiuzhenko",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 986,
+   "popularity": 45,
+   "addedAt": "2026-12-08",
+   "source": {
+    "platform": "youtube",
+    "id": "zIDzQXzE1RM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-E36xU2lEZW0",
+   "type": "video",
+   "title": "Haily & Fabio - Adv. Collegiate Shag M&M Finals - SbtS 2023",
+   "artist": "The Collegiate Shag Channel",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 108,
+   "popularity": 38,
+   "addedAt": "2026-12-08",
+   "source": {
+    "platform": "youtube",
+    "id": "E36xU2lEZW0"
+   },
+   "curated": false
+  },
   {
    "id": "yt-grDYvkjIACw",
    "type": "video",
@@ -1395,7 +1452,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 108,
-   "popularity": 29,
+   "popularity": 30,
    "addedAt": "2026-11-30",
    "source": {
     "platform": "youtube",
@@ -1729,7 +1786,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 146,
-   "popularity": 38,
+   "popularity": 39,
    "addedAt": "2026-11-29",
    "source": {
     "platform": "youtube",
@@ -8748,7 +8805,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 54,
-   "popularity": 61,
+   "popularity": 62,
    "addedAt": "2026-10-19",
    "source": {
     "platform": "youtube",
@@ -8824,7 +8881,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 70,
-   "popularity": 39,
+   "popularity": 40,
    "addedAt": "2026-10-19",
    "source": {
     "platform": "youtube",
@@ -10485,12 +10542,13 @@
    "title": "린디합 Day - 2 #swingdance #dance #스윙댄스 #lindyhop #swing #danceclass #balboa #dancer #린디합 #dancestudio",
    "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
    "styles": [
-    "balboa"
+    "balboa",
+    "lindy8"
    ],
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 57,
+   "popularity": 58,
    "addedAt": "2026-10-12",
    "source": {
     "platform": "youtube",
@@ -12836,7 +12894,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1272,
-   "popularity": 46,
+   "popularity": 47,
    "addedAt": "2026-10-03",
    "source": {
     "platform": "youtube",
@@ -28666,7 +28724,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "video",
+   "type": "music",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -31636,7 +31694,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 875,
-   "popularity": 59,
+   "popularity": 61,
    "addedAt": "2026-08-09",
    "source": {
     "platform": "youtube",
@@ -35765,6 +35823,23 @@
    "curated": false
   },
   {
+   "id": "yt-DxDY7VTFwmk",
+   "type": "music",
+   "title": "Fast F Blues (Jazz/Swing feel) 240 bpm : Backing Track",
+   "artist": "Guitare Improvisation",
+   "styles": [],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 311,
+   "popularity": 77,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "DxDY7VTFwmk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-0_mXkNnj9m8",
    "type": "tutorial",
    "title": "Beginner jitterbug dance moves",
@@ -35799,23 +35874,6 @@
    "source": {
     "platform": "youtube",
     "id": "XNtmkUQ8eaE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-DxDY7VTFwmk",
-   "type": "music",
-   "title": "Fast F Blues (Jazz/Swing feel) 240 bpm : Backing Track",
-   "artist": "Guitare Improvisation",
-   "styles": [],
-   "bpm": null,
-   "year": 2020,
-   "durationSec": 311,
-   "popularity": 76,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "DxDY7VTFwmk"
    },
    "curated": false
   },
@@ -36460,7 +36518,7 @@
   },
   {
    "id": "yt-qWnzqTx7x5k",
-   "type": "video",
+   "type": "music",
    "title": "Swing Lindy Hop - Fly Me to the Moon - Swing Planet",
    "artist": "Swing Planet",
    "styles": [
@@ -38874,7 +38932,7 @@
   },
   {
    "id": "yt-w1GaZgLQIv4",
-   "type": "music",
+   "type": "video",
    "title": "‘Swing Dance’ - HOPE Performance Task (STEM 11A- Obsidian)",
    "artist": "edralyn",
    "styles": [
@@ -55394,7 +55452,8 @@
     "lindy",
     "jitterbug",
     "lindy8",
-    "charleston"
+    "charleston",
+    "wcs"
    ],
    "bpm": null,
    "year": 2017,
@@ -55700,7 +55759,7 @@
   },
   {
    "id": "yt-xh8DrpJDrFg",
-   "type": "video",
+   "type": "music",
    "title": "Jordan Frisbee & Nicole Ramirez \"Man! I Feel Like A Woman!\" - Invitational Jack&Jill - Budafest 2023",
    "artist": "West Coast Swing",
    "styles": [
@@ -55861,7 +55920,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "music",
+   "type": "video",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -56046,7 +56105,7 @@
   },
   {
    "id": "yt-gisafTmbVd8",
-   "type": "music",
+   "type": "video",
    "title": "Best of LindyHop & Charleston • 2012 ninjammerz max dax sarah alice thomas maeva william swing dance",
    "artist": "Jens Rahnfeld",
    "styles": [
@@ -56389,7 +56448,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "video",
+   "type": "music",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -59135,7 +59194,7 @@
   },
   {
    "id": "yt-H9E4Aq4K_p8",
-   "type": "video",
+   "type": "music",
    "title": "Early Savoy Lindy Hop",
    "artist": "Richard Powers",
    "styles": [
@@ -62782,6 +62841,25 @@
    "curated": false
   },
   {
+   "id": "yt-vKSuVSAEeN8",
+   "type": "tutorial",
+   "title": "CalBal Classic 2024 - Pure Balboa Classic Finals",
+   "artist": "California Balboa Classic",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 668,
+   "popularity": 57,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "vKSuVSAEeN8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-YEY4DZ840aE",
    "type": "video",
    "title": "Frankie Manning: El bailarín de Lindy Hop. De 1914 a 1955 (1/2) | La historia de Frankie Manning",
@@ -62818,25 +62896,6 @@
    "source": {
     "platform": "youtube",
     "id": "kMajL304c-Y"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-vKSuVSAEeN8",
-   "type": "tutorial",
-   "title": "CalBal Classic 2024 - Pure Balboa Classic Finals",
-   "artist": "California Balboa Classic",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 668,
-   "popularity": 56,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "vKSuVSAEeN8"
    },
    "curated": false
   },
@@ -64191,6 +64250,25 @@
    "curated": false
   },
   {
+   "id": "yt-W88qJHYqfYg",
+   "type": "tutorial",
+   "title": "Open Balboa Final – CRAZY Fast Footwork 🔥 | Camp Hollywood 2025 (SIDE VIEW)",
+   "artist": "Swing Dancing Phoenix",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 435,
+   "popularity": 52,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "W88qJHYqfYg"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-FOFAMOyGAsE",
    "type": "tutorial",
    "title": "Swing Dancing - Learn how to do a Lindy Hop Tuck Turn",
@@ -64226,25 +64304,6 @@
    "source": {
     "platform": "youtube",
     "id": "ZSSDrFlL0pM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-W88qJHYqfYg",
-   "type": "tutorial",
-   "title": "Open Balboa Final – CRAZY Fast Footwork 🔥 | Camp Hollywood 2025 (SIDE VIEW)",
-   "artist": "Swing Dancing Phoenix",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 435,
-   "popularity": 51,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "W88qJHYqfYg"
    },
    "curated": false
   },
@@ -64594,6 +64653,25 @@
    "curated": false
   },
   {
+   "id": "yt-b9fskVy5dYs",
+   "type": "video",
+   "title": "Jenn and Andreas drawing circles in pure Balboa",
+   "artist": "Jennifer Lee",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 54,
+   "popularity": 51,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "b9fskVy5dYs"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-zU8EjY2JfNM",
    "type": "video",
    "title": "The Big Apple at the Savoy, 1938",
@@ -64688,25 +64766,6 @@
    "source": {
     "platform": "youtube",
     "id": "RFc0mMBbrq4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-b9fskVy5dYs",
-   "type": "video",
-   "title": "Jenn and Andreas drawing circles in pure Balboa",
-   "artist": "Jennifer Lee",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2019,
-   "durationSec": 54,
-   "popularity": 50,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "b9fskVy5dYs"
    },
    "curated": false
   },
