@@ -1,6 +1,249 @@
 {
- "exportedAt": "2026-12-08T18:15:47.886Z",
+ "exportedAt": "2026-12-09T18:16:28.559Z",
  "items": [
+  {
+   "id": "yt-bjfM4Wrj9UI",
+   "type": "music",
+   "title": "Shim Sham",
+   "artist": "Peter Blaskowski",
+   "styles": [],
+   "bpm": null,
+   "year": 2006,
+   "durationSec": 149,
+   "popularity": 95,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "bjfM4Wrj9UI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-GXM4GKD7pFI",
+   "type": "music",
+   "title": "“Bye Bye Blackbird” Jazz Standard Cover by Robyn Adele Anderson",
+   "artist": "Robyn Adele Anderson",
+   "styles": [],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 171,
+   "popularity": 74,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "GXM4GKD7pFI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-vGP8GwkoTeQ",
+   "type": "video",
+   "title": "He lay there the WHOLE time 🤣😭🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 45,
+   "popularity": 67,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "vGP8GwkoTeQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-SW4wmXEYZZc",
+   "type": "video",
+   "title": "Can't Top the Lindy Hop! - the full video",
+   "artist": "Stuart Math",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 5619,
+   "popularity": 51,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "SW4wmXEYZZc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-pryxUW79euY",
+   "type": "video",
+   "title": "FRANKIE MANNING and EWA BURAK dancing at Herräng Dance Camp in 2005",
+   "artist": "Peter and Naomi",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 55,
+   "popularity": 48,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "pryxUW79euY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-VrhKlUZndJ0",
+   "type": "video",
+   "title": "Jitterbug basic step count (different ways to count)",
+   "artist": "Dancinjim11",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 107,
+   "popularity": 44,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "VrhKlUZndJ0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-VtGdScc-WC4",
+   "type": "video",
+   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Alyssa McKeever",
+   "artist": "Ben Morris",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 39,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "VtGdScc-WC4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-TEBmuqniNAE",
+   "type": "video",
+   "title": "St Louis Shag Gösterisi | Masterpiece Maslak | 29 Kasım 2025",
+   "artist": "Swing Planet",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 109,
+   "popularity": 34,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "TEBmuqniNAE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-SortW0SS5ss",
+   "type": "video",
+   "title": "Joey Sogluizzo and Jennifer Sogluizzo - 1st Place Strictly Shag - Open - The Open 2025",
+   "artist": "The OPEN World Swing Dance Championships",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 204,
+   "popularity": 31,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "SortW0SS5ss"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-lzoG1nYL0IU",
+   "type": "tutorial",
+   "title": "Wrapping It Up – Beginner Charleston Dance Routine with Ksenia Parkhatskaya | MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 28,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "lzoG1nYL0IU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0FBC2YydOWA",
+   "type": "tutorial",
+   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 96,
+   "popularity": 26,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "0FBC2YydOWA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt--dhZGs7juNU",
+   "type": "video",
+   "title": "Everybody Stomp – Intermediate 1920s Charleston Routine with Ksenia Parkhatskaya   MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 88,
+   "popularity": 23,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "-dhZGs7juNU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-RIrG07aMeBY",
+   "type": "video",
+   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 66,
+   "popularity": 23,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "RIrG07aMeBY"
+   },
+   "curated": false
+  },
   {
    "id": "yt-apUlu_Cqdg4",
    "type": "tutorial",
@@ -78,6 +321,23 @@
    "curated": false
   },
   {
+   "id": "yt-0_z5jz6YfKs",
+   "type": "music",
+   "title": "Storm In My Heart - 1970s Retro Swing Dance Vibes #shorts #short #viral",
+   "artist": "DanceTV-M8U",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 48,
+   "popularity": 66,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "0_z5jz6YfKs"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-9byQWiBFhdw",
    "type": "video",
    "title": "So much tension into the home stretch 😮 Part 3 #westcoastswing",
@@ -97,23 +357,6 @@
    "curated": false
   },
   {
-   "id": "yt-0_z5jz6YfKs",
-   "type": "music",
-   "title": "Storm In My Heart - 1970s Retro Swing Dance Vibes #shorts #short #viral",
-   "artist": "DanceTV-M8U",
-   "styles": [],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 48,
-   "popularity": 65,
-   "addedAt": "2026-12-07",
-   "source": {
-    "platform": "youtube",
-    "id": "0_z5jz6YfKs"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-tLOq5v8My2Y",
    "type": "video",
    "title": "The feeling when you hit the ending pose ✨❤️ #westcoastswing",
@@ -124,11 +367,30 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 58,
-   "popularity": 61,
+   "popularity": 63,
    "addedAt": "2026-12-07",
    "source": {
     "platform": "youtube",
     "id": "tLOq5v8My2Y"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-3LEe08JQk3Y",
+   "type": "video",
+   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Shayla Bouise",
+   "artist": "Ben Morris",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 55,
+   "popularity": 56,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "3LEe08JQk3Y"
    },
    "curated": false
   },
@@ -224,25 +486,6 @@
    "source": {
     "platform": "youtube",
     "id": "WI-NuLNw1-4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-3LEe08JQk3Y",
-   "type": "video",
-   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Shayla Bouise",
-   "artist": "Ben Morris",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 55,
-   "popularity": 40,
-   "addedAt": "2026-12-07",
-   "source": {
-    "platform": "youtube",
-    "id": "3LEe08JQk3Y"
    },
    "curated": false
   },
@@ -909,7 +1152,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 56,
-   "popularity": 48,
+   "popularity": 49,
    "addedAt": "2026-12-03",
    "source": {
     "platform": "youtube",
@@ -1653,7 +1896,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 385,
-   "popularity": 53,
+   "popularity": 54,
    "addedAt": "2026-11-29",
    "source": {
     "platform": "youtube",
@@ -1824,7 +2067,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 593,
-   "popularity": 37,
+   "popularity": 38,
    "addedAt": "2026-11-29",
    "source": {
     "platform": "youtube",
@@ -2355,7 +2598,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 256,
-   "popularity": 34,
+   "popularity": 35,
    "addedAt": "2026-11-27",
    "source": {
     "platform": "youtube",
@@ -3940,7 +4183,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 61,
-   "popularity": 56,
+   "popularity": 57,
    "addedAt": "2026-11-16",
    "source": {
     "platform": "youtube",
@@ -10718,7 +10961,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 59,
-   "popularity": 47,
+   "popularity": 49,
    "addedAt": "2026-10-11",
    "source": {
     "platform": "youtube",
@@ -30516,7 +30759,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 498,
-   "popularity": 38,
+   "popularity": 39,
    "addedAt": "2026-08-11",
    "source": {
     "platform": "youtube",
@@ -31142,6 +31385,25 @@
    "curated": false
   },
   {
+   "id": "yt-rGZGk2_YCFM",
+   "type": "video",
+   "title": "HRH 2026 -  Advanced Shag Mix & Match Finals COMPLETE CONTEST",
+   "artist": "Hot Rhythm Foundation",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 927,
+   "popularity": 41,
+   "addedAt": "2026-08-10",
+   "source": {
+    "platform": "youtube",
+    "id": "rGZGk2_YCFM"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-si3q1XwEZxg",
    "type": "video",
    "title": "Lindy Hoppers Paolo & Laurentina showcase Bye Bye Paris",
@@ -31157,25 +31419,6 @@
    "source": {
     "platform": "youtube",
     "id": "si3q1XwEZxg"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-rGZGk2_YCFM",
-   "type": "video",
-   "title": "HRH 2026 -  Advanced Shag Mix & Match Finals COMPLETE CONTEST",
-   "artist": "Hot Rhythm Foundation",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 927,
-   "popularity": 40,
-   "addedAt": "2026-08-10",
-   "source": {
-    "platform": "youtube",
-    "id": "rGZGk2_YCFM"
    },
    "curated": false
   },
@@ -33960,7 +34203,7 @@
   },
   {
    "id": "yt-YcK8zSxVxG4",
-   "type": "video",
+   "type": "music",
    "title": "See What Happens when a Boogie Woogie and West Coast Swing Dancer Improvise! Sondre & Ardena",
    "artist": "Sondre & Tanya",
    "styles": [
@@ -35164,7 +35407,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "music",
+   "type": "video",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -37146,6 +37389,25 @@
    "curated": false
   },
   {
+   "id": "yt-EPupCziC9bY",
+   "type": "video",
+   "title": "Whip – The Signature 8-Count Move of WCS",
+   "artist": "Thibault and Nicole Ramirez",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 369,
+   "popularity": 62,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "EPupCziC9bY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-MYt4eVULgDE",
    "type": "video",
    "title": "사교댄스 지루박 중급과정 차차차! / Jitterbug, Ballroom Dance, Social Dance / 지르박",
@@ -37294,25 +37556,6 @@
    "source": {
     "platform": "youtube",
     "id": "piuK3Dd5rHI"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-EPupCziC9bY",
-   "type": "video",
-   "title": "Whip – The Signature 8-Count Move of WCS",
-   "artist": "Thibault and Nicole Ramirez",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 369,
-   "popularity": 61,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "EPupCziC9bY"
    },
    "curated": false
   },
@@ -38318,6 +38561,25 @@
    "curated": false
   },
   {
+   "id": "yt-8HpVuRS1Xf0",
+   "type": "tutorial",
+   "title": "8 count footwork drills for beginner Lindy Hop - The Rhythm Lounge. dance Harrisburg, PA",
+   "artist": "The Rhythm Lounge (dot) Dance",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 71,
+   "popularity": 43,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "8HpVuRS1Xf0"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-ILdy0wzvFlI",
    "type": "video",
    "title": "St. Louis Shag Performance",
@@ -38333,25 +38595,6 @@
    "source": {
     "platform": "youtube",
     "id": "ILdy0wzvFlI"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-8HpVuRS1Xf0",
-   "type": "tutorial",
-   "title": "8 count footwork drills for beginner Lindy Hop - The Rhythm Lounge. dance Harrisburg, PA",
-   "artist": "The Rhythm Lounge (dot) Dance",
-   "styles": [
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 71,
-   "popularity": 42,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "8HpVuRS1Xf0"
    },
    "curated": false
   },
@@ -39185,7 +39428,7 @@
   },
   {
    "id": "yt-I8cgBHt0F0c",
-   "type": "music",
+   "type": "video",
    "title": "Country Swing Dance Performance at the Stagecoach Music Festival",
    "artist": "Country Dance X",
    "styles": [
@@ -42782,6 +43025,26 @@
    "curated": false
   },
   {
+   "id": "yt-nvmAUmxmgdQ",
+   "type": "video",
+   "title": "3rd Place: Ally & Guillaume - Advanced Draw Finals - ILHC 2026",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 106,
+   "popularity": 56,
+   "addedAt": "2026-07-31",
+   "source": {
+    "platform": "youtube",
+    "id": "nvmAUmxmgdQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-kPsdccj-VUU",
    "type": "video",
    "title": "Lindy Hop Showcase. Kids.",
@@ -42854,25 +43117,6 @@
    "source": {
     "platform": "youtube",
     "id": "4Pl7ECyeBrQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-nvmAUmxmgdQ",
-   "type": "video",
-   "title": "3rd Place: Ally & Guillaume - Advanced Draw Finals - ILHC 2026",
-   "artist": "The International Lindy Hop Championships",
-   "styles": [
-    "lindy"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 106,
-   "popularity": 47,
-   "addedAt": "2026-07-31",
-   "source": {
-    "platform": "youtube",
-    "id": "nvmAUmxmgdQ"
    },
    "curated": false
   },
@@ -55036,7 +55280,7 @@
   },
   {
    "id": "yt-alLi8i9BQK4",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2018 - Nils & Bianca",
    "artist": "RockThatSwing",
    "styles": [
@@ -55104,7 +55348,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "video",
+   "type": "music",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -55759,7 +56003,7 @@
   },
   {
    "id": "yt-xh8DrpJDrFg",
-   "type": "music",
+   "type": "video",
    "title": "Jordan Frisbee & Nicole Ramirez \"Man! I Feel Like A Woman!\" - Invitational Jack&Jill - Budafest 2023",
    "artist": "West Coast Swing",
    "styles": [
@@ -55920,7 +56164,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "video",
+   "type": "music",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -56426,6 +56670,27 @@
    "curated": false
   },
   {
+   "id": "yt-Q3ew4E_-8Ps",
+   "type": "video",
+   "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
+   "artist": "SwingStepTV",
+   "styles": [
+    "lindy",
+    "lindy8",
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2016,
+   "durationSec": 76,
+   "popularity": 85,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "Q3ew4E_-8Ps"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-dFtX8RlGRrw",
    "type": "music",
    "title": "RTSF 2016 - Lindy Hop Performance - Laura & Felipe",
@@ -56443,27 +56708,6 @@
    "source": {
     "platform": "youtube",
     "id": "dFtX8RlGRrw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Q3ew4E_-8Ps",
-   "type": "music",
-   "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
-   "artist": "SwingStepTV",
-   "styles": [
-    "lindy",
-    "lindy8",
-    "lindy6"
-   ],
-   "bpm": null,
-   "year": 2016,
-   "durationSec": 76,
-   "popularity": 84,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "Q3ew4E_-8Ps"
    },
    "curated": false
   },
@@ -56567,7 +56811,7 @@
   },
   {
    "id": "yt-VjAoG3fgjkc",
-   "type": "tutorial",
+   "type": "music",
    "title": "Lindy hop basic footwork",
    "artist": "Lindybeige",
    "styles": [
@@ -57167,7 +57411,7 @@
   },
   {
    "id": "yt-Xu6Y9cAQqIs",
-   "type": "video",
+   "type": "music",
    "title": "The Lindy-Hop-A-Thon Group Dance - BBC Strictly 2018",
    "artist": "BBC Strictly Come Dancing",
    "styles": [
@@ -57537,7 +57781,7 @@
   },
   {
    "id": "yt-7PBCS3v9B8M",
-   "type": "video",
+   "type": "music",
    "title": "Irina & Anthony - social lindy hop demo at Havelhop 2023",
    "artist": "Slava Bogatov",
    "styles": [
@@ -58165,7 +58409,7 @@
   },
   {
    "id": "yt-Clw_O6Aoi5Q",
-   "type": "music",
+   "type": "video",
    "title": "Intro to Swing - basic patterns in 8-count for Lindy hop",
    "artist": "Rhythm City Dance",
    "styles": [
@@ -59194,7 +59438,7 @@
   },
   {
    "id": "yt-H9E4Aq4K_p8",
-   "type": "music",
+   "type": "video",
    "title": "Early Savoy Lindy Hop",
    "artist": "Richard Powers",
    "styles": [
