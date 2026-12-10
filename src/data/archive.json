@@ -1,6 +1,177 @@
 {
- "exportedAt": "2026-12-09T18:16:28.559Z",
+ "exportedAt": "2026-12-10T18:17:05.626Z",
  "items": [
+  {
+   "id": "yt-54ZtUYB0dHs",
+   "type": "tutorial",
+   "title": "Beginning Level Carolina Shag Dance Lesson 1",
+   "artist": "Dickson's DanceTime",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 669,
+   "popularity": 72,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "54ZtUYB0dHs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-_GOdj9bCMHE",
+   "type": "video",
+   "title": "RTSF 2017 - Solo Charleston - Finals",
+   "artist": "RockThatSwing",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 425,
+   "popularity": 65,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "_GOdj9bCMHE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-tQyv3GWOdnY",
+   "type": "video",
+   "title": "Kick Through, & Charleston Turn, Basic Charleston - For Lindy Hop & Swing Dance",
+   "artist": "Laura Glaess",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 708,
+   "popularity": 62,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "tQyv3GWOdnY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-P3WY7BKYvxw",
+   "type": "video",
+   "title": "Can you name the pros we referenced? 🧐😉 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 57,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "P3WY7BKYvxw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-VljTFWRA5Jg",
+   "type": "tutorial",
+   "title": "Shag beginners+ - class 2 - tuck turn closed and open & untied sailor knot with turns",
+   "artist": "SwingStreet.nl",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 165,
+   "popularity": 46,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "VljTFWRA5Jg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-30n911rlX6A",
+   "type": "video",
+   "title": "Balboa at villar d'Arêne",
+   "artist": "VinnieKatSwing",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 45,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "30n911rlX6A"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-8maxCpOiUg0",
+   "type": "tutorial",
+   "title": "Collegiate Shag Practice 3| Solo Class| Cardio Workout| Free Class| Swing Dancing|Mary & Christoffer",
+   "artist": "Mary & Christoffer",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 854,
+   "popularity": 44,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "8maxCpOiUg0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0va2mWJ8NtQ",
+   "type": "video",
+   "title": "Yurina & Micah - Advanced Shuffle Finals - Great Lakes Balboa Escape 2026",
+   "artist": "Great Lakes Balboa Escape",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 124,
+   "popularity": 29,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "0va2mWJ8NtQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bU8xDVHZFkY",
+   "type": "video",
+   "title": "Pure Balboa Finals #balboa",
+   "artist": "Мария Пашинская",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 243,
+   "popularity": 22,
+   "addedAt": "2026-12-10",
+   "source": {
+    "platform": "youtube",
+    "id": "bU8xDVHZFkY"
+   },
+   "curated": false
+  },
   {
    "id": "yt-bjfM4Wrj9UI",
    "type": "music",
@@ -46,7 +217,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 45,
-   "popularity": 67,
+   "popularity": 68,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
@@ -141,11 +312,68 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 109,
-   "popularity": 34,
+   "popularity": 35,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
     "id": "TEBmuqniNAE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-lzoG1nYL0IU",
+   "type": "tutorial",
+   "title": "Wrapping It Up – Beginner Charleston Dance Routine with Ksenia Parkhatskaya | MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 34,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "lzoG1nYL0IU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0FBC2YydOWA",
+   "type": "tutorial",
+   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 96,
+   "popularity": 33,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "0FBC2YydOWA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt--dhZGs7juNU",
+   "type": "video",
+   "title": "Everybody Stomp – Intermediate 1920s Charleston Routine with Ksenia Parkhatskaya   MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 88,
+   "popularity": 33,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "-dhZGs7juNU"
    },
    "curated": false
   },
@@ -169,63 +397,6 @@
    "curated": false
   },
   {
-   "id": "yt-lzoG1nYL0IU",
-   "type": "tutorial",
-   "title": "Wrapping It Up – Beginner Charleston Dance Routine with Ksenia Parkhatskaya | MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 49,
-   "popularity": 28,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "lzoG1nYL0IU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0FBC2YydOWA",
-   "type": "tutorial",
-   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 96,
-   "popularity": 26,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "0FBC2YydOWA"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt--dhZGs7juNU",
-   "type": "video",
-   "title": "Everybody Stomp – Intermediate 1920s Charleston Routine with Ksenia Parkhatskaya   MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 88,
-   "popularity": 23,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "-dhZGs7juNU"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-RIrG07aMeBY",
    "type": "video",
    "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
@@ -236,7 +407,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 66,
-   "popularity": 23,
+   "popularity": 30,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
@@ -2446,7 +2617,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 58,
-   "popularity": 66,
+   "popularity": 68,
    "addedAt": "2026-11-27",
    "source": {
     "platform": "youtube",
@@ -2915,7 +3086,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 446,
-   "popularity": 35,
+   "popularity": 36,
    "addedAt": "2026-11-25",
    "source": {
     "platform": "youtube",
@@ -10830,7 +11001,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 199,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-10-12",
    "source": {
     "platform": "youtube",
@@ -29650,6 +29821,25 @@
    "curated": false
   },
   {
+   "id": "yt-N1s9p_kpj90",
+   "type": "video",
+   "title": "Collegiate Shag: Hopping Breaks, Shag Out Variation ",
+   "artist": "Renee Torres",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 293,
+   "popularity": 16,
+   "addedAt": "2026-08-14",
+   "source": {
+    "platform": "youtube",
+    "id": "N1s9p_kpj90"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Ws2NTMPmpZs",
    "type": "video",
    "title": "Collegiate Shag: Hesitation Kicks, Collegiate Kicks",
@@ -29665,25 +29855,6 @@
    "source": {
     "platform": "youtube",
     "id": "Ws2NTMPmpZs"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-N1s9p_kpj90",
-   "type": "video",
-   "title": "Collegiate Shag: Hopping Breaks, Shag Out Variation ",
-   "artist": "Renee Torres",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 293,
-   "popularity": 7,
-   "addedAt": "2026-08-14",
-   "source": {
-    "platform": "youtube",
-    "id": "N1s9p_kpj90"
    },
    "curated": false
   },
@@ -34203,7 +34374,7 @@
   },
   {
    "id": "yt-YcK8zSxVxG4",
-   "type": "music",
+   "type": "video",
    "title": "See What Happens when a Boogie Woogie and West Coast Swing Dancer Improvise! Sondre & Ardena",
    "artist": "Sondre & Tanya",
    "styles": [
@@ -39428,7 +39599,7 @@
   },
   {
    "id": "yt-I8cgBHt0F0c",
-   "type": "video",
+   "type": "music",
    "title": "Country Swing Dance Performance at the Stagecoach Music Festival",
    "artist": "Country Dance X",
    "styles": [
@@ -55255,7 +55426,7 @@
   },
   {
    "id": "yt-krlwzuCQvM4",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2020 Rock That Swing Ball (Saturday) – Rockabilly Jive / Boogie Woogie – Dietmar & Nellia",
    "artist": "RockThatSwing",
    "styles": [
@@ -55280,7 +55451,7 @@
   },
   {
    "id": "yt-alLi8i9BQK4",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2018 - Nils & Bianca",
    "artist": "RockThatSwing",
    "styles": [
@@ -55348,7 +55519,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "music",
+   "type": "video",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -56164,7 +56335,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "music",
+   "type": "video",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -56671,7 +56842,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "video",
+   "type": "music",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -56811,7 +56982,7 @@
   },
   {
    "id": "yt-VjAoG3fgjkc",
-   "type": "music",
+   "type": "tutorial",
    "title": "Lindy hop basic footwork",
    "artist": "Lindybeige",
    "styles": [
@@ -57411,7 +57582,7 @@
   },
   {
    "id": "yt-Xu6Y9cAQqIs",
-   "type": "music",
+   "type": "video",
    "title": "The Lindy-Hop-A-Thon Group Dance - BBC Strictly 2018",
    "artist": "BBC Strictly Come Dancing",
    "styles": [
@@ -57781,7 +57952,7 @@
   },
   {
    "id": "yt-7PBCS3v9B8M",
-   "type": "music",
+   "type": "video",
    "title": "Irina & Anthony - social lindy hop demo at Havelhop 2023",
    "artist": "Slava Bogatov",
    "styles": [
@@ -58409,7 +58580,7 @@
   },
   {
    "id": "yt-Clw_O6Aoi5Q",
-   "type": "video",
+   "type": "music",
    "title": "Intro to Swing - basic patterns in 8-count for Lindy hop",
    "artist": "Rhythm City Dance",
    "styles": [
@@ -59593,6 +59764,25 @@
    "curated": false
   },
   {
+   "id": "yt-qoynVAI_0kQ",
+   "type": "tutorial",
+   "title": "Basic Collegiate Shag Footwork",
+   "artist": "Key Town Swing",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 937,
+   "popularity": 69,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "qoynVAI_0kQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-e_tI30quxvQ",
    "type": "video",
    "title": "1st Place: Frida & Skye - Invitational Draw - ILHC 2023",
@@ -59769,25 +59959,6 @@
    "source": {
     "platform": "youtube",
     "id": "Ht9bMqTZkNA"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-qoynVAI_0kQ",
-   "type": "tutorial",
-   "title": "Basic Collegiate Shag Footwork",
-   "artist": "Key Town Swing",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2020,
-   "durationSec": 937,
-   "popularity": 68,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "qoynVAI_0kQ"
    },
    "curated": false
   },
@@ -64916,6 +65087,25 @@
    "curated": false
   },
   {
+   "id": "yt-eywYcGcpkJQ",
+   "type": "video",
+   "title": "Balboa Swing Dance Playlist | 160–169 BPM",
+   "artist": "Balboa Music Station",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 5649,
+   "popularity": 51,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "eywYcGcpkJQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-zU8EjY2JfNM",
    "type": "video",
    "title": "The Big Apple at the Savoy, 1938",
@@ -65200,25 +65390,6 @@
    "source": {
     "platform": "youtube",
     "id": "Ez6ul3ofl10"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-eywYcGcpkJQ",
-   "type": "video",
-   "title": "🎷 [160–169 BPM] Balboa Dance Music Playlist 💃🕺 | Smooth & Groovy Swing",
-   "artist": "Balboa Music Station",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 5649,
-   "popularity": 50,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "eywYcGcpkJQ"
    },
    "curated": false
   },
