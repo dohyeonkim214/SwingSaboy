@@ -1,6 +1,398 @@
 {
- "exportedAt": "2026-12-11T18:17:25.756Z",
+ "exportedAt": "2026-12-12T18:16:27.341Z",
  "items": [
+  {
+   "id": "yt-xphZkAiJve0",
+   "type": "music",
+   "title": "King Of Swing - Big Bad Voodoo Daddy",
+   "artist": "TheBigBadVoodooDaddy",
+   "styles": [],
+   "bpm": null,
+   "year": 2009,
+   "durationSec": 300,
+   "popularity": 93,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "xphZkAiJve0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bGiPJZ-wRb4",
+   "type": "music",
+   "title": "What is Swing? Swing Explained in 2 Minutes (Music Theory)",
+   "artist": "Dave Wave",
+   "styles": [],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 121,
+   "popularity": 90,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "bGiPJZ-wRb4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Ymt_cBfCjZM",
+   "type": "music",
+   "title": "Lovesong - The Cure (1940s Big Band Style Cover) feat. Emma Smith",
+   "artist": "PostmodernJukebox",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 241,
+   "popularity": 88,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "Ymt_cBfCjZM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-odsrdxGycR4",
+   "type": "music",
+   "title": "Michel Legrand and The London Big Band Orchestra Live in Paris",
+   "artist": "Legrandofficial",
+   "styles": [],
+   "bpm": null,
+   "year": 2011,
+   "durationSec": 315,
+   "popularity": 88,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "odsrdxGycR4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-JARfNkd7eoI",
+   "type": "music",
+   "title": "DK Island Swing / Jungle Hijinx (from Donkey Kong Country) One-Man Jazz Big Band",
+   "artist": "insaneintherainmusic",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 407,
+   "popularity": 85,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "JARfNkd7eoI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-FU1bGKk3lPI",
+   "type": "music",
+   "title": "Swing, Swing, Swing (from 1941) by John Williams | Arr. Jay Bocook & Will Rapp | Marching Band",
+   "artist": "Hal Leonard Marching Band",
+   "styles": [],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 162,
+   "popularity": 83,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "FU1bGKk3lPI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-vP3JP04Mgec",
+   "type": "music",
+   "title": "You Wouldn't Know - Portal Big Band Jazz Version ft. Benny Benack III (The 8-Bit Big Band)",
+   "artist": "The 8-Bit Big Band",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 239,
+   "popularity": 82,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "vP3JP04Mgec"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-wqgml2gYAE4",
+   "type": "music",
+   "title": "Spring Yard Zone - New Jack Swing Big Band Version (The 8-Bit Big Band)",
+   "artist": "The 8-Bit Big Band",
+   "styles": [],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 225,
+   "popularity": 82,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "wqgml2gYAE4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Nw9xhNKhaww",
+   "type": "music",
+   "title": "1987 — the beginning of the New Jack Swing era. Nothing sounded like this.",
+   "artist": "DJ DA VINCI",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 82,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "Nw9xhNKhaww"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-zcdSdpWjUDo",
+   "type": "music",
+   "title": "Super Mario Bros. - Big Band Jazz Cover - Mikey Votano ft. Eric Marienthal",
+   "artist": "Mikey Votano Big Band",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 179,
+   "popularity": 79,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "zcdSdpWjUDo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-BM4tx9NzH8A",
+   "type": "music",
+   "title": "5 CANCIONES DE JAZZ FAMOSAS QUE YA HAS ESCUCHADO ANTES PERO NO SABES EL NOMBRE.",
+   "artist": "El Noveno Triángulo XD",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 60,
+   "popularity": 75,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "BM4tx9NzH8A"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-SASEJmFVulU",
+   "type": "music",
+   "title": "Big Swing Face, arr. Rich Sigler– Score & Sound",
+   "artist": "Alfred Music Jazz",
+   "styles": [],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 262,
+   "popularity": 70,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "SASEJmFVulU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-1n5fZ1lGqWk",
+   "type": "music",
+   "title": "Uptown Swing! by Mark Taylor",
+   "artist": "Hal Leonard Jazz Ensemble",
+   "styles": [],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 160,
+   "popularity": 67,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "1n5fZ1lGqWk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Y4zeNujHjcY",
+   "type": "video",
+   "title": "Savoy Cup 2024 - Advanced Jazz Roots/Charleston Final with Swing Up Orchestra",
+   "artist": "Savoy Cup",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 553,
+   "popularity": 62,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "Y4zeNujHjcY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-IBMzNbn92Rs",
+   "type": "video",
+   "title": "Olivier Yoo & Martine Saetereng - 1st place Strictly Open Finals - Winter White 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 164,
+   "popularity": 62,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "IBMzNbn92Rs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-suzx0ZuUoOs",
+   "type": "tutorial",
+   "title": "🕺💃🏾Classy Swing to Classic Music 🎶  #dance   #improv #jazz #swing #wcs #ninasimone #fyp",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 46,
+   "popularity": 59,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "suzx0ZuUoOs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-JnrQYpdp80s",
+   "type": "video",
+   "title": "WORLD DANCE CHAMPIONSHIPS (PART 2) 🔥",
+   "artist": "Léo Lorenzo",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 55,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "JnrQYpdp80s"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-h6FDoPszlxo",
+   "type": "music",
+   "title": "Lindy Hop Performance | 1950s Rock And Roll Dance #nostalgia #rocknroll #shorts #viral #memorygroove",
+   "artist": "GUYMANITOR",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 51,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "h6FDoPszlxo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-lBis4zw_zpA",
+   "type": "video",
+   "title": "2026 National Shag Dance Championships - Saddie Honeycutt & Jackson McLaughlin - Junior - Friday",
+   "artist": "AshleyandTobitha Stewart",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 171,
+   "popularity": 45,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "lBis4zw_zpA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-8zkXrR-iVoc",
+   "type": "video",
+   "title": "Jacob & Olivia Dance Balboa",
+   "artist": "ATOMIC Ballroom",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 82,
+   "popularity": 44,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "8zkXrR-iVoc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-5AiBRsmGEas",
+   "type": "video",
+   "title": "6 Count Triple Steps vs 8 Count Triple Steps ",
+   "artist": "Lindy Jazz (Joo-Lee)",
+   "styles": [
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 191,
+   "popularity": 32,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "5AiBRsmGEas"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-wbK10ncm9Qo",
+   "type": "video",
+   "title": "Collegiate Shag Strictly Final - Ilyoung & Seona - BAL&HOP 2025",
+   "artist": "BAL&HOP",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 101,
+   "popularity": 29,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "wbK10ncm9Qo"
+   },
+   "curated": false
+  },
   {
    "id": "yt-XWHOSMEMCwo",
    "type": "video",
@@ -312,7 +704,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 45,
-   "popularity": 68,
+   "popularity": 69,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
@@ -416,6 +808,25 @@
    "curated": false
   },
   {
+   "id": "yt-0FBC2YydOWA",
+   "type": "tutorial",
+   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 96,
+   "popularity": 35,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "0FBC2YydOWA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-lzoG1nYL0IU",
    "type": "tutorial",
    "title": "Wrapping It Up – Beginner Charleston Dance Routine with Ksenia Parkhatskaya | MyCharleston",
@@ -431,25 +842,6 @@
    "source": {
     "platform": "youtube",
     "id": "lzoG1nYL0IU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0FBC2YydOWA",
-   "type": "tutorial",
-   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 96,
-   "popularity": 34,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "0FBC2YydOWA"
    },
    "curated": false
   },
@@ -473,6 +865,25 @@
    "curated": false
   },
   {
+   "id": "yt-RIrG07aMeBY",
+   "type": "video",
+   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 66,
+   "popularity": 33,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "RIrG07aMeBY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-SortW0SS5ss",
    "type": "video",
    "title": "Joey Sogluizzo and Jennifer Sogluizzo - 1st Place Strictly Shag - Open - The Open 2025",
@@ -488,25 +899,6 @@
    "source": {
     "platform": "youtube",
     "id": "SortW0SS5ss"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-RIrG07aMeBY",
-   "type": "video",
-   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 66,
-   "popularity": 31,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "RIrG07aMeBY"
    },
    "curated": false
   },
@@ -633,7 +1025,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 58,
-   "popularity": 63,
+   "popularity": 64,
    "addedAt": "2026-12-07",
    "source": {
     "platform": "youtube",
@@ -916,7 +1308,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 252,
-   "popularity": 47,
+   "popularity": 53,
    "addedAt": "2026-12-06",
    "source": {
     "platform": "youtube",
@@ -1043,7 +1435,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 54,
-   "popularity": 67,
+   "popularity": 68,
    "addedAt": "2026-12-05",
    "source": {
     "platform": "youtube",
@@ -2503,7 +2895,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 64,
-   "popularity": 48,
+   "popularity": 49,
    "addedAt": "2026-11-28",
    "source": {
     "platform": "youtube",
@@ -6515,7 +6907,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 193,
-   "popularity": 34,
+   "popularity": 36,
    "addedAt": "2026-11-03",
    "source": {
     "platform": "youtube",
@@ -7318,6 +7710,25 @@
    "curated": false
   },
   {
+   "id": "yt-2-q_7nSQGJQ",
+   "type": "video",
+   "title": "Partner Charleston #livemusic #swingdance #carolynsillscombo",
+   "artist": "Cannery Row Jump",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 135,
+   "popularity": 43,
+   "addedAt": "2026-10-30",
+   "source": {
+    "platform": "youtube",
+    "id": "2-q_7nSQGJQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-3MFmaLxpvBE",
    "type": "tutorial",
    "title": "Partner 20's Charleston (Rooted in After Seban) #lindyhop #classrecap #swingdance #charleston",
@@ -7333,25 +7744,6 @@
    "source": {
     "platform": "youtube",
     "id": "3MFmaLxpvBE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-2-q_7nSQGJQ",
-   "type": "video",
-   "title": "Partner Charleston #livemusic #swingdance #carolynsillscombo",
-   "artist": "Cannery Row Jump",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 135,
-   "popularity": 42,
-   "addedAt": "2026-10-30",
-   "source": {
-    "platform": "youtube",
-    "id": "2-q_7nSQGJQ"
    },
    "curated": false
   },
@@ -8752,7 +9144,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 172,
-   "popularity": 68,
+   "popularity": 69,
    "addedAt": "2026-10-23",
    "source": {
     "platform": "youtube",
@@ -9485,7 +9877,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 152,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-10-18",
    "source": {
     "platform": "youtube",
@@ -11522,7 +11914,7 @@
    "bpm": null,
    "year": 2021,
    "durationSec": 111,
-   "popularity": 67,
+   "popularity": 68,
    "addedAt": "2026-10-09",
    "source": {
     "platform": "youtube",
@@ -17271,7 +17663,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 208,
-   "popularity": 75,
+   "popularity": 76,
    "addedAt": "2026-09-18",
    "source": {
     "platform": "youtube",
@@ -29233,7 +29625,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "music",
+   "type": "video",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -33257,7 +33649,7 @@
    "bpm": null,
    "year": 2023,
    "durationSec": 160,
-   "popularity": 75,
+   "popularity": 76,
    "addedAt": "2026-08-07",
    "source": {
     "platform": "youtube",
@@ -33697,7 +34089,7 @@
   },
   {
    "id": "yt-PsGh3cHHqZs",
-   "type": "video",
+   "type": "music",
    "title": "More than 270 Millions of Views across platforms 😱 Aye Macarena !",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -34755,7 +35147,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "video",
+   "type": "music",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -39165,7 +39557,7 @@
   },
   {
    "id": "yt-soBV5RboKFs",
-   "type": "video",
+   "type": "music",
    "title": "Phoenix Swing 2010 champion J&J winners Jordan Frisbee and Jessica Cox",
    "artist": "thumbsupvideo1",
    "styles": [
@@ -39460,7 +39852,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "tutorial",
+   "type": "music",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -39475,6 +39867,26 @@
    "source": {
     "platform": "youtube",
     "id": "HYVE4SHDZNw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-kI3KpdD2X0U",
+   "type": "music",
+   "title": "1ST PLACE - Keerigan & Mia - Wild Wild Westie 2025",
+   "artist": "Keerigan Rudd",
+   "styles": [
+    "jitterbug",
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 123,
+   "popularity": 84,
+   "addedAt": "2026-08-03",
+   "source": {
+    "platform": "youtube",
+    "id": "kI3KpdD2X0U"
    },
    "curated": false
   },
@@ -39515,26 +39927,6 @@
    "source": {
     "platform": "youtube",
     "id": "jkI-b5qrgis"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-kI3KpdD2X0U",
-   "type": "video",
-   "title": "1ST PLACE - Keerigan & Mia - Wild Wild Westie 2025",
-   "artist": "Keerigan Rudd",
-   "styles": [
-    "jitterbug",
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 123,
-   "popularity": 83,
-   "addedAt": "2026-08-03",
-   "source": {
-    "platform": "youtube",
-    "id": "kI3KpdD2X0U"
    },
    "curated": false
   },
@@ -39674,7 +40066,7 @@
   },
   {
    "id": "yt-slWpbHrOxow",
-   "type": "music",
+   "type": "video",
    "title": "Swing | Awitin Mo At Isasayaw Ko",
    "artist": "De Guzman Ignacio III P.",
    "styles": [
@@ -40103,7 +40495,7 @@
   {
    "id": "yt-jfwwdVwPiJA",
    "type": "tutorial",
-   "title": "Swing Dance Fundamentals for Complete Beginners",
+   "title": "How to Swing Dance (Even If You Have Two Left Feet!)",
    "artist": "Country Dance X",
    "styles": [
     "jitterbug"
@@ -54667,7 +55059,7 @@
   },
   {
    "id": "yt-rb7rp9FhD64",
-   "type": "video",
+   "type": "music",
    "title": "The way the crowd went oooOOOH 😆 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -55590,7 +55982,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -55614,7 +56006,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "video",
+   "type": "music",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -55704,7 +56096,7 @@
   },
   {
    "id": "yt-mw2QbbD5rc8",
-   "type": "video",
+   "type": "music",
    "title": "🧊🧊👶 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -55790,7 +56182,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "video",
+   "type": "music",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -56937,7 +57329,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "music",
+   "type": "video",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -62880,6 +63272,25 @@
    "curated": false
   },
   {
+   "id": "yt-0TOBqXugSmg",
+   "type": "video",
+   "title": "2026 Junior II Champions - Ava Farlow & Billy West",
+   "artist": "Stages Video Productions",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 188,
+   "popularity": 59,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "0TOBqXugSmg"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-VWNQpsC4tvE",
    "type": "video",
    "title": "2nd Place: Frida & Remy - Invitational Draw - ILHC 2024",
@@ -63985,25 +64396,6 @@
    "source": {
     "platform": "youtube",
     "id": "G9SphIfkXEQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0TOBqXugSmg",
-   "type": "video",
-   "title": "2026 Junior II Champions - Ava Farlow & Billy West",
-   "artist": "Stages Video Productions",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 188,
-   "popularity": 55,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "0TOBqXugSmg"
    },
    "curated": false
   },
