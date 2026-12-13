@@ -1,6 +1,158 @@
 {
- "exportedAt": "2026-12-12T18:16:27.341Z",
+ "exportedAt": "2026-12-13T18:16:24.138Z",
  "items": [
+  {
+   "id": "yt-4ajtCKLTOiM",
+   "type": "video",
+   "title": "James P. Johnson - Charleston (1923)",
+   "artist": "Nathaniel Jordon",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2013,
+   "durationSec": 109,
+   "popularity": 77,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "4ajtCKLTOiM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-tnzivRwApPA",
+   "type": "video",
+   "title": "💥10 Ways to Transform One Charleston Step #solojazzdance #dancevideo  #secretsofsolo",
+   "artist": "Secrets of Solo",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 57,
+   "popularity": 67,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "tnzivRwApPA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-TYAD2UlTsFc",
+   "type": "video",
+   "title": "🏆1st place at the the world championships 🏆 #dance #wcs #improv #dancelife #fyp  #dancing #viral",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 64,
+   "popularity": 66,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "TYAD2UlTsFc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-kZSg8GmFJuQ",
+   "type": "video",
+   "title": "Slow and groovy 💙 # #dance #wcs #improv #groove #soulful",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 62,
+   "popularity": 54,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "kZSg8GmFJuQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-BhcnaHVfasI",
+   "type": "video",
+   "title": "Euro Bal Cup 2026 : Kat & Vinnie",
+   "artist": "VinnieKatSwing",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 65,
+   "popularity": 47,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "BhcnaHVfasI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-WdIfzEzU3_g",
+   "type": "tutorial",
+   "title": "Beginner Solo Jazz Routine / Choreography #dance #solojazz #lindyhop",
+   "artist": "DianaRoseF",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 63,
+   "popularity": 46,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "WdIfzEzU3_g"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-9Tnfxj9nLeY",
+   "type": "video",
+   "title": "Irene Ragusini - All-Star Solo Jazz & Charleston Finals - ILHC 2021",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 101,
+   "popularity": 44,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "9Tnfxj9nLeY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-eyctbcBnap8",
+   "type": "video",
+   "title": "When Dance Becomes Pure Emotion ❤️ | Torri & Chris – West Coast Swing",
+   "artist": "Maxime and Torri Zzaoui",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 211,
+   "popularity": 34,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "eyctbcBnap8"
+   },
+   "curated": false
+  },
   {
    "id": "yt-xphZkAiJve0",
    "type": "music",
@@ -223,6 +375,44 @@
    "curated": false
   },
   {
+   "id": "yt-IBMzNbn92Rs",
+   "type": "video",
+   "title": "Olivier Yoo & Martine Saetereng - 1st place Strictly Open Finals - Winter White 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 164,
+   "popularity": 64,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "IBMzNbn92Rs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-h6FDoPszlxo",
+   "type": "music",
+   "title": "Lindy Hop Performance | 1950s Rock And Roll Dance #nostalgia #rocknroll #shorts #viral #memorygroove",
+   "artist": "GUYMANITOR",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 63,
+   "addedAt": "2026-12-12",
+   "source": {
+    "platform": "youtube",
+    "id": "h6FDoPszlxo"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Y4zeNujHjcY",
    "type": "video",
    "title": "Savoy Cup 2024 - Advanced Jazz Roots/Charleston Final with Swing Up Orchestra",
@@ -238,25 +428,6 @@
    "source": {
     "platform": "youtube",
     "id": "Y4zeNujHjcY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-IBMzNbn92Rs",
-   "type": "video",
-   "title": "Olivier Yoo & Martine Saetereng - 1st place Strictly Open Finals - Winter White 2026",
-   "artist": "West Coast Swing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 164,
-   "popularity": 62,
-   "addedAt": "2026-12-12",
-   "source": {
-    "platform": "youtube",
-    "id": "IBMzNbn92Rs"
    },
    "curated": false
   },
@@ -295,25 +466,6 @@
    "source": {
     "platform": "youtube",
     "id": "JnrQYpdp80s"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-h6FDoPszlxo",
-   "type": "music",
-   "title": "Lindy Hop Performance | 1950s Rock And Roll Dance #nostalgia #rocknroll #shorts #viral #memorygroove",
-   "artist": "GUYMANITOR",
-   "styles": [
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 50,
-   "popularity": 51,
-   "addedAt": "2026-12-12",
-   "source": {
-    "platform": "youtube",
-    "id": "h6FDoPszlxo"
    },
    "curated": false
   },
@@ -704,7 +856,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 45,
-   "popularity": 69,
+   "popularity": 70,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
@@ -1772,7 +1924,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 115,
-   "popularity": 59,
+   "popularity": 60,
    "addedAt": "2026-12-03",
    "source": {
     "platform": "youtube",
@@ -1922,7 +2074,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 79,
+   "popularity": 80,
    "addedAt": "2026-12-02",
    "source": {
     "platform": "youtube",
@@ -1991,7 +2143,8 @@
    "title": "Invitational Solo Jazz - ILHC 2024",
    "artist": "The International Lindy Hop Championships",
    "styles": [
-    "lindy8"
+    "lindy8",
+    "charleston"
    ],
    "bpm": null,
    "year": 2024,
@@ -2639,6 +2792,25 @@
    "curated": false
   },
   {
+   "id": "yt-5Vnwj8fb0Fs",
+   "type": "video",
+   "title": "The Battle Korea 2026 Balboa Open Prelims #balboa #swingdance",
+   "artist": "봉재즈",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 44,
+   "addedAt": "2026-11-29",
+   "source": {
+    "platform": "youtube",
+    "id": "5Vnwj8fb0Fs"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-o08z5bW0Mj8",
    "type": "tutorial",
    "title": "Partner Charleston - 3. The Side By Side Basics",
@@ -2654,25 +2826,6 @@
    "source": {
     "platform": "youtube",
     "id": "o08z5bW0Mj8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-5Vnwj8fb0Fs",
-   "type": "video",
-   "title": "The Battle Korea 2026 Balboa Open Prelims #balboa #swingdance",
-   "artist": "봉재즈",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 56,
-   "popularity": 41,
-   "addedAt": "2026-11-29",
-   "source": {
-    "platform": "youtube",
-    "id": "5Vnwj8fb0Fs"
    },
    "curated": false
   },
@@ -2942,6 +3095,25 @@
    "curated": false
   },
   {
+   "id": "yt-keaPXEtrrbM",
+   "type": "video",
+   "title": "Kadie & Andrew - Advanced Shuffle Finals - Great Lakes Balboa Escape 2026",
+   "artist": "Great Lakes Balboa Escape",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 122,
+   "popularity": 32,
+   "addedAt": "2026-11-28",
+   "source": {
+    "platform": "youtube",
+    "id": "keaPXEtrrbM"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-rGZrLh4B2xE",
    "type": "tutorial",
    "title": "Level A Class Recap #4 - Beginning 6-Count Lindy Hop - 1/27/26",
@@ -2995,25 +3167,6 @@
    "source": {
     "platform": "youtube",
     "id": "HMLEeDSWnf8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-keaPXEtrrbM",
-   "type": "video",
-   "title": "Kadie & Andrew - Advanced Shuffle Finals - Great Lakes Balboa Escape 2026",
-   "artist": "Great Lakes Balboa Escape",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 122,
-   "popularity": 31,
-   "addedAt": "2026-11-28",
-   "source": {
-    "platform": "youtube",
-    "id": "keaPXEtrrbM"
    },
    "curated": false
   },
@@ -3075,6 +3228,25 @@
    "curated": false
   },
   {
+   "id": "yt-vI_lR3nuDD4",
+   "type": "video",
+   "title": "Let's gooo 🔥🔥🔥 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 69,
+   "addedAt": "2026-11-27",
+   "source": {
+    "platform": "youtube",
+    "id": "vI_lR3nuDD4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-mggROOhzUtM",
    "type": "video",
    "title": "Comment danser le SWING en solo tout SIMPLEMENT",
@@ -3090,25 +3262,6 @@
    "source": {
     "platform": "youtube",
     "id": "mggROOhzUtM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-vI_lR3nuDD4",
-   "type": "video",
-   "title": "Let's gooo 🔥🔥🔥 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 58,
-   "popularity": 68,
-   "addedAt": "2026-11-27",
-   "source": {
-    "platform": "youtube",
-    "id": "vI_lR3nuDD4"
    },
    "curated": false
   },
@@ -3137,7 +3290,8 @@
    "title": "Exploring Tandem Charleston Variations! #스윙댄스 #dance #lindyhop #린디합 #jazz #swingdnace",
    "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
    "styles": [
-    "charleston"
+    "charleston",
+    "lindy8"
    ],
    "bpm": null,
    "year": 2025,
@@ -3592,7 +3746,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 191,
-   "popularity": 32,
+   "popularity": 33,
    "addedAt": "2026-11-25",
    "source": {
     "platform": "youtube",
@@ -6197,6 +6351,23 @@
    "curated": false
   },
   {
+   "id": "yt-Pq2WazBDqNI",
+   "type": "music",
+   "title": "April And June Swing jazz from 1940s AI Art",
+   "artist": "Riff Raff Jazz Club",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 216,
+   "popularity": 73,
+   "addedAt": "2026-11-06",
+   "source": {
+    "platform": "youtube",
+    "id": "Pq2WazBDqNI"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bWOauEtsLdk",
    "type": "music",
    "title": "Jazz swing bass backing track | Only jazz drums | 150 Bpm",
@@ -6210,23 +6381,6 @@
    "source": {
     "platform": "youtube",
     "id": "bWOauEtsLdk"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Pq2WazBDqNI",
-   "type": "music",
-   "title": "April And June Swing jazz from 1940s AI Art",
-   "artist": "Riff Raff Jazz Club",
-   "styles": [],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 216,
-   "popularity": 72,
-   "addedAt": "2026-11-06",
-   "source": {
-    "platform": "youtube",
-    "id": "Pq2WazBDqNI"
    },
    "curated": false
   },
@@ -8505,7 +8659,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 355,
-   "popularity": 39,
+   "popularity": 40,
    "addedAt": "2026-10-26",
    "source": {
     "platform": "youtube",
@@ -10403,7 +10557,7 @@
    "bpm": null,
    "year": 2024,
    "durationSec": 132,
-   "popularity": 72,
+   "popularity": 73,
    "addedAt": "2026-10-15",
    "source": {
     "platform": "youtube",
@@ -12770,7 +12924,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 274,
-   "popularity": 61,
+   "popularity": 62,
    "addedAt": "2026-10-07",
    "source": {
     "platform": "youtube",
@@ -15643,7 +15797,7 @@
    "bpm": null,
    "year": 2019,
    "durationSec": 141,
-   "popularity": 70,
+   "popularity": 71,
    "addedAt": "2026-09-26",
    "source": {
     "platform": "youtube",
@@ -29125,7 +29279,7 @@
    "bpm": null,
    "year": 2020,
    "durationSec": 285,
-   "popularity": 73,
+   "popularity": 74,
    "addedAt": "2026-08-16",
    "source": {
     "platform": "youtube",
@@ -31350,6 +31504,25 @@
    "curated": false
   },
   {
+   "id": "yt-RKHh9Zo_32U",
+   "type": "tutorial",
+   "title": "Collegiate Shag | Steve & Chanzie – Lesson 1 \"The Comet\"",
+   "artist": "Summer Jamboree Dance Academy",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 180,
+   "popularity": 41,
+   "addedAt": "2026-08-11",
+   "source": {
+    "platform": "youtube",
+    "id": "RKHh9Zo_32U"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-4-HugxP-rDc",
    "type": "tutorial",
    "title": "Collegiate Shag | Steve & Chanzie – Lesson 1 \"Double Kick Basics and Hitches\"",
@@ -31365,25 +31538,6 @@
    "source": {
     "platform": "youtube",
     "id": "4-HugxP-rDc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-RKHh9Zo_32U",
-   "type": "tutorial",
-   "title": "Collegiate Shag | Steve & Chanzie – Lesson 1 \"The Comet\"",
-   "artist": "Summer Jamboree Dance Academy",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 180,
-   "popularity": 40,
-   "addedAt": "2026-08-11",
-   "source": {
-    "platform": "youtube",
-    "id": "RKHh9Zo_32U"
    },
    "curated": false
   },
@@ -34953,7 +35107,7 @@
   },
   {
    "id": "yt-jB6pd-kTbGo",
-   "type": "video",
+   "type": "music",
    "title": "She KNEW this song 🤩 #improv #westcoastswing with Tren Veal",
    "artist": "Ken & Bryn",
    "styles": [
@@ -36065,7 +36219,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "music",
+   "type": "video",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -38738,7 +38892,7 @@
    "bpm": null,
    "year": 2022,
    "durationSec": 180,
-   "popularity": 51,
+   "popularity": 52,
    "addedAt": "2026-08-05",
    "source": {
     "platform": "youtube",
@@ -39557,7 +39711,7 @@
   },
   {
    "id": "yt-soBV5RboKFs",
-   "type": "music",
+   "type": "video",
    "title": "Phoenix Swing 2010 champion J&J winners Jordan Frisbee and Jessica Cox",
    "artist": "thumbsupvideo1",
    "styles": [
@@ -39872,7 +40026,7 @@
   },
   {
    "id": "yt-kI3KpdD2X0U",
-   "type": "music",
+   "type": "video",
    "title": "1ST PLACE - Keerigan & Mia - Wild Wild Westie 2025",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -40066,7 +40220,7 @@
   },
   {
    "id": "yt-slWpbHrOxow",
-   "type": "video",
+   "type": "music",
    "title": "Swing | Awitin Mo At Isasayaw Ko",
    "artist": "De Guzman Ignacio III P.",
    "styles": [
@@ -45625,6 +45779,25 @@
    "curated": false
   },
   {
+   "id": "yt-pLpAt1Iku2Q",
+   "type": "video",
+   "title": "Learn the Carolina Shag: Basic Steps & Feel the Rhythm!",
+   "artist": "Swing Dancing Phoenix",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 107,
+   "popularity": 55,
+   "addedAt": "2026-07-26",
+   "source": {
+    "platform": "youtube",
+    "id": "pLpAt1Iku2Q"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-fm8NPbE0Zak",
    "type": "video",
    "title": "Cassie Mae + Issac Lopez - Collegiate Shag Fever",
@@ -45640,25 +45813,6 @@
    "source": {
     "platform": "youtube",
     "id": "fm8NPbE0Zak"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-pLpAt1Iku2Q",
-   "type": "video",
-   "title": "Learn the Carolina Shag: Basic Steps & Feel the Rhythm!",
-   "artist": "Swing Dancing Phoenix",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 107,
-   "popularity": 52,
-   "addedAt": "2026-07-26",
-   "source": {
-    "platform": "youtube",
-    "id": "pLpAt1Iku2Q"
    },
    "curated": false
   },
@@ -54582,7 +54736,7 @@
    "bpm": null,
    "year": 2021,
    "durationSec": 747,
-   "popularity": 68,
+   "popularity": 69,
    "addedAt": "2026-07-06",
    "source": {
     "platform": "youtube",
@@ -55059,7 +55213,7 @@
   },
   {
    "id": "yt-rb7rp9FhD64",
-   "type": "music",
+   "type": "video",
    "title": "The way the crowd went oooOOOH 😆 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -56006,7 +56160,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "music",
+   "type": "video",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -57329,7 +57483,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "video",
+   "type": "music",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -60270,6 +60424,25 @@
    "curated": false
   },
   {
+   "id": "yt-_ogVjMvKF3E",
+   "type": "tutorial",
+   "title": "CalBal Classic 2024 - Open Classic Finals - Blake & Alice",
+   "artist": "California Balboa Classic",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 125,
+   "popularity": 69,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "_ogVjMvKF3E"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-e_tI30quxvQ",
    "type": "video",
    "title": "1st Place: Frida & Skye - Invitational Draw - ILHC 2023",
@@ -60546,25 +60719,6 @@
    "source": {
     "platform": "youtube",
     "id": "BU2yiG1FYlM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-_ogVjMvKF3E",
-   "type": "tutorial",
-   "title": "CalBal Classic 2024 - Open Classic Finals - Blake & Alice",
-   "artist": "California Balboa Classic",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 125,
-   "popularity": 68,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "_ogVjMvKF3E"
    },
    "curated": false
   },
@@ -62551,6 +62705,25 @@
    "curated": false
   },
   {
+   "id": "yt-dUarTZW1s9M",
+   "type": "tutorial",
+   "title": "Collegiate Shag | Steve & Chanzie – Lesson 1 \"Basic Footowork\"",
+   "artist": "Summer Jamboree Dance Academy",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 775,
+   "popularity": 61,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "dUarTZW1s9M"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-p_qBJRU3SKg",
    "type": "video",
    "title": "Spicy Airplane Charleston Transitions - Lindi Hop & Swing Dance #shorts #lindyhop",
@@ -62816,25 +62989,6 @@
    "source": {
     "platform": "youtube",
     "id": "3GQIbyG_kBk"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-dUarTZW1s9M",
-   "type": "tutorial",
-   "title": "Collegiate Shag | Steve & Chanzie – Lesson 1 \"Basic Footowork\"",
-   "artist": "Summer Jamboree Dance Academy",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 775,
-   "popularity": 60,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "dUarTZW1s9M"
    },
    "curated": false
   },
@@ -64900,6 +65054,25 @@
    "curated": false
   },
   {
+   "id": "yt-QKH6vZhj2As",
+   "type": "tutorial",
+   "title": "Pure Bal Footwork | Balboa recap with Martynas",
+   "artist": "Martynas Stonys",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 235,
+   "popularity": 53,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "QKH6vZhj2As"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bpoASH6KcB0",
    "type": "video",
    "title": "Boulder Swing Dance Savoy Style Lindy Hop Week 1",
@@ -64955,25 +65128,6 @@
    "source": {
     "platform": "youtube",
     "id": "SEQN_jxFdQM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-QKH6vZhj2As",
-   "type": "tutorial",
-   "title": "Pure Bal Footwork | Balboa recap with Martynas",
-   "artist": "Martynas Stonys",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2021,
-   "durationSec": 235,
-   "popularity": 52,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "QKH6vZhj2As"
    },
    "curated": false
   },
