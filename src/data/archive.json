@@ -1,6 +1,97 @@
 {
- "exportedAt": "2026-12-13T18:16:24.138Z",
+ "exportedAt": "2026-12-14T18:16:46.821Z",
  "items": [
+  {
+   "id": "yt-TcewiJGWFLo",
+   "type": "music",
+   "title": "Autumn Leaves - Jazz guitar instrumental",
+   "artist": "Eddie Lastra",
+   "styles": [],
+   "bpm": null,
+   "year": 2013,
+   "durationSec": 247,
+   "popularity": 94,
+   "addedAt": "2026-12-14",
+   "source": {
+    "platform": "youtube",
+    "id": "TcewiJGWFLo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-dWVLjLbuCLk",
+   "type": "video",
+   "title": "Champion Final / UK WCS Champs 2026",
+   "artist": "UK WCS Championships",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 2238,
+   "popularity": 64,
+   "addedAt": "2026-12-14",
+   "source": {
+    "platform": "youtube",
+    "id": "dWVLjLbuCLk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bVmBVSu7_dk",
+   "type": "music",
+   "title": "Slow Lindy Hop Music – \"The Letter\" (Swing Time, 120 BPM) | Styles United",
+   "artist": "Styles United Records",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 202,
+   "popularity": 25,
+   "addedAt": "2026-12-14",
+   "source": {
+    "platform": "youtube",
+    "id": "bVmBVSu7_dk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-xezIleZ9ReQ",
+   "type": "video",
+   "title": "LET'S LINDY HOP! ⚡ Fast Swing Dance Music | Savoy Bounce & Upbeat Vintage Jive",
+   "artist": "melody1950s",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 3678,
+   "popularity": 23,
+   "addedAt": "2026-12-14",
+   "source": {
+    "platform": "youtube",
+    "id": "xezIleZ9ReQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-qJTws0z197E",
+   "type": "video",
+   "title": "The Walkin’ Blues - Charleston dance routine - MyCharleston Lewes",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 136,
+   "popularity": 16,
+   "addedAt": "2026-12-14",
+   "source": {
+    "platform": "youtube",
+    "id": "qJTws0z197E"
+   },
+   "curated": false
+  },
   {
    "id": "yt-4ajtCKLTOiM",
    "type": "video",
@@ -78,6 +169,25 @@
    "curated": false
   },
   {
+   "id": "yt-eyctbcBnap8",
+   "type": "video",
+   "title": "When Dance Becomes Pure Emotion ❤️ | Torri & Chris – West Coast Swing",
+   "artist": "Maxime and Torri Zzaoui",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 211,
+   "popularity": 53,
+   "addedAt": "2026-12-13",
+   "source": {
+    "platform": "youtube",
+    "id": "eyctbcBnap8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-BhcnaHVfasI",
    "type": "video",
    "title": "Euro Bal Cup 2026 : Kat & Vinnie",
@@ -131,25 +241,6 @@
    "source": {
     "platform": "youtube",
     "id": "9Tnfxj9nLeY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-eyctbcBnap8",
-   "type": "video",
-   "title": "When Dance Becomes Pure Emotion ❤️ | Torri & Chris – West Coast Swing",
-   "artist": "Maxime and Torri Zzaoui",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 211,
-   "popularity": 34,
-   "addedAt": "2026-12-13",
-   "source": {
-    "platform": "youtube",
-    "id": "eyctbcBnap8"
    },
    "curated": false
   },
@@ -499,7 +590,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 82,
-   "popularity": 44,
+   "popularity": 45,
    "addedAt": "2026-12-12",
    "source": {
     "platform": "youtube",
@@ -1084,7 +1175,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 986,
-   "popularity": 45,
+   "popularity": 46,
    "addedAt": "2026-12-08",
    "source": {
     "platform": "youtube",
@@ -1831,7 +1922,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 72,
+   "popularity": 73,
    "addedAt": "2026-12-03",
    "source": {
     "platform": "youtube",
@@ -1886,7 +1977,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 234,
-   "popularity": 63,
+   "popularity": 64,
    "addedAt": "2026-12-03",
    "source": {
     "platform": "youtube",
@@ -1919,7 +2010,8 @@
    "title": "West Coast Swing Beginner week 1 - The Rhythm Lounge",
    "artist": "The Rhythm Lounge (dot) Dance",
    "styles": [
-    "wcs"
+    "wcs",
+    "lindy6"
    ],
    "bpm": null,
    "year": 2025,
@@ -3727,7 +3819,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 446,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-11-25",
    "source": {
     "platform": "youtube",
@@ -14025,7 +14117,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 614,
-   "popularity": 39,
+   "popularity": 40,
    "addedAt": "2026-10-03",
    "source": {
     "platform": "youtube",
@@ -17726,7 +17818,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 137,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-09-19",
    "source": {
     "platform": "youtube",
@@ -21149,7 +21241,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 187,
-   "popularity": 74,
+   "popularity": 75,
    "addedAt": "2026-09-11",
    "source": {
     "platform": "youtube",
@@ -21396,7 +21488,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 163,
-   "popularity": 37,
+   "popularity": 38,
    "addedAt": "2026-09-11",
    "source": {
     "platform": "youtube",
@@ -22902,6 +22994,26 @@
    "curated": false
   },
   {
+   "id": "yt-f18WL4kuSTA",
+   "type": "video",
+   "title": "Open Balboa Final - Camp Hollywood 2026",
+   "artist": "camphollywood",
+   "styles": [
+    "jitterbug",
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 605,
+   "popularity": 55,
+   "addedAt": "2026-09-08",
+   "source": {
+    "platform": "youtube",
+    "id": "f18WL4kuSTA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-fsasq_4vHd0",
    "type": "music",
    "title": "Swing Jazz Classics from the 1930s 1940s 🎷 Timeless Big Band Hits for a Vintage Night of Nostalgia",
@@ -22915,26 +23027,6 @@
    "source": {
     "platform": "youtube",
     "id": "fsasq_4vHd0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-f18WL4kuSTA",
-   "type": "video",
-   "title": "Open Balboa Final - Camp Hollywood 2026",
-   "artist": "camphollywood",
-   "styles": [
-    "jitterbug",
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 605,
-   "popularity": 54,
-   "addedAt": "2026-09-08",
-   "source": {
-    "platform": "youtube",
-    "id": "f18WL4kuSTA"
    },
    "curated": false
   },
@@ -26455,7 +26547,7 @@
    "bpm": null,
    "year": 2021,
    "durationSec": 433,
-   "popularity": 67,
+   "popularity": 68,
    "addedAt": "2026-08-30",
    "source": {
     "platform": "youtube",
@@ -29779,7 +29871,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "video",
+   "type": "music",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -35107,7 +35199,7 @@
   },
   {
    "id": "yt-jB6pd-kTbGo",
-   "type": "music",
+   "type": "video",
    "title": "She KNEW this song 🤩 #improv #westcoastswing with Tren Veal",
    "artist": "Ken & Bryn",
    "styles": [
@@ -35301,7 +35393,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -36219,7 +36311,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "video",
+   "type": "music",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -36519,6 +36611,25 @@
    "curated": false
   },
   {
+   "id": "yt-xPmAhPeMRMU",
+   "type": "video",
+   "title": "John Lindo & Alyssa McKeever  - Champions Strictly - Summer Hummer 2025 \"GREASE\" - FULL STORY",
+   "artist": "Sean & Alyssa McKeever",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 298,
+   "popularity": 81,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "xPmAhPeMRMU"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-L--9LSCG6QQ",
    "type": "video",
    "title": "Surprise dance when Jordan Frisbee draws Tatiana Mollmann | West Coast Swing (Sweden 2017)",
@@ -36553,25 +36664,6 @@
    "source": {
     "platform": "youtube",
     "id": "eNo7n53pRw0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-xPmAhPeMRMU",
-   "type": "video",
-   "title": "John Lindo & Alyssa McKeever  - Champions Strictly - Summer Hummer 2025 \"GREASE\" - FULL STORY",
-   "artist": "Sean & Alyssa McKeever",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 298,
-   "popularity": 80,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "xPmAhPeMRMU"
    },
    "curated": false
   },
@@ -40006,7 +40098,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "music",
+   "type": "tutorial",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -47295,7 +47387,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "video",
+   "type": "music",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -56136,7 +56228,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -56250,7 +56342,7 @@
   },
   {
    "id": "yt-mw2QbbD5rc8",
-   "type": "music",
+   "type": "video",
    "title": "🧊🧊👶 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -56336,7 +56428,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "music",
+   "type": "video",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -56500,7 +56592,7 @@
   },
   {
    "id": "yt-26-1t15R_MU",
-   "type": "music",
+   "type": "video",
    "title": "Sofia Swing Dance Festival 2017 - Adv. J&J Competition (Fast)",
    "artist": "Global Swing Broadcast",
    "styles": [
@@ -57483,7 +57575,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "music",
+   "type": "video",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -64630,6 +64722,25 @@
    "curated": false
   },
   {
+   "id": "yt-GqgosYJTMds",
+   "type": "tutorial",
+   "title": "CalBal Classic 2026 - The Pure Balboa Classic Finals",
+   "artist": "California Balboa Classic",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1094,
+   "popularity": 55,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "GqgosYJTMds"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-1HKx3BgqxJ0",
    "type": "tutorial",
    "title": "Kenny & Alba - Balboa Int/Adv Workshop Pt 1 (basics, triplets, reverse come around)",
@@ -64817,25 +64928,6 @@
    "source": {
     "platform": "youtube",
     "id": "sJioi_KblmM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-GqgosYJTMds",
-   "type": "tutorial",
-   "title": "CalBal Classic 2026 - The Pure Balboa Classic Finals",
-   "artist": "California Balboa Classic",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 1094,
-   "popularity": 54,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "GqgosYJTMds"
    },
    "curated": false
   },
