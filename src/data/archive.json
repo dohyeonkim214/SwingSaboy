@@ -1,6 +1,230 @@
 {
- "exportedAt": "2026-12-14T18:16:46.821Z",
+ "exportedAt": "2026-12-15T18:17:49.279Z",
  "items": [
+  {
+   "id": "yt-I1f_xaUr9F8",
+   "type": "video",
+   "title": "She's a little stick of dynamite 🧨🔥😍 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 53,
+   "popularity": 67,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "I1f_xaUr9F8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-AQd51W2Outo",
+   "type": "video",
+   "title": "Charleston : Maîtrisez les bases et la danse en ligne !",
+   "artist": "Kostas Markadas",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 583,
+   "popularity": 67,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "AQd51W2Outo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Xbx7nitV4R4",
+   "type": "video",
+   "title": "It WORKED 🤣🤣🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 64,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "Xbx7nitV4R4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-J-MRy16-ykc",
+   "type": "tutorial",
+   "title": "Charleston Shuffle Footwork Tutorial #shuffle #charleston #shuffledance #footwork #shuffletutorial",
+   "artist": "the half bong",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 48,
+   "popularity": 52,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "J-MRy16-ykc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-v9wUq6NleyY",
+   "type": "music",
+   "title": "Storm In My Heart | Retro Dance And Music Lyrics #nostalgia #lyrics #shorts #viral #memorygroove",
+   "artist": "GUYMANITOR",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 52,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "v9wUq6NleyY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-S6NTC9AtR24",
+   "type": "tutorial",
+   "title": "{Series 4/5} CHARLESTON SHUFFLE TUTORIAL | Beginner Shuffler's Ultimate Guide! + freebie inside :)",
+   "artist": "Caroline Kay",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 482,
+   "popularity": 51,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "S6NTC9AtR24"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-gfs9bzezPOA",
+   "type": "video",
+   "title": "Hand-to-Hand Charleston Flow! 🤝 (핸드투핸드 연결 꿀팁) #shorts",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 75,
+   "popularity": 49,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "gfs9bzezPOA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-fxKUIcz_Uf4",
+   "type": "tutorial",
+   "title": "Learn two basic Charleston swing variations in under 2 minutes! No partner needed just footwork!",
+   "artist": "Noe Alonzo",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 179,
+   "popularity": 43,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "fxKUIcz_Uf4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-HRQ20TOIy1s",
+   "type": "video",
+   "title": "Historia del Lindy Hop V: Frankie Manning y el Renacimiento",
+   "artist": "EstiloSwing: Baile y cultura Swing",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 171,
+   "popularity": 40,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "HRQ20TOIy1s"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-PXRmN7wBYfU",
+   "type": "music",
+   "title": "Big Band Swing Music | Vintage Orchestra · A Tribute to Glenn Miller",
+   "artist": "Quiet Space",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 165,
+   "popularity": 40,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "PXRmN7wBYfU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-8pzGSbkC1PQ",
+   "type": "video",
+   "title": "The Walkin Blues Charleston Routine MyCharleston Thursday Daytime",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 136,
+   "popularity": 24,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "8pzGSbkC1PQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-2CRATVRmvTU",
+   "type": "video",
+   "title": "The Walkin' Blues Charleston Dance Routine MyCharleston Brighton",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 141,
+   "popularity": 17,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "2CRATVRmvTU"
+   },
+   "curated": false
+  },
   {
    "id": "yt-TcewiJGWFLo",
    "type": "music",
@@ -65,7 +289,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 3678,
-   "popularity": 23,
+   "popularity": 25,
    "addedAt": "2026-12-14",
    "source": {
     "platform": "youtube",
@@ -1032,6 +1256,25 @@
    "curated": false
   },
   {
+   "id": "yt-0FBC2YydOWA",
+   "type": "tutorial",
+   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 96,
+   "popularity": 36,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "0FBC2YydOWA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-TEBmuqniNAE",
    "type": "video",
    "title": "St Louis Shag Gösterisi | Masterpiece Maslak | 29 Kasım 2025",
@@ -1047,25 +1290,6 @@
    "source": {
     "platform": "youtube",
     "id": "TEBmuqniNAE"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0FBC2YydOWA",
-   "type": "tutorial",
-   "title": "Queen Isabella – Beginner Solo Jazz Dance Routine with Ksenia Parkhatskaya | MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 96,
-   "popularity": 35,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "0FBC2YydOWA"
    },
    "curated": false
   },
@@ -1249,7 +1473,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 51,
-   "popularity": 65,
+   "popularity": 66,
    "addedAt": "2026-12-07",
    "source": {
     "platform": "youtube",
@@ -2941,6 +3165,25 @@
    "curated": false
   },
   {
+   "id": "yt-twMVMC3xkBs",
+   "type": "video",
+   "title": "The History of Savoy Ballroom: The Birthplace of Lindy Hop & Swing Era Culture",
+   "artist": "iLindy",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 593,
+   "popularity": 39,
+   "addedAt": "2026-11-29",
+   "source": {
+    "platform": "youtube",
+    "id": "twMVMC3xkBs"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-PotSTePjeqY",
    "type": "tutorial",
    "title": "Learn WCS in 4 Practice Routines for Beginners",
@@ -2956,25 +3199,6 @@
    "source": {
     "platform": "youtube",
     "id": "PotSTePjeqY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-twMVMC3xkBs",
-   "type": "video",
-   "title": "The History of Savoy Ballroom: The Birthplace of Lindy Hop & Swing Era Culture",
-   "artist": "iLindy",
-   "styles": [
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 593,
-   "popularity": 38,
-   "addedAt": "2026-11-29",
-   "source": {
-    "platform": "youtube",
-    "id": "twMVMC3xkBs"
    },
    "curated": false
   },
@@ -5378,10 +5602,12 @@
   },
   {
    "id": "yt-kxwAnl0MBpk",
-   "type": "music",
+   "type": "video",
    "title": "Swing Dance (Let's Get Loud) - GPE4 FINAL EXAMINATION",
    "artist": "Bryan James Fernandico",
-   "styles": [],
+   "styles": [
+    "jitterbug"
+   ],
    "bpm": null,
    "year": 2022,
    "durationSec": 180,
@@ -8089,6 +8315,25 @@
    "curated": false
   },
   {
+   "id": "yt-0oCHWhH6ztw",
+   "type": "video",
+   "title": "Nelson is a fabulous follower 🤩🔥😍 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 87,
+   "addedAt": "2026-10-29",
+   "source": {
+    "platform": "youtube",
+    "id": "0oCHWhH6ztw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-8TEG0oXB2C4",
    "type": "music",
    "title": "Jazz ballad (Dm7 G7 CMaj7) : Backing track",
@@ -8102,25 +8347,6 @@
    "source": {
     "platform": "youtube",
     "id": "8TEG0oXB2C4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0oCHWhH6ztw",
-   "type": "video",
-   "title": "Nelson is a fabulous follower 🤩🔥😍 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 58,
-   "popularity": 86,
-   "addedAt": "2026-10-29",
-   "source": {
-    "platform": "youtube",
-    "id": "0oCHWhH6ztw"
    },
    "curated": false
   },
@@ -10123,7 +10349,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 152,
-   "popularity": 37,
+   "popularity": 38,
    "addedAt": "2026-10-18",
    "source": {
     "platform": "youtube",
@@ -21507,7 +21733,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 96,
-   "popularity": 35,
+   "popularity": 36,
    "addedAt": "2026-09-11",
    "source": {
     "platform": "youtube",
@@ -24020,7 +24246,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 61,
-   "popularity": 45,
+   "popularity": 46,
    "addedAt": "2026-09-07",
    "source": {
     "platform": "youtube",
@@ -25595,6 +25821,25 @@
    "curated": false
   },
   {
+   "id": "yt-9Rv_ruAE7FU",
+   "type": "video",
+   "title": "\"Charleston\" 1920s flapper song Great Gatsby LYRICS Sister Slocum & Her Little Brother George Wright",
+   "artist": "Tim Gracyk",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 148,
+   "popularity": 54,
+   "addedAt": "2026-09-03",
+   "source": {
+    "platform": "youtube",
+    "id": "9Rv_ruAE7FU"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-2IXBsVfYWXI",
    "type": "tutorial",
    "title": "Frankie Manning Workshop in Toronto Class #3",
@@ -25610,25 +25855,6 @@
    "source": {
     "platform": "youtube",
     "id": "2IXBsVfYWXI"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-9Rv_ruAE7FU",
-   "type": "video",
-   "title": "\"Charleston\" 1920s flapper song Great Gatsby LYRICS Sister Slocum & Her Little Brother George Wright",
-   "artist": "Tim Gracyk",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 148,
-   "popularity": 53,
-   "addedAt": "2026-09-03",
-   "source": {
-    "platform": "youtube",
-    "id": "9Rv_ruAE7FU"
    },
    "curated": false
   },
@@ -29871,7 +30097,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "music",
+   "type": "video",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -32993,7 +33219,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 114,
-   "popularity": 51,
+   "popularity": 52,
    "addedAt": "2026-08-09",
    "source": {
     "platform": "youtube",
@@ -34191,7 +34417,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 60,
-   "popularity": 48,
+   "popularity": 49,
    "addedAt": "2026-08-07",
    "source": {
     "platform": "youtube",
@@ -35113,7 +35339,8 @@
    "styles": [
     "wcs",
     "jitterbug",
-    "lindy6"
+    "lindy6",
+    "charleston"
    ],
    "bpm": null,
    "year": 2023,
@@ -35393,7 +35620,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "video",
+   "type": "music",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -35768,7 +35995,7 @@
    "id": "yt-P3WnXUeoknw",
    "type": "music",
    "title": "sing sing sing　　Kenichi Tsunoda Big Band",
-   "artist": "KENCHI TSUNODA",
+   "artist": "KENICHI TSUNODA",
    "styles": [],
    "bpm": null,
    "year": 2025,
@@ -36311,7 +36538,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "music",
+   "type": "video",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -38483,6 +38710,23 @@
    "curated": false
   },
   {
+   "id": "yt-YE__QpB3eq4",
+   "type": "music",
+   "title": "10 Jazz Standards You Need To Know [PART 1] | #shorts  #jazzstandard #jazz",
+   "artist": "Backing Track Center",
+   "styles": [],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 60,
+   "popularity": 61,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "YE__QpB3eq4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-3phT3UqL5i8",
    "type": "video",
    "title": "Improve your TRIPLE STEP for East Coast Swing!",
@@ -38575,23 +38819,6 @@
    "source": {
     "platform": "youtube",
     "id": "wpu-3wfVip8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-YE__QpB3eq4",
-   "type": "music",
-   "title": "10 Jazz Standards You Need To Know [PART 1] | #shorts  #jazzstandard #jazz",
-   "artist": "Backing Track Center",
-   "styles": [],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 60,
-   "popularity": 60,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "YE__QpB3eq4"
    },
    "curated": false
   },
@@ -40098,7 +40325,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "tutorial",
+   "type": "music",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -47387,7 +47614,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "music",
+   "type": "video",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -50009,7 +50236,7 @@
    "bpm": null,
    "year": 2024,
    "durationSec": 791,
-   "popularity": 86,
+   "popularity": 88,
    "addedAt": "2026-07-12",
    "source": {
     "platform": "youtube",
@@ -54214,7 +54441,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 398,
-   "popularity": 44,
+   "popularity": 45,
    "addedAt": "2026-07-07",
    "source": {
     "platform": "youtube",
@@ -56159,7 +56386,7 @@
   },
   {
    "id": "yt-krlwzuCQvM4",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2020 Rock That Swing Ball (Saturday) – Rockabilly Jive / Boogie Woogie – Dietmar & Nellia",
    "artist": "RockThatSwing",
    "styles": [
@@ -56206,7 +56433,7 @@
   },
   {
    "id": "yt-qzc7vY9VTnk",
-   "type": "music",
+   "type": "video",
    "title": "Hellzapoppin' in full color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -56228,7 +56455,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -59313,7 +59540,7 @@
   },
   {
    "id": "yt-Clw_O6Aoi5Q",
-   "type": "music",
+   "type": "video",
    "title": "Intro to Swing - basic patterns in 8-count for Lindy hop",
    "artist": "Rhythm City Dance",
    "styles": [
@@ -60535,6 +60762,25 @@
    "curated": false
   },
   {
+   "id": "yt-7TXCwjMBP5M",
+   "type": "video",
+   "title": "Charleston Dance Routine - MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 121,
+   "popularity": 69,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "7TXCwjMBP5M"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-e_tI30quxvQ",
    "type": "video",
    "title": "1st Place: Frida & Skye - Invitational Draw - ILHC 2023",
@@ -60830,25 +61076,6 @@
    "source": {
     "platform": "youtube",
     "id": "-l9Q7IO8eGc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-7TXCwjMBP5M",
-   "type": "video",
-   "title": "Charleston Dance Routine - MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 121,
-   "popularity": 68,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "7TXCwjMBP5M"
    },
    "curated": false
   },
@@ -65165,6 +65392,25 @@
    "curated": false
   },
   {
+   "id": "yt-HOkC0B2emNo",
+   "type": "video",
+   "title": "Partner Charleston Recap",
+   "artist": "Swing Dance with Mike & Elli",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 58,
+   "popularity": 53,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "HOkC0B2emNo"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bpoASH6KcB0",
    "type": "video",
    "title": "Boulder Swing Dance Savoy Style Lindy Hop Week 1",
@@ -65277,25 +65523,6 @@
    "source": {
     "platform": "youtube",
     "id": "5EqeXKEkiHo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-HOkC0B2emNo",
-   "type": "video",
-   "title": "Partner Charleston Recap",
-   "artist": "Swing Dance with Mike & Elli",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 58,
-   "popularity": 52,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "HOkC0B2emNo"
    },
    "curated": false
   },
@@ -66165,6 +66392,25 @@
    "curated": false
   },
   {
+   "id": "yt-9yqE6hRfjqY",
+   "type": "video",
+   "title": "Open Shag Final - Camp Hollywood 2025",
+   "artist": "camphollywood",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 540,
+   "popularity": 50,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "9yqE6hRfjqY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-JQ2pN5OJr1w",
    "type": "video",
    "title": "Sylvia's \"Frankie Move\"",
@@ -66351,25 +66597,6 @@
    "source": {
     "platform": "youtube",
     "id": "PFqjWWAdHGQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-9yqE6hRfjqY",
-   "type": "video",
-   "title": "Open Shag Final - Camp Hollywood 2025",
-   "artist": "camphollywood",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 540,
-   "popularity": 49,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "9yqE6hRfjqY"
    },
    "curated": false
   },
@@ -66813,6 +67040,25 @@
    "curated": false
   },
   {
+   "id": "yt-JfjbXyMrm_c",
+   "type": "video",
+   "title": "HRH 2023: Amateur Collegiate Shag Strictly Finals COMPLETE CONTEST",
+   "artist": "Hot Rhythm Foundation",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 955,
+   "popularity": 48,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "JfjbXyMrm_c"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-MeTpjJfQ58w",
    "type": "tutorial",
    "title": "2016-08-01 Rob & Emma Balboa Explorers Level 2 Pure Bal & almost Pure Bal class recap",
@@ -66847,25 +67093,6 @@
    "source": {
     "platform": "youtube",
     "id": "kauoGwVmaoc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-JfjbXyMrm_c",
-   "type": "video",
-   "title": "HRH 2023: Amateur Collegiate Shag Strictly Finals COMPLETE CONTEST",
-   "artist": "Hot Rhythm Foundation",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2023,
-   "durationSec": 955,
-   "popularity": 47,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "JfjbXyMrm_c"
    },
    "curated": false
   },
@@ -67137,6 +67364,25 @@
    "curated": false
   },
   {
+   "id": "yt-ZNqlBJtYs-c",
+   "type": "video",
+   "title": "Collegiate Shag Finals at The Snowball 2025",
+   "artist": "Slava Bogatov",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 493,
+   "popularity": 47,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "ZNqlBJtYs-c"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-NHH_byIebDo",
    "type": "video",
    "title": "Lindyhop Social dancing - Nalla & Kelly @ASIABALBOA ABX 2025 #lindyhop #BALBOA #swingdance",
@@ -67400,25 +67646,6 @@
    "source": {
     "platform": "youtube",
     "id": "9uJxvVEe52k"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-ZNqlBJtYs-c",
-   "type": "video",
-   "title": "Collegiate Shag Finals at The Snowball 2025",
-   "artist": "Slava Bogatov",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 493,
-   "popularity": 46,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "ZNqlBJtYs-c"
    },
    "curated": false
   },
