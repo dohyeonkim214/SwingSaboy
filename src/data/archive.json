@@ -1,6 +1,156 @@
 {
- "exportedAt": "2026-12-15T18:17:49.279Z",
+ "exportedAt": "2026-12-16T18:12:57.610Z",
  "items": [
+  {
+   "id": "yt-iZp3Msck_1M",
+   "type": "video",
+   "title": "So cute ✨🥰 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 67,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "iZp3Msck_1M"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-mdtVC9QRGJ0",
+   "type": "video",
+   "title": "Charleston débutants",
+   "artist": "Claudette ASSELIN",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 399,
+   "popularity": 63,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "mdtVC9QRGJ0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-11fWPbUyYoc",
+   "type": "tutorial",
+   "title": "1950's style \"Jitterbug Swing\" Dance Instruction, Double Time East Coast Swing - Beginner's",
+   "artist": "Michael Quebec",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 574,
+   "popularity": 57,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "11fWPbUyYoc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-IWqGdaceQ1o",
+   "type": "video",
+   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Sharon Her",
+   "artist": "Ben Morris",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 39,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "IWqGdaceQ1o"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-rK2Oi5rTW3c",
+   "type": "video",
+   "title": "In The Mood Solo Jazz and Charleston Intermediate - MyCharleston Brighton",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 145,
+   "popularity": 35,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "rK2Oi5rTW3c"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-m7VDbwfvYso",
+   "type": "video",
+   "title": "Weihnachten mit Swing und Lindy Hop | Sternstunde Musik | SRF",
+   "artist": "SRF Unterhaltung",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 3579,
+   "popularity": 30,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "m7VDbwfvYso"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-jK8GgOTk5Vs",
+   "type": "video",
+   "title": "The Walkin Blues Charleston Dance Routine - MyCharleston Eastbourne",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 137,
+   "popularity": 20,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "jK8GgOTk5Vs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-v9wUq6NleyY",
+   "type": "music",
+   "title": "Storm In My Heart | Retro Dance And Music Lyrics #nostalgia #lyrics #shorts #viral #memorygroove",
+   "artist": "GUYMANITOR",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 71,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "v9wUq6NleyY"
+   },
+   "curated": false
+  },
   {
    "id": "yt-I1f_xaUr9F8",
    "type": "video",
@@ -74,23 +224,6 @@
    "source": {
     "platform": "youtube",
     "id": "J-MRy16-ykc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-v9wUq6NleyY",
-   "type": "music",
-   "title": "Storm In My Heart | Retro Dance And Music Lyrics #nostalgia #lyrics #shorts #viral #memorygroove",
-   "artist": "GUYMANITOR",
-   "styles": [],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 50,
-   "popularity": 52,
-   "addedAt": "2026-12-15",
-   "source": {
-    "platform": "youtube",
-    "id": "v9wUq6NleyY"
    },
    "curated": false
   },
@@ -262,6 +395,25 @@
    "curated": false
   },
   {
+   "id": "yt-xezIleZ9ReQ",
+   "type": "video",
+   "title": "LET'S LINDY HOP! ⚡ Fast Swing Dance Music | Savoy Bounce & Upbeat Vintage Jive",
+   "artist": "melody1950s",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 3678,
+   "popularity": 26,
+   "addedAt": "2026-12-14",
+   "source": {
+    "platform": "youtube",
+    "id": "xezIleZ9ReQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bVmBVSu7_dk",
    "type": "music",
    "title": "Slow Lindy Hop Music – \"The Letter\" (Swing Time, 120 BPM) | Styles United",
@@ -275,25 +427,6 @@
    "source": {
     "platform": "youtube",
     "id": "bVmBVSu7_dk"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-xezIleZ9ReQ",
-   "type": "video",
-   "title": "LET'S LINDY HOP! ⚡ Fast Swing Dance Music | Savoy Bounce & Upbeat Vintage Jive",
-   "artist": "melody1950s",
-   "styles": [
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 3678,
-   "popularity": 25,
-   "addedAt": "2026-12-14",
-   "source": {
-    "platform": "youtube",
-    "id": "xezIleZ9ReQ"
    },
    "curated": false
   },
@@ -422,7 +555,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 65,
-   "popularity": 47,
+   "popularity": 49,
    "addedAt": "2026-12-13",
    "source": {
     "platform": "youtube",
@@ -1171,7 +1304,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 45,
-   "popularity": 70,
+   "popularity": 71,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
@@ -1313,6 +1446,25 @@
    "curated": false
   },
   {
+   "id": "yt-RIrG07aMeBY",
+   "type": "video",
+   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 66,
+   "popularity": 34,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "RIrG07aMeBY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt--dhZGs7juNU",
    "type": "video",
    "title": "Everybody Stomp – Intermediate 1920s Charleston Routine with Ksenia Parkhatskaya   MyCharleston",
@@ -1328,25 +1480,6 @@
    "source": {
     "platform": "youtube",
     "id": "-dhZGs7juNU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-RIrG07aMeBY",
-   "type": "video",
-   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 66,
-   "popularity": 33,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "RIrG07aMeBY"
    },
    "curated": false
   },
@@ -1446,6 +1579,25 @@
    "curated": false
   },
   {
+   "id": "yt-9byQWiBFhdw",
+   "type": "video",
+   "title": "So much tension into the home stretch 😮 Part 3 #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 51,
+   "popularity": 67,
+   "addedAt": "2026-12-07",
+   "source": {
+    "platform": "youtube",
+    "id": "9byQWiBFhdw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-0_z5jz6YfKs",
    "type": "music",
    "title": "Storm In My Heart - 1970s Retro Swing Dance Vibes #shorts #short #viral",
@@ -1459,25 +1611,6 @@
    "source": {
     "platform": "youtube",
     "id": "0_z5jz6YfKs"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-9byQWiBFhdw",
-   "type": "video",
-   "title": "So much tension into the home stretch 😮 Part 3 #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 51,
-   "popularity": 66,
-   "addedAt": "2026-12-07",
-   "source": {
-    "platform": "youtube",
-    "id": "9byQWiBFhdw"
    },
    "curated": false
   },
@@ -1746,6 +1879,25 @@
    "curated": false
   },
   {
+   "id": "yt-kuzkYcGkylg",
+   "type": "video",
+   "title": "NATALIYA🇺🇦&KEVIN KANE🇺🇸 - 2nd place Showcase West Coast Swing with lifts at The Open 2026",
+   "artist": "Kane Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 252,
+   "popularity": 54,
+   "addedAt": "2026-12-06",
+   "source": {
+    "platform": "youtube",
+    "id": "kuzkYcGkylg"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-jXddfEsmOO0",
    "type": "video",
    "title": "West Coast Swing Improv Dance! @ Jack & Jill O'rama! Austin Kois & Bryn Anderson Song 1",
@@ -1761,25 +1913,6 @@
    "source": {
     "platform": "youtube",
     "id": "jXddfEsmOO0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-kuzkYcGkylg",
-   "type": "video",
-   "title": "NATALIYA🇺🇦&KEVIN KANE🇺🇸 - 2nd place Showcase West Coast Swing with lifts at The Open 2026",
-   "artist": "Kane Swing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 252,
-   "popularity": 53,
-   "addedAt": "2026-12-06",
-   "source": {
-    "platform": "youtube",
-    "id": "kuzkYcGkylg"
    },
    "curated": false
   },
@@ -1976,7 +2109,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 106,
-   "popularity": 29,
+   "popularity": 30,
    "addedAt": "2026-12-05",
    "source": {
     "platform": "youtube",
@@ -3118,7 +3251,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 56,
-   "popularity": 44,
+   "popularity": 45,
    "addedAt": "2026-11-29",
    "source": {
     "platform": "youtube",
@@ -4326,7 +4459,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 51,
-   "popularity": 73,
+   "popularity": 74,
    "addedAt": "2026-11-22",
    "source": {
     "platform": "youtube",
@@ -6343,7 +6476,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 416,
-   "popularity": 35,
+   "popularity": 36,
    "addedAt": "2026-11-11",
    "source": {
     "platform": "youtube",
@@ -7303,7 +7436,7 @@
    "bpm": null,
    "year": 2023,
    "durationSec": 178,
-   "popularity": 65,
+   "popularity": 66,
    "addedAt": "2026-11-03",
    "source": {
     "platform": "youtube",
@@ -12880,7 +13013,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 246,
-   "popularity": 93,
+   "popularity": 94,
    "addedAt": "2026-10-08",
    "source": {
     "platform": "youtube",
@@ -29318,7 +29451,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 452,
-   "popularity": 53,
+   "popularity": 54,
    "addedAt": "2026-08-17",
    "source": {
     "platform": "youtube",
@@ -30097,7 +30230,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "video",
+   "type": "music",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -37967,6 +38100,25 @@
    "curated": false
   },
   {
+   "id": "yt-3cCb4qzO6Ek",
+   "type": "video",
+   "title": "West Coast Swing Moves List - Intermediate",
+   "artist": "West Coast Swing Online",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 392,
+   "popularity": 69,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "3cCb4qzO6Ek"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-oFUxi1wDSUM",
    "type": "tutorial",
    "title": "How to Swing Dance for Beginners - Part 10: 6 Count Cuddle",
@@ -37982,25 +38134,6 @@
    "source": {
     "platform": "youtube",
     "id": "oFUxi1wDSUM"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-3cCb4qzO6Ek",
-   "type": "video",
-   "title": "West Coast Swing Moves List - Intermediate",
-   "artist": "West Coast Swing Online",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 392,
-   "popularity": 68,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "3cCb4qzO6Ek"
    },
    "curated": false
   },
@@ -48878,7 +49011,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 185,
-   "popularity": 73,
+   "popularity": 74,
    "addedAt": "2026-07-17",
    "source": {
     "platform": "youtube",
@@ -56655,7 +56788,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "video",
+   "type": "music",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -56819,7 +56952,7 @@
   },
   {
    "id": "yt-26-1t15R_MU",
-   "type": "video",
+   "type": "music",
    "title": "Sofia Swing Dance Festival 2017 - Adv. J&J Competition (Fast)",
    "artist": "Global Swing Broadcast",
    "styles": [
@@ -65411,6 +65544,26 @@
    "curated": false
   },
   {
+   "id": "yt-YIkQbHPuz20",
+   "type": "video",
+   "title": "Advanced Mix & Match Finals | Lindy Hop Competition – Sofia Swing Dance Festival 2025",
+   "artist": "Lindy Hop Bulgaria",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 498,
+   "popularity": 53,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "YIkQbHPuz20"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bpoASH6KcB0",
    "type": "video",
    "title": "Boulder Swing Dance Savoy Style Lindy Hop Week 1",
@@ -65582,26 +65735,6 @@
    "source": {
     "platform": "youtube",
     "id": "-d-6i-_n5Bo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-YIkQbHPuz20",
-   "type": "video",
-   "title": "Advanced Mix & Match Finals | Lindy Hop Competition – Sofia Swing Dance Festival 2025",
-   "artist": "Lindy Hop Bulgaria",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 498,
-   "popularity": 52,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "YIkQbHPuz20"
    },
    "curated": false
   },
