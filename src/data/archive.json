@@ -1,6 +1,82 @@
 {
- "exportedAt": "2026-12-16T18:12:57.610Z",
+ "exportedAt": "2026-12-17T18:12:08.988Z",
  "items": [
+  {
+   "id": "yt-QT3wQFq955o",
+   "type": "video",
+   "title": "\"It's f l u i d\" 🌊🩵 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 55,
+   "addedAt": "2026-12-17",
+   "source": {
+    "platform": "youtube",
+    "id": "QT3wQFq955o"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-khXw0_kh-cI",
+   "type": "video",
+   "title": "[LIVE] NJC Open Lindy Final - Camp Hollywood 2026",
+   "artist": "camphollywood",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 821,
+   "popularity": 52,
+   "addedAt": "2026-12-17",
+   "source": {
+    "platform": "youtube",
+    "id": "khXw0_kh-cI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-ETVqzClbduw",
+   "type": "video",
+   "title": "4/4/2019 - Swing 2C - Kick away, Hand to Hand Charleston, Rhythm Break",
+   "artist": "swinginstyle",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 81,
+   "popularity": 48,
+   "addedAt": "2026-12-17",
+   "source": {
+    "platform": "youtube",
+    "id": "ETVqzClbduw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-RHoS7J6MADQ",
+   "type": "video",
+   "title": "TBK Final Showdown 2026 - Balboa Newcomer M&M semi-finals",
+   "artist": "[SWING IT EVENTS] CSI, BSF, The Battle Series, etc.",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 141,
+   "popularity": 28,
+   "addedAt": "2026-12-17",
+   "source": {
+    "platform": "youtube",
+    "id": "RHoS7J6MADQ"
+   },
+   "curated": false
+  },
   {
    "id": "yt-iZp3Msck_1M",
    "type": "video",
@@ -12,7 +88,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 50,
-   "popularity": 67,
+   "popularity": 68,
    "addedAt": "2026-12-16",
    "source": {
     "platform": "youtube",
@@ -59,6 +135,25 @@
    "curated": false
   },
   {
+   "id": "yt-m7VDbwfvYso",
+   "type": "video",
+   "title": "Weihnachten mit Swing und Lindy Hop | Sternstunde Musik | SRF",
+   "artist": "SRF Unterhaltung",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 3579,
+   "popularity": 48,
+   "addedAt": "2026-12-16",
+   "source": {
+    "platform": "youtube",
+    "id": "m7VDbwfvYso"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-IWqGdaceQ1o",
    "type": "video",
    "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Sharon Her",
@@ -88,30 +183,11 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 145,
-   "popularity": 35,
+   "popularity": 37,
    "addedAt": "2026-12-16",
    "source": {
     "platform": "youtube",
     "id": "rK2Oi5rTW3c"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-m7VDbwfvYso",
-   "type": "video",
-   "title": "Weihnachten mit Swing und Lindy Hop | Sternstunde Musik | SRF",
-   "artist": "SRF Unterhaltung",
-   "styles": [
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 3579,
-   "popularity": 30,
-   "addedAt": "2026-12-16",
-   "source": {
-    "platform": "youtube",
-    "id": "m7VDbwfvYso"
    },
    "curated": false
   },
@@ -152,6 +228,25 @@
    "curated": false
   },
   {
+   "id": "yt-Xbx7nitV4R4",
+   "type": "video",
+   "title": "It WORKED 🤣🤣🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 68,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "Xbx7nitV4R4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-I1f_xaUr9F8",
    "type": "video",
    "title": "She's a little stick of dynamite 🧨🔥😍 #improv #westcoastswing",
@@ -186,25 +281,6 @@
    "source": {
     "platform": "youtube",
     "id": "AQd51W2Outo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Xbx7nitV4R4",
-   "type": "video",
-   "title": "It WORKED 🤣🤣🤣 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 56,
-   "popularity": 64,
-   "addedAt": "2026-12-15",
-   "source": {
-    "platform": "youtube",
-    "id": "Xbx7nitV4R4"
    },
    "curated": false
   },
@@ -405,7 +481,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 3678,
-   "popularity": 26,
+   "popularity": 27,
    "addedAt": "2026-12-14",
    "source": {
     "platform": "youtube",
@@ -6855,6 +6931,25 @@
    "curated": false
   },
   {
+   "id": "yt-cyTFNOOQm_0",
+   "type": "video",
+   "title": "Red Shufflers Everyday | Balboa | Part 3/3",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 54,
+   "popularity": 47,
+   "addedAt": "2026-11-06",
+   "source": {
+    "platform": "youtube",
+    "id": "cyTFNOOQm_0"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-7MQ3n8tsoJo",
    "type": "video",
    "title": "LA Jitterbug - Student Team - Camp Hollywood 2025",
@@ -6870,25 +6965,6 @@
    "source": {
     "platform": "youtube",
     "id": "7MQ3n8tsoJo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-cyTFNOOQm_0",
-   "type": "video",
-   "title": "Red Shufflers Everyday | Balboa | Part 3/3",
-   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 54,
-   "popularity": 40,
-   "addedAt": "2026-11-06",
-   "source": {
-    "platform": "youtube",
-    "id": "cyTFNOOQm_0"
    },
    "curated": false
   },
@@ -9015,7 +9091,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 188,
-   "popularity": 62,
+   "popularity": 63,
    "addedAt": "2026-10-26",
    "source": {
     "platform": "youtube",
@@ -12351,7 +12427,8 @@
    "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
    "styles": [
     "lindy8",
-    "lindy6"
+    "lindy6",
+    "balboa"
    ],
    "bpm": null,
    "year": 2026,
@@ -13432,7 +13509,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1616,
-   "popularity": 48,
+   "popularity": 49,
    "addedAt": "2026-10-07",
    "source": {
     "platform": "youtube",
@@ -30230,7 +30307,7 @@
   },
   {
    "id": "yt-AfS5epTiTMM",
-   "type": "music",
+   "type": "video",
    "title": "🥇1st Place Improv with Mia 💃#westcoastswing #improv #dance #competition #wcs",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -31984,7 +32061,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 178,
-   "popularity": 40,
+   "popularity": 41,
    "addedAt": "2026-08-11",
    "source": {
     "platform": "youtube",
@@ -34184,7 +34261,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 57,
-   "popularity": 78,
+   "popularity": 79,
    "addedAt": "2026-08-07",
    "source": {
     "platform": "youtube",
@@ -34674,7 +34751,7 @@
   },
   {
    "id": "yt-lolkFAMeifQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised west coast swing: Macarena 😂 They showed the DJ 👌 Lauren Jones & Tzi Yi Wee #dance",
    "artist": "Affinity Swing",
    "styles": [
@@ -40807,6 +40884,25 @@
    "curated": false
   },
   {
+   "id": "yt-Jn4rSi6PZ6E",
+   "type": "tutorial",
+   "title": "Swing Dance Tutorial [PH]",
+   "artist": "Mc Nelson.S",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 367,
+   "popularity": 76,
+   "addedAt": "2026-08-03",
+   "source": {
+    "platform": "youtube",
+    "id": "Jn4rSi6PZ6E"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-6cpvkSlEoMw",
    "type": "music",
    "title": "PATHFIT 4 - FINAL PERFORMANCE / SWING DANCE - SWAY CHA CHA",
@@ -40822,25 +40918,6 @@
    "source": {
     "platform": "youtube",
     "id": "6cpvkSlEoMw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Jn4rSi6PZ6E",
-   "type": "tutorial",
-   "title": "Swing Dance Tutorial [PH]",
-   "artist": "Mc Nelson.S",
-   "styles": [
-    "jitterbug"
-   ],
-   "bpm": null,
-   "year": 2022,
-   "durationSec": 367,
-   "popularity": 75,
-   "addedAt": "2026-08-03",
-   "source": {
-    "platform": "youtube",
-    "id": "Jn4rSi6PZ6E"
    },
    "curated": false
   },
@@ -45532,7 +45609,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 52,
-   "popularity": 37,
+   "popularity": 38,
    "addedAt": "2026-07-29",
    "source": {
     "platform": "youtube",
@@ -56788,7 +56865,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "music",
+   "type": "video",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -56952,7 +57029,7 @@
   },
   {
    "id": "yt-26-1t15R_MU",
-   "type": "music",
+   "type": "video",
    "title": "Sofia Swing Dance Festival 2017 - Adv. J&J Competition (Fast)",
    "artist": "Global Swing Broadcast",
    "styles": [
@@ -57267,7 +57344,7 @@
   },
   {
    "id": "yt-xh8DrpJDrFg",
-   "type": "video",
+   "type": "music",
    "title": "Jordan Frisbee & Nicole Ramirez \"Man! I Feel Like A Woman!\" - Invitational Jack&Jill - Budafest 2023",
    "artist": "West Coast Swing",
    "styles": [
@@ -63465,6 +63542,26 @@
    "curated": false
   },
   {
+   "id": "yt-UTZs_LYC2i0",
+   "type": "video",
+   "title": "Savoy Lindyhoppers - George Lloyd, Frankie Manning (and Tom Lewis) with Margaret Batiuchok  스윙댄스 린디합",
+   "artist": "스윙댄스 Lindy Explorer ",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 383,
+   "popularity": 60,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "UTZs_LYC2i0"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-DK4-ph2ehYA",
    "type": "tutorial",
    "title": "2nd Place: Alice & Remy - World Finals Classic - ILHC 2024",
@@ -63502,26 +63599,6 @@
    "source": {
     "platform": "youtube",
     "id": "AZZClhYtCY8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-UTZs_LYC2i0",
-   "type": "video",
-   "title": "Savoy Lindyhoppers - George Lloyd, Frankie Manning (and Tom Lewis) with Margaret Batiuchok  스윙댄스 린디합",
-   "artist": "스윙댄스 Lindy Explorer ",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2019,
-   "durationSec": 383,
-   "popularity": 59,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "UTZs_LYC2i0"
    },
    "curated": false
   },
