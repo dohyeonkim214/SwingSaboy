@@ -1,6 +1,120 @@
 {
- "exportedAt": "2026-12-18T18:14:29.556Z",
+ "exportedAt": "2026-12-19T18:11:51.204Z",
  "items": [
+  {
+   "id": "yt-TDc2kFPfhGg",
+   "type": "video",
+   "title": "This West Coast Swing Dance Got OUT OF CONTROL! 🔥",
+   "artist": "Maxime and Torri Zzaoui",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 202,
+   "popularity": 65,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "TDc2kFPfhGg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-cVz7wn64r3w",
+   "type": "video",
+   "title": "From the Macarena to the Savanna 🦁 #dance #wcs #improvisation",
+   "artist": "Emeline Rochefeuille",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 64,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "cVz7wn64r3w"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-ef59QqqhT0U",
+   "type": "video",
+   "title": "Balboa Rendezvous - International Balboa Competition Finals (2006)",
+   "artist": "Swing Dancing San Diego",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 937,
+   "popularity": 61,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "ef59QqqhT0U"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-9b5nSJQuplY",
+   "type": "video",
+   "title": "Raphael Ettedgui & Hawa Diallo - 3rd place All-Stars Jack&Jill Finals - Winter White 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 173,
+   "popularity": 60,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "9b5nSJQuplY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bmsffG0HF9I",
+   "type": "video",
+   "title": "Over-Rotated Swingout Into Three Wall Into Savoy Kicks",
+   "artist": "Dancing Heart",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 100,
+   "popularity": 59,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "bmsffG0HF9I"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0gmKJRDfWIY",
+   "type": "video",
+   "title": "She's not AI we promise 😜 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 55,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "0gmKJRDfWIY"
+   },
+   "curated": false
+  },
   {
    "id": "yt-f2wJUlDOYi8",
    "type": "music",
@@ -29,7 +143,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 66,
+   "popularity": 67,
    "addedAt": "2026-12-18",
    "source": {
     "platform": "youtube",
@@ -48,7 +162,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 50,
-   "popularity": 65,
+   "popularity": 66,
    "addedAt": "2026-12-18",
    "source": {
     "platform": "youtube",
@@ -91,6 +205,25 @@
    "source": {
     "platform": "youtube",
     "id": "SocUGg5GeAs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-DSWlvvN3_7g",
+   "type": "video",
+   "title": "I’m a Souuul Maaan 🎶😎 #improv #wcs #dance #motown #soulman #fyp",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 51,
+   "addedAt": "2026-12-18",
+   "source": {
+    "platform": "youtube",
+    "id": "DSWlvvN3_7g"
    },
    "curated": false
   },
@@ -148,25 +281,6 @@
    "source": {
     "platform": "youtube",
     "id": "h9E4WNdDWVc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-DSWlvvN3_7g",
-   "type": "video",
-   "title": "I’m a Souuul Maaan 🎶😎 #improv #wcs #dance #motown #soulman #fyp",
-   "artist": "StuckOnSwing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 49,
-   "popularity": 40,
-   "addedAt": "2026-12-18",
-   "source": {
-    "platform": "youtube",
-    "id": "DSWlvvN3_7g"
    },
    "curated": false
   },
@@ -2299,7 +2413,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 54,
-   "popularity": 68,
+   "popularity": 69,
    "addedAt": "2026-12-05",
    "source": {
     "platform": "youtube",
@@ -4104,7 +4218,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 705,
-   "popularity": 39,
+   "popularity": 40,
    "addedAt": "2026-11-27",
    "source": {
     "platform": "youtube",
@@ -4123,7 +4237,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 256,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-11-27",
    "source": {
     "platform": "youtube",
@@ -9495,6 +9609,25 @@
    "curated": false
   },
   {
+   "id": "yt-Kgz2WdQd4qE",
+   "type": "tutorial",
+   "title": "Partner Dancing Tips: What Is Flow And How To Apply It? -Swing Dancing Lesson",
+   "artist": "rhythmjuice",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 442,
+   "popularity": 64,
+   "addedAt": "2026-10-25",
+   "source": {
+    "platform": "youtube",
+    "id": "Kgz2WdQd4qE"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-rh5ERK3eDME",
    "type": "video",
    "title": "#6 SWING OUT VARIATIONS FOR FOLLOWERS",
@@ -9510,25 +9643,6 @@
    "source": {
     "platform": "youtube",
     "id": "rh5ERK3eDME"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Kgz2WdQd4qE",
-   "type": "tutorial",
-   "title": "Partner Dancing Tips: What Is Flow And How To Apply It? -Swing Dancing Lesson",
-   "artist": "rhythmjuice",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2019,
-   "durationSec": 442,
-   "popularity": 63,
-   "addedAt": "2026-10-25",
-   "source": {
-    "platform": "youtube",
-    "id": "Kgz2WdQd4qE"
    },
    "curated": false
   },
@@ -9865,7 +9979,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 108,
-   "popularity": 46,
+   "popularity": 47,
    "addedAt": "2026-10-24",
    "source": {
     "platform": "youtube",
@@ -33197,7 +33311,7 @@
   },
   {
    "id": "yt-0doADIqW_wY",
-   "type": "music",
+   "type": "video",
    "title": "West Coast Swing Duo Brings Down the House at Budafest!",
    "artist": "West Coast Swing Moments",
    "styles": [
@@ -34939,7 +35053,7 @@
   },
   {
    "id": "yt-lolkFAMeifQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised west coast swing: Macarena 😂 They showed the DJ 👌 Lauren Jones & Tzi Yi Wee #dance",
    "artist": "Affinity Swing",
    "styles": [
@@ -36018,7 +36132,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "video",
+   "type": "music",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -36408,7 +36522,7 @@
   },
   {
    "id": "yt-9Ow_k01VfSg",
-   "type": "video",
+   "type": "music",
    "title": "Did not expect the hotel room key move mid-improv 😂 Well done Markus 🙌🏼 #dance #westcoastswing",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -36465,7 +36579,7 @@
   },
   {
    "id": "yt-coHjUU28udE",
-   "type": "music",
+   "type": "video",
    "title": "Two Men, First Place 🥇 #westcoastswing #wcs #improv #modernswing #dance #mendancingwithmen",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -36594,6 +36708,23 @@
    "curated": false
   },
   {
+   "id": "yt-LMZSbxduFYA",
+   "type": "music",
+   "title": "Sing, Sing, Sing (With a Swing)",
+   "artist": "Benny Goodman - Topic",
+   "styles": [],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 303,
+   "popularity": 89,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "LMZSbxduFYA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-tSxQpTAdm6Q",
    "type": "video",
    "title": "The way you move me 😁 watch our 1st dance for context #dance #dancer #improv #westcoastswing",
@@ -36628,23 +36759,6 @@
    "source": {
     "platform": "youtube",
     "id": "S1_gEfKAZVY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-LMZSbxduFYA",
-   "type": "music",
-   "title": "Sing, Sing, Sing (With a Swing)",
-   "artist": "Benny Goodman - Topic",
-   "styles": [],
-   "bpm": null,
-   "year": 2018,
-   "durationSec": 303,
-   "popularity": 88,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "LMZSbxduFYA"
    },
    "curated": false
   },
@@ -36936,7 +37050,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "music",
+   "type": "video",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -40704,7 +40818,7 @@
   },
   {
    "id": "yt-w1GaZgLQIv4",
-   "type": "music",
+   "type": "video",
    "title": "‘Swing Dance’ - HOPE Performance Task (STEM 11A- Obsidian)",
    "artist": "edralyn",
    "styles": [
@@ -40723,7 +40837,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "tutorial",
+   "type": "music",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -40937,7 +41051,7 @@
   },
   {
    "id": "yt-slWpbHrOxow",
-   "type": "video",
+   "type": "music",
    "title": "Swing | Awitin Mo At Isasayaw Ko",
    "artist": "De Guzman Ignacio III P.",
    "styles": [
@@ -50562,7 +50676,7 @@
   },
   {
    "id": "yt-PyzkLRrZTCQ",
-   "type": "music",
+   "type": "video",
    "title": "Can’t believe we literally just met 😅 #westcoastswing #dance #competition #improv #randomsong",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -52649,7 +52763,7 @@
    "bpm": null,
    "year": 2016,
    "durationSec": 142,
-   "popularity": 30,
+   "popularity": 31,
    "addedAt": "2026-07-10",
    "source": {
     "platform": "youtube",
@@ -56853,7 +56967,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -56877,7 +56991,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "music",
+   "type": "video",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -57053,7 +57167,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "video",
+   "type": "music",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -57217,7 +57331,7 @@
   },
   {
    "id": "yt-26-1t15R_MU",
-   "type": "video",
+   "type": "music",
    "title": "Sofia Swing Dance Festival 2017 - Adv. J&J Competition (Fast)",
    "artist": "Global Swing Broadcast",
    "styles": [
@@ -57532,7 +57646,7 @@
   },
   {
    "id": "yt-xh8DrpJDrFg",
-   "type": "music",
+   "type": "video",
    "title": "Jordan Frisbee & Nicole Ramirez \"Man! I Feel Like A Woman!\" - Invitational Jack&Jill - Budafest 2023",
    "artist": "West Coast Swing",
    "styles": [
@@ -57693,7 +57807,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "music",
+   "type": "video",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -58159,7 +58273,7 @@
   },
   {
    "id": "yt-egopcBsOPIU",
-   "type": "music",
+   "type": "video",
    "title": "A Day at the Races - Lindy Hop scene in color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -58200,7 +58314,7 @@
   },
   {
    "id": "yt-Q3ew4E_-8Ps",
-   "type": "video",
+   "type": "music",
    "title": "Throwback Video! Lindy Hop combos with Anna, Slava, Jean, and Ali",
    "artist": "SwingStepTV",
    "styles": [
@@ -58262,7 +58376,7 @@
   },
   {
    "id": "yt-2cUPYkJQ29s",
-   "type": "video",
+   "type": "music",
    "title": "Lindyfest 2016 - Shim Sham",
    "artist": "Houston Swing Dance Society - Lindyfest",
    "styles": [
@@ -58340,7 +58454,7 @@
   },
   {
    "id": "yt-VjAoG3fgjkc",
-   "type": "music",
+   "type": "tutorial",
    "title": "Lindy hop basic footwork",
    "artist": "Lindybeige",
    "styles": [
@@ -58940,7 +59054,7 @@
   },
   {
    "id": "yt-Xu6Y9cAQqIs",
-   "type": "music",
+   "type": "video",
    "title": "The Lindy-Hop-A-Thon Group Dance - BBC Strictly 2018",
    "artist": "BBC Strictly Come Dancing",
    "styles": [
@@ -59310,7 +59424,7 @@
   },
   {
    "id": "yt-7PBCS3v9B8M",
-   "type": "music",
+   "type": "video",
    "title": "Irina & Anthony - social lindy hop demo at Havelhop 2023",
    "artist": "Slava Bogatov",
    "styles": [
@@ -59959,6 +60073,27 @@
    "curated": false
   },
   {
+   "id": "yt-VSE7SD3l3uA",
+   "type": "video",
+   "title": "Swing Out - Learn to Lindy Hop from the Ground Up",
+   "artist": "Laura Glaess",
+   "styles": [
+    "lindy",
+    "lindy8",
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 659,
+   "popularity": 74,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "VSE7SD3l3uA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-9xsAktbWMio",
    "type": "video",
    "title": "Invitational Strictly - ILHC 2024",
@@ -59975,27 +60110,6 @@
    "source": {
     "platform": "youtube",
     "id": "9xsAktbWMio"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-VSE7SD3l3uA",
-   "type": "video",
-   "title": "Swing Out - Learn to Lindy Hop from the Ground Up",
-   "artist": "Laura Glaess",
-   "styles": [
-    "lindy",
-    "lindy8",
-    "lindy6"
-   ],
-   "bpm": null,
-   "year": 2022,
-   "durationSec": 659,
-   "popularity": 73,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "VSE7SD3l3uA"
    },
    "curated": false
   },
@@ -69180,6 +69294,25 @@
    "curated": false
   },
   {
+   "id": "yt-XWnBCyqiDKA",
+   "type": "video",
+   "title": "HRH 2026 - Amateur Balboa Strictly Finals COMPLETE CONTEST",
+   "artist": "Hot Rhythm Foundation",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1031,
+   "popularity": 43,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "XWnBCyqiDKA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-cjOJd-zIvWU",
    "type": "tutorial",
    "title": "9/29/16 - Beg. Lindy Hop @ Savoy (swingout technique, charleston, stomp step, party hallway)",
@@ -69406,25 +69539,6 @@
    "source": {
     "platform": "youtube",
     "id": "EXBPtn4Ikb0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-XWnBCyqiDKA",
-   "type": "video",
-   "title": "HRH 2026 - Amateur Balboa Strictly Finals COMPLETE CONTEST",
-   "artist": "Hot Rhythm Foundation",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 1031,
-   "popularity": 42,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "XWnBCyqiDKA"
    },
    "curated": false
   },
