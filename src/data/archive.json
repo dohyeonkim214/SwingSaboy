@@ -1,6 +1,188 @@
 {
- "exportedAt": "2026-12-19T18:11:51.204Z",
+ "exportedAt": "2026-12-20T18:13:22.913Z",
  "items": [
+  {
+   "id": "yt-wl3IFB8hu6M",
+   "type": "music",
+   "title": "Storm in My Heart | 50s–60s Retro Vibe #nostalgia #rocknroll #shorts #viral #bills201",
+   "artist": "Bills201",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 49,
+   "popularity": 74,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "wl3IFB8hu6M"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Z_WMBf1RBlo",
+   "type": "music",
+   "title": "Patrick Turned His Back And The Whole Floor Took Over 🕺 Born To Be Alive #shorts",
+   "artist": "DanceDanceDanceParty",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 57,
+   "popularity": 68,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "Z_WMBf1RBlo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Yfg_ytvvMf4",
+   "type": "video",
+   "title": "Started out beautiful...stay tuned for part 2 😜 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 51,
+   "popularity": 63,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "Yfg_ytvvMf4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-wB9hxG6D0Bw",
+   "type": "music",
+   "title": "storminmyheart #60s70s80s#special video mix#rocknroll#nostalgia#shorts",
+   "artist": "DanceTV-M8U",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 55,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "wB9hxG6D0Bw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-dWLMD2Pf_tE",
+   "type": "video",
+   "title": "Warsaw Collegiate Shag Festival 2019 - One Minute Showcase - Tomas & Elke",
+   "artist": "Warsaw Collegiate Shag Festival",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 71,
+   "popularity": 42,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "dWLMD2Pf_tE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-vZ4zBkyMt4g",
+   "type": "music",
+   "title": "Lindy Hop Mix & Match Finals | Napoli Swing Fest 2026",
+   "artist": "Napoli Swing Fest",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 751,
+   "popularity": 42,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "vZ4zBkyMt4g"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-tW7FEIrxNWU",
+   "type": "video",
+   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Alexis Garrish",
+   "artist": "Ben Morris",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 40,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "tW7FEIrxNWU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0kF-MWHrIuE",
+   "type": "video",
+   "title": "LA Jitterbug - Jingle Bells Holiday Swing Dance Routine - #lindyhop #swingdance #shag #soul",
+   "artist": "Pascal De Maria",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 200,
+   "popularity": 37,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "0kF-MWHrIuE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-_k1LWiBtwD8",
+   "type": "video",
+   "title": "2026 US Open Swing Dance Championship - The Junior Shag Dance Team - Team",
+   "artist": "AshleyandTobitha Stewart",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 361,
+   "popularity": 33,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "_k1LWiBtwD8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-cVz7wn64r3w",
+   "type": "video",
+   "title": "From the Macarena to the Savanna 🦁 #dance #wcs #improvisation",
+   "artist": "Emeline Rochefeuille",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 68,
+   "addedAt": "2026-12-19",
+   "source": {
+    "platform": "youtube",
+    "id": "cVz7wn64r3w"
+   },
+   "curated": false
+  },
   {
    "id": "yt-TDc2kFPfhGg",
    "type": "video",
@@ -21,21 +203,21 @@
    "curated": false
   },
   {
-   "id": "yt-cVz7wn64r3w",
+   "id": "yt-9b5nSJQuplY",
    "type": "video",
-   "title": "From the Macarena to the Savanna 🦁 #dance #wcs #improvisation",
-   "artist": "Emeline Rochefeuille",
+   "title": "Raphael Ettedgui & Hawa Diallo - 3rd place All-Stars Jack&Jill Finals - Winter White 2026",
+   "artist": "West Coast Swing",
    "styles": [
     "wcs"
    ],
    "bpm": null,
    "year": 2026,
-   "durationSec": 60,
+   "durationSec": 173,
    "popularity": 64,
    "addedAt": "2026-12-19",
    "source": {
     "platform": "youtube",
-    "id": "cVz7wn64r3w"
+    "id": "9b5nSJQuplY"
    },
    "curated": false
   },
@@ -55,25 +237,6 @@
    "source": {
     "platform": "youtube",
     "id": "ef59QqqhT0U"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-9b5nSJQuplY",
-   "type": "video",
-   "title": "Raphael Ettedgui & Hawa Diallo - 3rd place All-Stars Jack&Jill Finals - Winter White 2026",
-   "artist": "West Coast Swing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 173,
-   "popularity": 60,
-   "addedAt": "2026-12-19",
-   "source": {
-    "platform": "youtube",
-    "id": "9b5nSJQuplY"
    },
    "curated": false
   },
@@ -181,7 +344,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 289,
-   "popularity": 59,
+   "popularity": 66,
    "addedAt": "2026-12-18",
    "source": {
     "platform": "youtube",
@@ -200,7 +363,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 53,
-   "popularity": 57,
+   "popularity": 59,
    "addedAt": "2026-12-18",
    "source": {
     "platform": "youtube",
@@ -219,7 +382,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 49,
-   "popularity": 51,
+   "popularity": 53,
    "addedAt": "2026-12-18",
    "source": {
     "platform": "youtube",
@@ -540,7 +703,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 56,
-   "popularity": 69,
+   "popularity": 70,
    "addedAt": "2026-12-15",
    "source": {
     "platform": "youtube",
@@ -4093,6 +4256,26 @@
    "curated": false
   },
   {
+   "id": "yt-9kNlXcEMjDY",
+   "type": "video",
+   "title": "Exploring Tandem Charleston Variations! #스윙댄스 #dance #lindyhop #린디합 #jazz #swingdnace",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "charleston",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 90,
+   "popularity": 63,
+   "addedAt": "2026-11-27",
+   "source": {
+    "platform": "youtube",
+    "id": "9kNlXcEMjDY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-jKRrmSjSDkw",
    "type": "video",
    "title": "Savoy Cup 2022 - Advanced Jazz Roots / Charleston Final with The Hot Swing Sextet",
@@ -4108,26 +4291,6 @@
    "source": {
     "platform": "youtube",
     "id": "jKRrmSjSDkw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-9kNlXcEMjDY",
-   "type": "video",
-   "title": "Exploring Tandem Charleston Variations! #스윙댄스 #dance #lindyhop #린디합 #jazz #swingdnace",
-   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
-   "styles": [
-    "charleston",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 90,
-   "popularity": 62,
-   "addedAt": "2026-11-27",
-   "source": {
-    "platform": "youtube",
-    "id": "9kNlXcEMjDY"
    },
    "curated": false
   },
@@ -4894,7 +5057,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 210,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-11-22",
    "source": {
     "platform": "youtube",
@@ -19295,7 +19458,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 482,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-09-17",
    "source": {
     "platform": "youtube",
@@ -37560,7 +37723,8 @@
    "artist": "West Coast Swing Online",
    "styles": [
     "wcs",
-    "jitterbug"
+    "jitterbug",
+    "balboa"
    ],
    "bpm": null,
    "year": 2022,
@@ -40818,7 +40982,7 @@
   },
   {
    "id": "yt-w1GaZgLQIv4",
-   "type": "video",
+   "type": "music",
    "title": "‘Swing Dance’ - HOPE Performance Task (STEM 11A- Obsidian)",
    "artist": "edralyn",
    "styles": [
@@ -41634,7 +41798,7 @@
   },
   {
    "id": "yt-Ll1fCypqfKk",
-   "type": "video",
+   "type": "music",
    "title": "6- and 8-Count Clapping Game - Lindy Hop Musicality training",
    "artist": "Syncopated City",
    "styles": [
@@ -46924,7 +47088,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 192,
-   "popularity": 41,
+   "popularity": 42,
    "addedAt": "2026-07-24",
    "source": {
     "platform": "youtube",
@@ -48262,6 +48426,26 @@
    "curated": false
   },
   {
+   "id": "yt-ZTfxtVj0LVs",
+   "type": "music",
+   "title": "SWING DANCE Performance by Sondre & Tanya - Rock That Swing 2026",
+   "artist": "Sondre & Tanya",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 187,
+   "popularity": 78,
+   "addedAt": "2026-07-18",
+   "source": {
+    "platform": "youtube",
+    "id": "ZTfxtVj0LVs"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-vbXwASHltdU",
    "type": "video",
    "title": "HUSHHH 🤫😎 #improv #westcoastswing",
@@ -48296,26 +48480,6 @@
    "source": {
     "platform": "youtube",
     "id": "vzc80zXZMJw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-ZTfxtVj0LVs",
-   "type": "music",
-   "title": "SWING DANCE Performance by Sondre & Tanya - Rock That Swing 2026",
-   "artist": "Sondre & Tanya",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 187,
-   "popularity": 77,
-   "addedAt": "2026-07-18",
-   "source": {
-    "platform": "youtube",
-    "id": "ZTfxtVj0LVs"
    },
    "curated": false
   },
@@ -56945,7 +57109,7 @@
   },
   {
    "id": "yt-qzc7vY9VTnk",
-   "type": "music",
+   "type": "video",
    "title": "Hellzapoppin' in full color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -57167,7 +57331,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "music",
+   "type": "video",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -57331,7 +57495,7 @@
   },
   {
    "id": "yt-26-1t15R_MU",
-   "type": "music",
+   "type": "video",
    "title": "Sofia Swing Dance Festival 2017 - Adv. J&J Competition (Fast)",
    "artist": "Global Swing Broadcast",
    "styles": [
@@ -58376,7 +58540,7 @@
   },
   {
    "id": "yt-2cUPYkJQ29s",
-   "type": "music",
+   "type": "video",
    "title": "Lindyfest 2016 - Shim Sham",
    "artist": "Houston Swing Dance Society - Lindyfest",
    "styles": [
@@ -59269,7 +59433,7 @@
   },
   {
    "id": "yt-OapkoQEzQS0",
-   "type": "music",
+   "type": "video",
    "title": "Lindy Hop Swing Dance Scene in \"Malcolm X\" 1992",
    "artist": "SwingcatVB",
    "styles": [
@@ -59659,7 +59823,7 @@
   },
   {
    "id": "yt-N1r9nUWnkn0",
-   "type": "music",
+   "type": "video",
    "title": "ELECTRO SWING LINDY HOP DANCE - Sondre & Tanya",
    "artist": "Sondre & Tanya",
    "styles": [
@@ -63228,6 +63392,26 @@
    "curated": false
   },
   {
+   "id": "yt-sCJW4k91Bx4",
+   "type": "video",
+   "title": "Open Lindy Hop Final – Unforgettable Partner Lifts | Camp Hollywood 2024",
+   "artist": "Swing Dancing Phoenix",
+   "styles": [
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 334,
+   "popularity": 62,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "sCJW4k91Bx4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-X1NsXMLl2hw",
    "type": "video",
    "title": "Frankie Manning dancing with Judy Pritchett 1992",
@@ -63434,26 +63618,6 @@
    "source": {
     "platform": "youtube",
     "id": "N-m2waY0g54"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-sCJW4k91Bx4",
-   "type": "video",
-   "title": "Open Lindy Hop Final – Unforgettable Partner Lifts | Camp Hollywood 2024",
-   "artist": "Swing Dancing Phoenix",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 334,
-   "popularity": 61,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "sCJW4k91Bx4"
    },
    "curated": false
   },
@@ -63865,6 +64029,25 @@
    "curated": false
   },
   {
+   "id": "yt-wf_fQpq0VF0",
+   "type": "tutorial",
+   "title": "Balboa Basics: The Most Important Steps To Learn First",
+   "artist": "Swing Dancing Phoenix",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 287,
+   "popularity": 60,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "wf_fQpq0VF0"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-DK4-ph2ehYA",
    "type": "tutorial",
    "title": "2nd Place: Alice & Remy - World Finals Classic - ILHC 2024",
@@ -64156,25 +64339,6 @@
    "source": {
     "platform": "youtube",
     "id": "bBz0DE7liKY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-wf_fQpq0VF0",
-   "type": "tutorial",
-   "title": "Balboa Basics: The Most Important Steps To Learn First",
-   "artist": "Swing Dancing Phoenix",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 287,
-   "popularity": 59,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "wf_fQpq0VF0"
    },
    "curated": false
   },
