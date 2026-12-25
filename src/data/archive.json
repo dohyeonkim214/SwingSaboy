@@ -1,6 +1,336 @@
 {
- "exportedAt": "2026-12-24T18:13:47.471Z",
+ "exportedAt": "2026-12-25T18:13:21.001Z",
  "items": [
+  {
+   "id": "yt-C65KnvF1KN8",
+   "type": "music",
+   "title": "Joscho Stephan  & friends - Beautiful Love",
+   "artist": "Jazz Club Hannover by Gartenheim",
+   "styles": [],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 511,
+   "popularity": 83,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "C65KnvF1KN8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-jfc4rPBufsE",
+   "type": "video",
+   "title": "Swivels with a Partner - For Lindy Hop and Swing Dance",
+   "artist": "Laura Glaess",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 453,
+   "popularity": 68,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "jfc4rPBufsE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-euLsnO81pEY",
+   "type": "video",
+   "title": "Dancing with THE Maria Bileychik 😍🔥 #westcoastswing #socialdancing #improv #slowdancing #dance",
+   "artist": "Keerigan Rudd",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 47,
+   "popularity": 67,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "euLsnO81pEY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt--VGIJu0OPwU",
+   "type": "video",
+   "title": "[1930s Swing Jazz] SAVOY SATURDAY NIGHT — Golden Big Band & Lindy Hop Swing",
+   "artist": "Smoky Velvet Room",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1829,
+   "popularity": 61,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "-VGIJu0OPwU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-qyyqrpDHw8k",
+   "type": "video",
+   "title": "Frankie Manning Peabody",
+   "artist": "Bill Kline",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 99,
+   "popularity": 61,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "qyyqrpDHw8k"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-vudJrGJ3OVI",
+   "type": "music",
+   "title": "How Music Structure Affects Dancing, Part 2 - for Lindy Hop and Swing Dance",
+   "artist": "Laura Glaess",
+   "styles": [],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 726,
+   "popularity": 60,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "vudJrGJ3OVI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-5E_oYF1vQcI",
+   "type": "music",
+   "title": "Lindy, Salsa And Ballroom All Answered Patrick 🕺 Born To Be Alive #shorts",
+   "artist": "DanceDanceDanceParty",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 59,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "5E_oYF1vQcI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-kawU9m1VYKc",
+   "type": "video",
+   "title": "ILHC 2015 - Open Strictly Balboa Finals - Bobby White & Annabel Quisao (USA)",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 133,
+   "popularity": 57,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "kawU9m1VYKc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-UEn2TML6deU",
+   "type": "music",
+   "title": "Retro Dancers Going CRAZY! Storm In My Heart #retrodance #lindyhop #shorts",
+   "artist": "GUYMANITOR",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 57,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "UEn2TML6deU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-b2BfgIPifLg",
+   "type": "video",
+   "title": "Her first All Star final 🎶 · So much fun to dance this one",
+   "artist": "Léo Lorenzo",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 61,
+   "popularity": 55,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "b2BfgIPifLg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-oAVUwo3GYxQ",
+   "type": "music",
+   "title": "Red Fringe And Blue Denim Took The Floor 💃 Born To Be Alive #shorts",
+   "artist": "DanceDanceDanceParty",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 51,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "oAVUwo3GYxQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-9tTXTSyjw9w",
+   "type": "video",
+   "title": "Lindy Bout XI 2017 -  The International  Sh*tstorm - Team Showcase",
+   "artist": "Lindy Bout",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 182,
+   "popularity": 50,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "9tTXTSyjw9w"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-w9Li2gQUWAs",
+   "type": "video",
+   "title": "LINDY HOP -  Showcase Routine",
+   "artist": "Dimitri & Alexsia",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 189,
+   "popularity": 45,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "w9Li2gQUWAs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-HLLT-iuTrpI",
+   "type": "video",
+   "title": "Bored of Jingle Bells? Try it with Charleston 🎄",
+   "artist": "Secrets of Solo",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 54,
+   "popularity": 45,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "HLLT-iuTrpI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-bdEU5ierSc0",
+   "type": "music",
+   "title": "One Dancer Took The Disco Out Into The Street ☀️ Born To Be Alive #shorts",
+   "artist": "DanceDanceDanceParty",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 37,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "bdEU5ierSc0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-ZkHQYG7p4aM",
+   "type": "video",
+   "title": "BCN Shag Festival 2026 - Mix & Match All In Final with Hot Swing Sextet",
+   "artist": "Shag BCN",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 366,
+   "popularity": 35,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "ZkHQYG7p4aM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-p7Fk8OLKnAw",
+   "type": "video",
+   "title": "Monday lindy hop #lindyhop#lindyhopdance#jazz",
+   "artist": "Potato Clips",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 60,
+   "popularity": 34,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "p7Fk8OLKnAw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-gmyNPf36WSc",
+   "type": "tutorial",
+   "title": "Level A Class Recap #7 - Beginning 8-Count Lindy Hop - 12/15/26",
+   "artist": "Portland Swing Project",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 217,
+   "popularity": 23,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "gmyNPf36WSc"
+   },
+   "curated": false
+  },
   {
    "id": "yt-pT2h5WiJ7Qc",
    "type": "tutorial",
@@ -21,6 +351,25 @@
    "curated": false
   },
   {
+   "id": "yt-PJAeVyfbKQo",
+   "type": "video",
+   "title": "Don't try this with strangers 🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 76,
+   "addedAt": "2026-12-24",
+   "source": {
+    "platform": "youtube",
+    "id": "PJAeVyfbKQo"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-scqa31748MI",
    "type": "video",
    "title": "COWBOY CHARLESTON - Line Dance Demo & Walk Through",
@@ -36,25 +385,6 @@
    "source": {
     "platform": "youtube",
     "id": "scqa31748MI"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-PJAeVyfbKQo",
-   "type": "video",
-   "title": "Don't try this with strangers 🤣 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 60,
-   "popularity": 75,
-   "addedAt": "2026-12-24",
-   "source": {
-    "platform": "youtube",
-    "id": "PJAeVyfbKQo"
    },
    "curated": false
   },
@@ -202,7 +532,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 46,
+   "popularity": 47,
    "addedAt": "2026-12-24",
    "source": {
     "platform": "youtube",
@@ -350,7 +680,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 187,
-   "popularity": 71,
+   "popularity": 76,
    "addedAt": "2026-12-23",
    "source": {
     "platform": "youtube",
@@ -657,6 +987,44 @@
    "curated": false
   },
   {
+   "id": "yt-Qjz-vzha3yg",
+   "type": "video",
+   "title": "Thibault Ramirez & Bryn Anderson - The Open 2026 - Champions J&J",
+   "artist": "Thibault and Nicole Ramirez",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 223,
+   "popularity": 55,
+   "addedAt": "2026-12-22",
+   "source": {
+    "platform": "youtube",
+    "id": "Qjz-vzha3yg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-P1m6XY3TVP4",
+   "type": "video",
+   "title": "TOXIC – Britney Spears 🔥 | Thibault & Torri | West Coast Swing",
+   "artist": "Maxime and Torri Zzaoui",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 151,
+   "popularity": 53,
+   "addedAt": "2026-12-22",
+   "source": {
+    "platform": "youtube",
+    "id": "P1m6XY3TVP4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-W0SDS4CuxeE",
    "type": "music",
    "title": "storminmyheart #rocknroll #swingdance #rockabilly #lindyhop #boogiewoogie #retro#viralshorts #shorts",
@@ -676,25 +1044,6 @@
    "curated": false
   },
   {
-   "id": "yt-P1m6XY3TVP4",
-   "type": "video",
-   "title": "TOXIC – Britney Spears 🔥 | Thibault & Torri | West Coast Swing",
-   "artist": "Maxime and Torri Zzaoui",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 151,
-   "popularity": 50,
-   "addedAt": "2026-12-22",
-   "source": {
-    "platform": "youtube",
-    "id": "P1m6XY3TVP4"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-nFnUf8K7mXY",
    "type": "video",
    "title": "Follower mode: ON 🎅 · All Star prelims · Made it to the finals!",
@@ -710,25 +1059,6 @@
    "source": {
     "platform": "youtube",
     "id": "nFnUf8K7mXY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Qjz-vzha3yg",
-   "type": "video",
-   "title": "Thibault Ramirez & Bryn Anderson - The Open 2026 - Champions J&J",
-   "artist": "Thibault and Nicole Ramirez",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 223,
-   "popularity": 48,
-   "addedAt": "2026-12-22",
-   "source": {
-    "platform": "youtube",
-    "id": "Qjz-vzha3yg"
    },
    "curated": false
   },
@@ -1297,25 +1627,6 @@
    "curated": false
   },
   {
-   "id": "yt-dWLMD2Pf_tE",
-   "type": "video",
-   "title": "Warsaw Collegiate Shag Festival 2019 - One Minute Showcase - Tomas & Elke",
-   "artist": "Warsaw Collegiate Shag Festival",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2019,
-   "durationSec": 71,
-   "popularity": 42,
-   "addedAt": "2026-12-20",
-   "source": {
-    "platform": "youtube",
-    "id": "dWLMD2Pf_tE"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-vZ4zBkyMt4g",
    "type": "music",
    "title": "Lindy Hop Mix & Match Finals | Napoli Swing Fest 2026",
@@ -1324,7 +1635,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 751,
-   "popularity": 42,
+   "popularity": 43,
    "addedAt": "2026-12-20",
    "source": {
     "platform": "youtube",
@@ -1343,11 +1654,30 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 200,
-   "popularity": 42,
+   "popularity": 43,
    "addedAt": "2026-12-20",
    "source": {
     "platform": "youtube",
     "id": "0kF-MWHrIuE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-dWLMD2Pf_tE",
+   "type": "video",
+   "title": "Warsaw Collegiate Shag Festival 2019 - One Minute Showcase - Tomas & Elke",
+   "artist": "Warsaw Collegiate Shag Festival",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 71,
+   "popularity": 42,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "dWLMD2Pf_tE"
    },
    "curated": false
   },
@@ -1400,7 +1730,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 70,
+   "popularity": 71,
    "addedAt": "2026-12-19",
    "source": {
     "platform": "youtube",
@@ -1521,6 +1851,25 @@
    "curated": false
   },
   {
+   "id": "yt-Uu2AzrQ_xR0",
+   "type": "tutorial",
+   "title": "KP Rutland & Bryn Anderson - The Open 2026 - 1st Place Classic Division",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 289,
+   "popularity": 70,
+   "addedAt": "2026-12-18",
+   "source": {
+    "platform": "youtube",
+    "id": "Uu2AzrQ_xR0"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-f3UI6I9FQmo",
    "type": "video",
    "title": "What a groove 💓 #improv #westcoastswing",
@@ -1555,25 +1904,6 @@
    "source": {
     "platform": "youtube",
     "id": "xkTJS_IjD6g"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Uu2AzrQ_xR0",
-   "type": "tutorial",
-   "title": "KP Rutland & Bryn Anderson - The Open 2026 - 1st Place Classic Division",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 289,
-   "popularity": 66,
-   "addedAt": "2026-12-18",
-   "source": {
-    "platform": "youtube",
-    "id": "Uu2AzrQ_xR0"
    },
    "curated": false
   },
@@ -4493,7 +4823,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 48,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-12-01",
    "source": {
     "platform": "youtube",
@@ -10912,7 +11242,7 @@
    "bpm": null,
    "year": 2015,
    "durationSec": 314,
-   "popularity": 90,
+   "popularity": 91,
    "addedAt": "2026-10-25",
    "source": {
     "platform": "youtube",
@@ -14028,7 +14358,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 177,
-   "popularity": 40,
+   "popularity": 41,
    "addedAt": "2026-10-11",
    "source": {
     "platform": "youtube",
@@ -15199,7 +15529,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1616,
-   "popularity": 49,
+   "popularity": 50,
    "addedAt": "2026-10-07",
    "source": {
     "platform": "youtube",
@@ -36441,7 +36771,7 @@
   },
   {
    "id": "yt-lolkFAMeifQ",
-   "type": "video",
+   "type": "music",
    "title": "Improvised west coast swing: Macarena 😂 They showed the DJ 👌 Lauren Jones & Tzi Yi Wee #dance",
    "artist": "Affinity Swing",
    "styles": [
@@ -36461,7 +36791,7 @@
   },
   {
    "id": "yt-PsGh3cHHqZs",
-   "type": "music",
+   "type": "video",
    "title": "More than 270 Millions of Views across platforms 😱 Aye Macarena !",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -37520,7 +37850,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -39982,6 +40312,26 @@
    "curated": false
   },
   {
+   "id": "yt-iaotmjaUsiY",
+   "type": "video",
+   "title": "Ryan Boz & Bryn Anderson - 1st place All Star/Champions Strictly Swing - Jack&Jill O'Rama 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "jitterbug",
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 320,
+   "popularity": 67,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "iaotmjaUsiY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-BL7Iwl7Witw",
    "type": "tutorial",
    "title": "WEST COAST SWING BASICS - Master the Footwork!",
@@ -40035,26 +40385,6 @@
    "source": {
     "platform": "youtube",
     "id": "DQAtkeBEF-Y"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-iaotmjaUsiY",
-   "type": "video",
-   "title": "Ryan Boz & Bryn Anderson - 1st place All Star/Champions Strictly Swing - Jack&Jill O'Rama 2026",
-   "artist": "West Coast Swing",
-   "styles": [
-    "jitterbug",
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 320,
-   "popularity": 66,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "iaotmjaUsiY"
    },
    "curated": false
   },
@@ -42227,7 +42557,7 @@
   },
   {
    "id": "yt-HYVE4SHDZNw",
-   "type": "music",
+   "type": "tutorial",
    "title": "1st Place Classic 2025 - The Open World Swing Dance Championships - Sean & Alyssa McKeever",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -42247,7 +42577,7 @@
   },
   {
    "id": "yt-kI3KpdD2X0U",
-   "type": "music",
+   "type": "video",
    "title": "1ST PLACE - Keerigan & Mia - Wild Wild Westie 2025",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -43024,7 +43354,7 @@
   },
   {
    "id": "yt-Ll1fCypqfKk",
-   "type": "video",
+   "type": "music",
    "title": "6- and 8-Count Clapping Game - Lindy Hop Musicality training",
    "artist": "Syncopated City",
    "styles": [
@@ -45820,7 +46150,7 @@
   },
   {
    "id": "yt-LQxHfEjBhh0",
-   "type": "video",
+   "type": "music",
    "title": "She lit up the ballroom 🤩🔥😍 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -45842,7 +46172,7 @@
   },
   {
    "id": "yt-2PyDM6B_5_Q",
-   "type": "music",
+   "type": "video",
    "title": "I guess we really can swing to ANYTHING 😂 West Coast Swing Improv #dance",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -49517,7 +49847,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "video",
+   "type": "music",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -57435,7 +57765,7 @@
   },
   {
    "id": "yt-rb7rp9FhD64",
-   "type": "music",
+   "type": "video",
    "title": "The way the crowd went oooOOOH 😆 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -58358,7 +58688,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -58382,7 +58712,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "music",
+   "type": "video",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -58472,7 +58802,7 @@
   },
   {
    "id": "yt-mw2QbbD5rc8",
-   "type": "music",
+   "type": "video",
    "title": "🧊🧊👶 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -58558,7 +58888,7 @@
   },
   {
    "id": "yt-XBJXSwJtx9o",
-   "type": "music",
+   "type": "video",
    "title": "Fast feet vintage viral \"Paris Jazz Roots Dance Jam\" in 2015 (part)",
    "artist": "Secrets of Solo",
    "styles": [
@@ -59198,7 +59528,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "music",
+   "type": "video",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -59737,7 +60067,7 @@
    "bpm": null,
    "year": 2016,
    "durationSec": 185,
-   "popularity": 84,
+   "popularity": 85,
    "addedAt": "2026-07-04",
    "source": {
     "platform": "youtube",
@@ -59767,7 +60097,7 @@
   },
   {
    "id": "yt-2cUPYkJQ29s",
-   "type": "music",
+   "type": "video",
    "title": "Lindyfest 2016 - Shim Sham",
    "artist": "Houston Swing Dance Society - Lindyfest",
    "styles": [
@@ -61051,7 +61381,7 @@
   },
   {
    "id": "yt-N1r9nUWnkn0",
-   "type": "music",
+   "type": "video",
    "title": "ELECTRO SWING LINDY HOP DANCE - Sondre & Tanya",
    "artist": "Sondre & Tanya",
    "styles": [
@@ -65556,7 +65886,7 @@
    "id": "yt-bBz0DE7liKY",
    "type": "tutorial",
    "title": "Beginner Shuffle Dance Tutorial (The Charleston)",
-   "artist": "DNCR Dance Tutorials",
+   "artist": "Dance Tutorials Live",
    "styles": [
     "charleston"
    ],
@@ -67337,6 +67667,25 @@
    "curated": false
   },
   {
+   "id": "yt-MrGDS7MjyCk",
+   "type": "video",
+   "title": "Balboa switch with Marina Pereleshina 💜💚",
+   "artist": "Marina Alekseeva ",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 55,
+   "popularity": 53,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "MrGDS7MjyCk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bpoASH6KcB0",
    "type": "video",
    "title": "Boulder Swing Dance Savoy Style Lindy Hop Week 1",
@@ -67508,25 +67857,6 @@
    "source": {
     "platform": "youtube",
     "id": "-d-6i-_n5Bo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-MrGDS7MjyCk",
-   "type": "video",
-   "title": "Balboa switch with Marina Pereleshina 💜💚",
-   "artist": "Marina Alekseeva ",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 55,
-   "popularity": 52,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "MrGDS7MjyCk"
    },
    "curated": false
   },
