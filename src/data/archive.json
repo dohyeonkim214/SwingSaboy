@@ -1,6 +1,397 @@
 {
- "exportedAt": "2026-12-25T18:13:21.001Z",
+ "exportedAt": "2026-12-26T18:12:27.083Z",
  "items": [
+  {
+   "id": "yt-RG8UBM_JLDU",
+   "type": "video",
+   "title": "Stephen Sayer and Karine Hermes Camp Hollywood 2016 Showcase",
+   "artist": "Pascal De Maria",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2016,
+   "durationSec": 161,
+   "popularity": 82,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "RG8UBM_JLDU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-PPmo_9J8mTE",
+   "type": "music",
+   "title": "Iswing Mo Ako ( Remix ) | Dance Workout | KINGZ KREW",
+   "artist": "KINGZ KREW",
+   "styles": [],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 170,
+   "popularity": 80,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "PPmo_9J8mTE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-_LxamkqVd_c",
+   "type": "video",
+   "title": "amazing 👏",
+   "artist": "Slawek Sz.",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 127,
+   "popularity": 64,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "_LxamkqVd_c"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-xCWaX5MMsnU",
+   "type": "video",
+   "title": "2017 All Balboa Weekend Open ACBC Finals",
+   "artist": "allbalboaweekend",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 1378,
+   "popularity": 58,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "xCWaX5MMsnU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-hpsWHIlpn5o",
+   "type": "video",
+   "title": "Slow Balboa w/ Valentina & Clément",
+   "artist": "Swing Base",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 53,
+   "popularity": 55,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "hpsWHIlpn5o"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-WSpIR6qVoyY",
+   "type": "video",
+   "title": "Markus and Alexis - Wild Wild Westie 2026 - Champions Jack and Jill 1st Place",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 191,
+   "popularity": 55,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "WSpIR6qVoyY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-fiQHARlSsU8",
+   "type": "video",
+   "title": "Mette and Andreas teachers intro Bal-love Xmas 2020",
+   "artist": "Andreas Olsson",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 196,
+   "popularity": 51,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "fiQHARlSsU8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-dVQmTPGHUoY",
+   "type": "tutorial",
+   "title": "Shag #dance #swingdance #스윙댄스 #lindyhop #dancetutorial #balboa #dancestudio #danceclass #린디합",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 54,
+   "popularity": 50,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "dVQmTPGHUoY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-LzcLjwq5OA8",
+   "type": "video",
+   "title": "Balboa - #swingdance #스윙댄스 #dance #jazz",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 47,
+   "popularity": 49,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "LzcLjwq5OA8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-39FsvP2AbXc",
+   "type": "video",
+   "title": "Solo Jazz Routine by Soochan Lee / Steppin' Into Swing Society",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 125,
+   "popularity": 49,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "39FsvP2AbXc"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt--XHXiqUWv-A",
+   "type": "music",
+   "title": "II V I in C - every 8 bars (Jazz/Swing feel) 120 bpm : Backing Track",
+   "artist": "Guitare Improvisation",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 339,
+   "popularity": 49,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "-XHXiqUWv-A"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Chh4kncHHHM",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 47,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "Chh4kncHHHM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-XePrx3k0LpU",
+   "type": "video",
+   "title": "Just the right amount of sass 💖😌 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 47,
+   "popularity": 44,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "XePrx3k0LpU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Y0OvJrp5FK8",
+   "type": "video",
+   "title": "Korea Balboa Weekend2026 - Sasha & Yulia instructor demo #balboadance  #swingdance #koreabalboa",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 181,
+   "popularity": 43,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "Y0OvJrp5FK8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-vySxH0aZC3Y",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #balboaseoul #dance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 42,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "vySxH0aZC3Y"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-6VL_1VyolJA",
+   "type": "music",
+   "title": "New Year's Gonna Shine - The Velvetones (Official Music Video) 🥂 1950s New Year's Eve Song",
+   "artist": "The Velvetones",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 201,
+   "popularity": 42,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "6VL_1VyolJA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-NcN2WtDli34",
+   "type": "video",
+   "title": "Rolf Hegrand & Chloe Winzar - All-Stars Jack&Jill Finals - Winter White 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 154,
+   "popularity": 40,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "NcN2WtDli34"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-F37b6OsozAg",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #swingdance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 61,
+   "popularity": 38,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "F37b6OsozAg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-25aFdBlKzZE",
+   "type": "video",
+   "title": "Mix & Match Finals at Shag Delight 2024",
+   "artist": "Basel Jitterbugs",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 232,
+   "popularity": 37,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "25aFdBlKzZE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-8rU4ceZOr4s",
+   "type": "video",
+   "title": "Lindy Hop Mix & Match Big Money 2026   Finals Spotlights",
+   "artist": "CSC Canadian Swing Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 615,
+   "popularity": 20,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "8rU4ceZOr4s"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-9nHIBKOtaOM",
+   "type": "music",
+   "title": "[JAZZ STANDARD] All of Me (C, 154bpm, Swing) I Multi-Track Backing Track",
+   "artist": "JAMMATES",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 231,
+   "popularity": 17,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "9nHIBKOtaOM"
+   },
+   "curated": false
+  },
   {
    "id": "yt-C65KnvF1KN8",
    "type": "music",
@@ -15,6 +406,25 @@
    "source": {
     "platform": "youtube",
     "id": "C65KnvF1KN8"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-UEn2TML6deU",
+   "type": "music",
+   "title": "Retro Dancers Going CRAZY! Storm In My Heart #retrodance #lindyhop #shorts",
+   "artist": "GUYMANITOR",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 50,
+   "popularity": 73,
+   "addedAt": "2026-12-25",
+   "source": {
+    "platform": "youtube",
+    "id": "UEn2TML6deU"
    },
    "curated": false
   },
@@ -144,23 +554,6 @@
    "source": {
     "platform": "youtube",
     "id": "kawU9m1VYKc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-UEn2TML6deU",
-   "type": "music",
-   "title": "Retro Dancers Going CRAZY! Storm In My Heart #retrodance #lindyhop #shorts",
-   "artist": "GUYMANITOR",
-   "styles": [],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 50,
-   "popularity": 57,
-   "addedAt": "2026-12-25",
-   "source": {
-    "platform": "youtube",
-    "id": "UEn2TML6deU"
    },
    "curated": false
   },
@@ -361,7 +754,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 76,
+   "popularity": 77,
    "addedAt": "2026-12-24",
    "source": {
     "platform": "youtube",
@@ -959,7 +1352,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 52,
-   "popularity": 57,
+   "popularity": 58,
    "addedAt": "2026-12-22",
    "source": {
     "platform": "youtube",
@@ -1414,7 +1807,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 292,
-   "popularity": 54,
+   "popularity": 55,
    "addedAt": "2026-12-21",
    "source": {
     "platform": "youtube",
@@ -2231,6 +2624,25 @@
    "curated": false
   },
   {
+   "id": "yt-Xbx7nitV4R4",
+   "type": "video",
+   "title": "It WORKED 🤣🤣🤣 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 72,
+   "addedAt": "2026-12-15",
+   "source": {
+    "platform": "youtube",
+    "id": "Xbx7nitV4R4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-v9wUq6NleyY",
    "type": "music",
    "title": "Storm In My Heart | Retro Dance And Music Lyrics #nostalgia #lyrics #shorts #viral #memorygroove",
@@ -2244,25 +2656,6 @@
    "source": {
     "platform": "youtube",
     "id": "v9wUq6NleyY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Xbx7nitV4R4",
-   "type": "video",
-   "title": "It WORKED 🤣🤣🤣 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 56,
-   "popularity": 71,
-   "addedAt": "2026-12-15",
-   "source": {
-    "platform": "youtube",
-    "id": "Xbx7nitV4R4"
    },
    "curated": false
   },
@@ -4994,7 +5387,7 @@
    "bpm": null,
    "year": 2023,
    "durationSec": 164,
-   "popularity": 38,
+   "popularity": 39,
    "addedAt": "2026-11-30",
    "source": {
     "platform": "youtube",
@@ -14189,7 +14582,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 199,
-   "popularity": 48,
+   "popularity": 49,
    "addedAt": "2026-10-12",
    "source": {
     "platform": "youtube",
@@ -31732,7 +32125,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 380,
-   "popularity": 33,
+   "popularity": 34,
    "addedAt": "2026-08-17",
    "source": {
     "platform": "youtube",
@@ -36909,7 +37302,7 @@
   },
   {
    "id": "yt-w-_cMoscSuc",
-   "type": "video",
+   "type": "music",
    "title": "Unbelievable improvised West Coast Swing performance",
    "artist": "The Urban Herald",
    "styles": [
@@ -37850,7 +38243,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "video",
+   "type": "music",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -42538,7 +42931,7 @@
   },
   {
    "id": "yt-w1GaZgLQIv4",
-   "type": "music",
+   "type": "video",
    "title": "‘Swing Dance’ - HOPE Performance Task (STEM 11A- Obsidian)",
    "artist": "edralyn",
    "styles": [
@@ -43354,7 +43747,7 @@
   },
   {
    "id": "yt-Ll1fCypqfKk",
-   "type": "music",
+   "type": "video",
    "title": "6- and 8-Count Clapping Game - Lindy Hop Musicality training",
    "artist": "Syncopated City",
    "styles": [
@@ -46150,7 +46543,7 @@
   },
   {
    "id": "yt-LQxHfEjBhh0",
-   "type": "music",
+   "type": "video",
    "title": "She lit up the ballroom 🤩🔥😍 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -49847,7 +50240,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "music",
+   "type": "video",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -51823,7 +52216,7 @@
    "bpm": null,
    "year": 2015,
    "durationSec": 59,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-07-14",
    "source": {
     "platform": "youtube",
@@ -58688,7 +59081,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -59052,7 +59445,7 @@
   },
   {
    "id": "yt-26-1t15R_MU",
-   "type": "music",
+   "type": "video",
    "title": "Sofia Swing Dance Festival 2017 - Adv. J&J Competition (Fast)",
    "artist": "Global Swing Broadcast",
    "styles": [
@@ -59528,7 +59921,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "video",
+   "type": "music",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -60097,7 +60490,7 @@
   },
   {
    "id": "yt-2cUPYkJQ29s",
-   "type": "video",
+   "type": "music",
    "title": "Lindyfest 2016 - Shim Sham",
    "artist": "Houston Swing Dance Society - Lindyfest",
    "styles": [
@@ -60621,7 +61014,8 @@
    "styles": [
     "lindy",
     "lindy8",
-    "lindy6"
+    "lindy6",
+    "jitterbug"
    ],
    "bpm": null,
    "year": 2012,
@@ -61381,7 +61775,7 @@
   },
   {
    "id": "yt-N1r9nUWnkn0",
-   "type": "video",
+   "type": "music",
    "title": "ELECTRO SWING LINDY HOP DANCE - Sondre & Tanya",
    "artist": "Sondre & Tanya",
    "styles": [
@@ -63355,6 +63749,25 @@
    "curated": false
   },
   {
+   "id": "yt-XgtEOjyEmpY",
+   "type": "tutorial",
+   "title": "How to Dance 1920's Squat Charleston - Solo Jazz / Swing Dance",
+   "artist": "Syncopated City",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 480,
+   "popularity": 68,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "XgtEOjyEmpY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-D9aOifM0CWs",
    "type": "video",
    "title": "Midwest Lindyfest 2013 - Social Lindy Hop - Ryan Calloway & Ann Mony",
@@ -63432,25 +63845,6 @@
    "source": {
     "platform": "youtube",
     "id": "t9zLv79Q9uU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-XgtEOjyEmpY",
-   "type": "tutorial",
-   "title": "How to Dance 1920's Squat Charleston - Solo Jazz / Swing Dance",
-   "artist": "Syncopated City",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2021,
-   "durationSec": 480,
-   "popularity": 67,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "XgtEOjyEmpY"
    },
    "curated": false
   },
@@ -67686,6 +68080,25 @@
    "curated": false
   },
   {
+   "id": "yt-MNLC1saClbU",
+   "type": "video",
+   "title": "Bal Swing move for Int+ level | Balboa recap with Abeth & Martynas",
+   "artist": "Martynas Stonys",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 101,
+   "popularity": 53,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "MNLC1saClbU"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-bpoASH6KcB0",
    "type": "video",
    "title": "Boulder Swing Dance Savoy Style Lindy Hop Week 1",
@@ -67760,25 +68173,6 @@
    "source": {
     "platform": "youtube",
     "id": "m4jNEfLmNtY"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-MNLC1saClbU",
-   "type": "video",
-   "title": "Bal Swing move for Int+ level | Balboa recap with Abeth & Martynas",
-   "artist": "Martynas Stonys",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2020,
-   "durationSec": 101,
-   "popularity": 52,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "MNLC1saClbU"
    },
    "curated": false
   },
@@ -68302,6 +68696,25 @@
    "curated": false
   },
   {
+   "id": "yt-ggBdWsduh68",
+   "type": "video",
+   "title": "Shag Turns and Tandem 🏋️‍♀️",
+   "artist": "Let It Swing",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 137,
+   "popularity": 51,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "ggBdWsduh68"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-zU8EjY2JfNM",
    "type": "video",
    "title": "The Big Apple at the Savoy, 1938",
@@ -68453,25 +68866,6 @@
    "source": {
     "platform": "youtube",
     "id": "FZFHqz08ZAg"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-ggBdWsduh68",
-   "type": "video",
-   "title": "Shag Turns and Tandem 🏋️‍♀️",
-   "artist": "Let It Swing",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2022,
-   "durationSec": 137,
-   "popularity": 50,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "ggBdWsduh68"
    },
    "curated": false
   },
@@ -70615,6 +71009,25 @@
    "curated": false
   },
   {
+   "id": "yt-r9xGQapq1Kk",
+   "type": "video",
+   "title": "Collegiate Shag Trailer | Steve & Chanzie Vol. 1",
+   "artist": "Summer Jamboree Dance Academy",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 49,
+   "popularity": 44,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "r9xGQapq1Kk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Codr0Tz-h3o",
    "type": "video",
    "title": "Lindy Hop Montage",
@@ -70956,25 +71369,6 @@
    "source": {
     "platform": "youtube",
     "id": "jUL251aj2l4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-r9xGQapq1Kk",
-   "type": "video",
-   "title": "Collegiate Shag Trailer | Steve & Chanzie Vol. 1",
-   "artist": "Summer Jamboree Dance Academy",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 49,
-   "popularity": 43,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "r9xGQapq1Kk"
    },
    "curated": false
   },
