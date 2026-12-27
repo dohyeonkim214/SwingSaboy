@@ -1,6 +1,135 @@
 {
- "exportedAt": "2026-12-26T18:12:27.083Z",
+ "exportedAt": "2026-12-27T18:12:30.933Z",
  "items": [
+  {
+   "id": "yt-WkJoP2PLe6g",
+   "type": "video",
+   "title": "RTSF 2017 - Chandrae & Stephen",
+   "artist": "RockThatSwing",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 191,
+   "popularity": 92,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "WkJoP2PLe6g"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-B2y30snlNTo",
+   "type": "music",
+   "title": "Swing Jazz Walks in D major | Guitar Backing Track",
+   "artist": "AUsher Jam Tracks",
+   "styles": [],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 605,
+   "popularity": 78,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "B2y30snlNTo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-dXQ970j7c7w",
+   "type": "music",
+   "title": "Bags' Groove / 140 bpm (Jazz/Swing feel) : Backing Track",
+   "artist": "Guitare Improvisation",
+   "styles": [],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 304,
+   "popularity": 76,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "dXQ970j7c7w"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-UBAZtqH9eFs",
+   "type": "video",
+   "title": "A little improv in France with a special guest 🐦 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 58,
+   "popularity": 69,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "UBAZtqH9eFs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-4wFOsQbF74k",
+   "type": "video",
+   "title": "BCN Shag Festival 2026 - Saturday Opening",
+   "artist": "Shag BCN",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 197,
+   "popularity": 39,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "4wFOsQbF74k"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-EV1wSQnGo74",
+   "type": "video",
+   "title": "Mix & Match Lindy Hop Advanced 2026 FINALS - SPOTLIGHTS",
+   "artist": "CSC Canadian Swing Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 648,
+   "popularity": 33,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "EV1wSQnGo74"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-PwBTRRBu9tk",
+   "type": "tutorial",
+   "title": "Master the Basic West Coast Swing Steps for Beginners",
+   "artist": "West Coast Swing Online",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1161,
+   "popularity": 29,
+   "addedAt": "2026-12-27",
+   "source": {
+    "platform": "youtube",
+    "id": "PwBTRRBu9tk"
+   },
+   "curated": false
+  },
   {
    "id": "yt-RG8UBM_JLDU",
    "type": "video",
@@ -53,6 +182,25 @@
    "source": {
     "platform": "youtube",
     "id": "_LxamkqVd_c"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-NcN2WtDli34",
+   "type": "video",
+   "title": "Rolf Hegrand & Chloe Winzar - All-Stars Jack&Jill Finals - Winter White 2026",
+   "artist": "West Coast Swing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 154,
+   "popularity": 64,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "NcN2WtDli34"
    },
    "curated": false
   },
@@ -217,7 +365,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 58,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-12-26",
    "source": {
     "platform": "youtube",
@@ -245,6 +393,25 @@
    "curated": false
   },
   {
+   "id": "yt-vySxH0aZC3Y",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #balboaseoul #dance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 44,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "vySxH0aZC3Y"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Y0OvJrp5FK8",
    "type": "video",
    "title": "Korea Balboa Weekend2026 - Sasha & Yulia instructor demo #balboadance  #swingdance #koreabalboa",
@@ -264,25 +431,6 @@
    "curated": false
   },
   {
-   "id": "yt-vySxH0aZC3Y",
-   "type": "tutorial",
-   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #balboaseoul #dance",
-   "artist": "Korea Balboa",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 56,
-   "popularity": 42,
-   "addedAt": "2026-12-26",
-   "source": {
-    "platform": "youtube",
-    "id": "vySxH0aZC3Y"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-6VL_1VyolJA",
    "type": "music",
    "title": "New Year's Gonna Shine - The Velvetones (Official Music Video) 🥂 1950s New Year's Eve Song",
@@ -296,25 +444,6 @@
    "source": {
     "platform": "youtube",
     "id": "6VL_1VyolJA"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-NcN2WtDli34",
-   "type": "video",
-   "title": "Rolf Hegrand & Chloe Winzar - All-Stars Jack&Jill Finals - Winter White 2026",
-   "artist": "West Coast Swing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 154,
-   "popularity": 40,
-   "addedAt": "2026-12-26",
-   "source": {
-    "platform": "youtube",
-    "id": "NcN2WtDli34"
    },
    "curated": false
   },
@@ -420,7 +549,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 50,
-   "popularity": 73,
+   "popularity": 78,
    "addedAt": "2026-12-25",
    "source": {
     "platform": "youtube",
@@ -1073,7 +1202,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 187,
-   "popularity": 76,
+   "popularity": 78,
    "addedAt": "2026-12-23",
    "source": {
     "platform": "youtube",
@@ -1352,7 +1481,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 52,
-   "popularity": 58,
+   "popularity": 59,
    "addedAt": "2026-12-22",
    "source": {
     "platform": "youtube",
@@ -2875,7 +3004,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 2238,
-   "popularity": 64,
+   "popularity": 65,
    "addedAt": "2026-12-14",
    "source": {
     "platform": "youtube",
@@ -3916,6 +4045,25 @@
    "curated": false
   },
   {
+   "id": "yt-RIrG07aMeBY",
+   "type": "video",
+   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
+   "artist": "MyCharleston",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 66,
+   "popularity": 35,
+   "addedAt": "2026-12-09",
+   "source": {
+    "platform": "youtube",
+    "id": "RIrG07aMeBY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-lzoG1nYL0IU",
    "type": "tutorial",
    "title": "Wrapping It Up – Beginner Charleston Dance Routine with Ksenia Parkhatskaya | MyCharleston",
@@ -3931,25 +4079,6 @@
    "source": {
     "platform": "youtube",
     "id": "lzoG1nYL0IU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-RIrG07aMeBY",
-   "type": "video",
-   "title": "Till Tom Special – Intermediate Solo Jazz Dance Routine with Ksenia Parkhatskaya   MyCharleston",
-   "artist": "MyCharleston",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 66,
-   "popularity": 34,
-   "addedAt": "2026-12-09",
-   "source": {
-    "platform": "youtube",
-    "id": "RIrG07aMeBY"
    },
    "curated": false
   },
@@ -5986,7 +6115,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 64,
-   "popularity": 49,
+   "popularity": 50,
    "addedAt": "2026-11-28",
    "source": {
     "platform": "youtube",
@@ -11138,6 +11267,25 @@
    "curated": false
   },
   {
+   "id": "yt-1XscgRaNMwI",
+   "type": "video",
+   "title": "WCS Improvisation in 5 Easy Steps!",
+   "artist": "West Coast Swing Online",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 373,
+   "popularity": 54,
+   "addedAt": "2026-10-29",
+   "source": {
+    "platform": "youtube",
+    "id": "1XscgRaNMwI"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-2QtXJqHOGMQ",
    "type": "tutorial",
    "title": "How to Do Charlestons",
@@ -11153,25 +11301,6 @@
    "source": {
     "platform": "youtube",
     "id": "2QtXJqHOGMQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-1XscgRaNMwI",
-   "type": "video",
-   "title": "WCS Improvisation in 5 Easy Steps!",
-   "artist": "West Coast Swing Online",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 373,
-   "popularity": 53,
-   "addedAt": "2026-10-29",
-   "source": {
-    "platform": "youtube",
-    "id": "1XscgRaNMwI"
    },
    "curated": false
   },
@@ -37184,7 +37313,7 @@
   },
   {
    "id": "yt-PsGh3cHHqZs",
-   "type": "video",
+   "type": "music",
    "title": "More than 270 Millions of Views across platforms 😱 Aye Macarena !",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -37302,7 +37431,7 @@
   },
   {
    "id": "yt-w-_cMoscSuc",
-   "type": "music",
+   "type": "video",
    "title": "Unbelievable improvised West Coast Swing performance",
    "artist": "The Urban Herald",
    "styles": [
@@ -38243,7 +38372,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -39161,7 +39290,7 @@
   },
   {
    "id": "yt-am3PmylTbDg",
-   "type": "music",
+   "type": "video",
    "title": "Thibault and Nicole Ramirez - 1st Place Showcase - The Open Swing Dance Championships 2024",
    "artist": "Thibault and Nicole Ramirez",
    "styles": [
@@ -39941,7 +40070,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 61,
-   "popularity": 75,
+   "popularity": 76,
    "addedAt": "2026-08-05",
    "source": {
     "platform": "youtube",
@@ -44380,6 +44509,25 @@
    "curated": false
   },
   {
+   "id": "yt-dt2zXR9QZEQ",
+   "type": "video",
+   "title": "Jitterbug Swing Fundamentals | Steps Only",
+   "artist": "DrDanceRight",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 266,
+   "popularity": 60,
+   "addedAt": "2026-08-03",
+   "source": {
+    "platform": "youtube",
+    "id": "dt2zXR9QZEQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-ULijjjN17iY",
    "type": "tutorial",
    "title": "Lindy Hop introduction lesson : 6 beat & Lindy charleston",
@@ -44415,25 +44563,6 @@
    "source": {
     "platform": "youtube",
     "id": "hF8Gv3KTww4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-dt2zXR9QZEQ",
-   "type": "video",
-   "title": "Jitterbug Swing Fundamentals | Steps Only",
-   "artist": "DrDanceRight",
-   "styles": [
-    "jitterbug"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 266,
-   "popularity": 59,
-   "addedAt": "2026-08-03",
-   "source": {
-    "platform": "youtube",
-    "id": "dt2zXR9QZEQ"
    },
    "curated": false
   },
@@ -46543,7 +46672,7 @@
   },
   {
    "id": "yt-LQxHfEjBhh0",
-   "type": "video",
+   "type": "music",
    "title": "She lit up the ballroom 🤩🔥😍 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -48905,7 +49034,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 125,
-   "popularity": 53,
+   "popularity": 54,
    "addedAt": "2026-07-24",
    "source": {
     "platform": "youtube",
@@ -52790,7 +52919,7 @@
   },
   {
    "id": "yt-PyzkLRrZTCQ",
-   "type": "music",
+   "type": "video",
    "title": "Can’t believe we literally just met 😅 #westcoastswing #dance #competition #improv #randomsong",
    "artist": "Keerigan Rudd",
    "styles": [
@@ -55850,7 +55979,7 @@
    "bpm": null,
    "year": 2019,
    "durationSec": 163,
-   "popularity": 71,
+   "popularity": 72,
    "addedAt": "2026-07-08",
    "source": {
     "platform": "youtube",
@@ -59059,7 +59188,7 @@
   },
   {
    "id": "yt-qzc7vY9VTnk",
-   "type": "video",
+   "type": "music",
    "title": "Hellzapoppin' in full color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -59081,7 +59210,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -59921,7 +60050,7 @@
   },
   {
    "id": "yt-gc5fOmnB1z4",
-   "type": "music",
+   "type": "video",
    "title": "OUR FIRST DANCE (Lindy Hop)",
    "artist": "The FamLee Life",
    "styles": [
@@ -64861,6 +64990,27 @@
    "curated": false
   },
   {
+   "id": "yt--N7fHNJNFyw",
+   "type": "tutorial",
+   "title": "Lindy Hop | Remy & Moe – Lesson 1 \"Six Counts Basic Moves\"",
+   "artist": "Summer Jamboree Dance Academy",
+   "styles": [
+    "lindy",
+    "lindy6",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 641,
+   "popularity": 64,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "-N7fHNJNFyw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Xzffomp9PsI",
    "type": "video",
    "title": "Five Tips for Leaders (swing dance)",
@@ -65070,27 +65220,6 @@
    "source": {
     "platform": "youtube",
     "id": "VJB5FU5V4wU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt--N7fHNJNFyw",
-   "type": "tutorial",
-   "title": "Lindy Hop | Remy & Moe – Lesson 1 \"Six Counts Basic Moves\"",
-   "artist": "Summer Jamboree Dance Academy",
-   "styles": [
-    "lindy",
-    "lindy6",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 641,
-   "popularity": 63,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "-N7fHNJNFyw"
    },
    "curated": false
   },
