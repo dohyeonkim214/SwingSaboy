@@ -1,6 +1,287 @@
 {
- "exportedAt": "2026-12-28T18:13:37.514Z",
+ "exportedAt": "2026-12-29T18:13:42.195Z",
  "items": [
+  {
+   "id": "yt-voI65I7d9bA",
+   "type": "video",
+   "title": "ILHC 2014 - Pro Showcase - Remy Kouakou Kouame & Vincenzo Fesi",
+   "artist": "The International Lindy Hop Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2014,
+   "durationSec": 283,
+   "popularity": 71,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "voI65I7d9bA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-3x1drEBTUtw",
+   "type": "video",
+   "title": "Tribute to Frankie Manning - Swedes in New York City",
+   "artist": "Mandi Gould",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 230,
+   "popularity": 58,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "3x1drEBTUtw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-jTaelTeAJZk",
+   "type": "video",
+   "title": "What a tease 😋😂 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 52,
+   "popularity": 58,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "jTaelTeAJZk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-KrxOlCzzW5Y",
+   "type": "video",
+   "title": "Lindy Hop Mini Routine Solo Jazz / Hit That Jive, Jack - Hot Shooters",
+   "artist": "Santi Arana",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 51,
+   "popularity": 52,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "KrxOlCzzW5Y"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-RnqWGe1jBwQ",
+   "type": "video",
+   "title": "Singapore Lindy Revolution 2017 Teachers' Showcase Caleb Teicher",
+   "artist": "Taufan Rusli",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 294,
+   "popularity": 51,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "RnqWGe1jBwQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-dHjJi5wjBJU",
+   "type": "video",
+   "title": "After We Found the Song It Just WENT 🔥",
+   "artist": "Keerigan Rudd",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 55,
+   "popularity": 49,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "dHjJi5wjBJU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-aGh671PBDqI",
+   "type": "video",
+   "title": "Red Shufflers Everyday | Balboa | Part 1/3",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 55,
+   "popularity": 48,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "aGh671PBDqI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-fhDyF-zmpQk",
+   "type": "video",
+   "title": "Paris Spring Balboa 2026 : Kat & Vinnie (Friday)",
+   "artist": "VinnieKatSwing",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 48,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "fhDyF-zmpQk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-rvlrTk7G3bQ",
+   "type": "video",
+   "title": "2022 Camp Hollywood  - NJC Open Balboa Finals",
+   "artist": "Joe N Dancer",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 432,
+   "popularity": 48,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "rvlrTk7G3bQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-O5iDGAGKHJ0",
+   "type": "video",
+   "title": "2008 Seattle Balboa Swing Festival Contest - Video 2 of 4",
+   "artist": "David Soltysik",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2008,
+   "durationSec": 405,
+   "popularity": 48,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "O5iDGAGKHJ0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-6-CkJnY0a-E",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #swingdance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 61,
+   "popularity": 44,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "6-CkJnY0a-E"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-TvdamOw883I",
+   "type": "video",
+   "title": "\"Go To Work\" KP & Tatiana's Encore Dance from MADjam 2026!",
+   "artist": "Dance Jam Productions",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 59,
+   "popularity": 41,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "TvdamOw883I"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-J6GFrPbX4C0",
+   "type": "music",
+   "title": "Vintage Evening Radio Jazz – 1930s 1940s Smooth Swing & Vinyl Background Music",
+   "artist": "PicoPlay Kids",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 665,
+   "popularity": 41,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "J6GFrPbX4C0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-b0QAr2SRrRQ",
+   "type": "video",
+   "title": "Advanced Balboa Mix & Match Finals | The Snowball 2025",
+   "artist": "Slava Bogatov",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 517,
+   "popularity": 39,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "b0QAr2SRrRQ"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-rF2KEef4oyg",
+   "type": "music",
+   "title": "Stella By Starlight (Medium Swing) | Jazz Backing Track | Bb major, 150 BPM | The House Band",
+   "artist": "PRACTICE JAZZ",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 176,
+   "popularity": 24,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "rF2KEef4oyg"
+   },
+   "curated": false
+  },
   {
    "id": "yt-3QClP5XsQOo",
    "type": "video",
@@ -259,7 +540,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 18,
+   "popularity": 20,
    "addedAt": "2026-12-28",
    "source": {
     "platform": "youtube",
@@ -331,7 +612,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 58,
-   "popularity": 70,
+   "popularity": 71,
    "addedAt": "2026-12-27",
    "source": {
     "platform": "youtube",
@@ -815,7 +1096,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 50,
-   "popularity": 81,
+   "popularity": 82,
    "addedAt": "2026-12-25",
    "source": {
     "platform": "youtube",
@@ -1149,7 +1430,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 77,
+   "popularity": 78,
    "addedAt": "2026-12-24",
    "source": {
     "platform": "youtube",
@@ -1747,7 +2028,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 52,
-   "popularity": 59,
+   "popularity": 60,
    "addedAt": "2026-12-22",
    "source": {
     "platform": "youtube",
@@ -1804,7 +2085,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 151,
-   "popularity": 53,
+   "popularity": 54,
    "addedAt": "2026-12-22",
    "source": {
     "platform": "youtube",
@@ -2415,6 +2696,25 @@
    "curated": false
   },
   {
+   "id": "yt-0kF-MWHrIuE",
+   "type": "video",
+   "title": "LA Jitterbug - Jingle Bells Holiday Swing Dance Routine - #lindyhop #swingdance #shag #soul",
+   "artist": "Pascal De Maria",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 200,
+   "popularity": 44,
+   "addedAt": "2026-12-20",
+   "source": {
+    "platform": "youtube",
+    "id": "0kF-MWHrIuE"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-vZ4zBkyMt4g",
    "type": "music",
    "title": "Lindy Hop Mix & Match Finals | Napoli Swing Fest 2026",
@@ -2428,25 +2728,6 @@
    "source": {
     "platform": "youtube",
     "id": "vZ4zBkyMt4g"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0kF-MWHrIuE",
-   "type": "video",
-   "title": "LA Jitterbug - Jingle Bells Holiday Swing Dance Routine - #lindyhop #swingdance #shag #soul",
-   "artist": "Pascal De Maria",
-   "styles": [
-    "jitterbug"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 200,
-   "popularity": 43,
-   "addedAt": "2026-12-20",
-   "source": {
-    "platform": "youtube",
-    "id": "0kF-MWHrIuE"
    },
    "curated": false
   },
@@ -3289,7 +3570,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 3678,
-   "popularity": 29,
+   "popularity": 30,
    "addedAt": "2026-12-14",
    "source": {
     "platform": "youtube",
@@ -8846,7 +9127,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 53,
-   "popularity": 44,
+   "popularity": 45,
    "addedAt": "2026-11-14",
    "source": {
     "platform": "youtube",
@@ -15898,7 +16179,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 246,
-   "popularity": 94,
+   "popularity": 95,
    "addedAt": "2026-10-08",
    "source": {
     "platform": "youtube",
@@ -18709,6 +18990,26 @@
    "curated": false
   },
   {
+   "id": "yt-mLL4qLdx9GU",
+   "type": "video",
+   "title": "22 Lindy Moves in 1 Min #dance #swingdance #스윙댄스 #린디합",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "lindy6",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 76,
+   "popularity": 71,
+   "addedAt": "2026-09-27",
+   "source": {
+    "platform": "youtube",
+    "id": "mLL4qLdx9GU"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-wByf4KZ35q0",
    "type": "music",
    "title": "How to Write for Big Band: Orchestration",
@@ -18722,26 +19023,6 @@
    "source": {
     "platform": "youtube",
     "id": "wByf4KZ35q0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-mLL4qLdx9GU",
-   "type": "video",
-   "title": "22 Lindy Moves in 1 Min #dance #swingdance #스윙댄스 #린디합",
-   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
-   "styles": [
-    "lindy6",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 76,
-   "popularity": 70,
-   "addedAt": "2026-09-27",
-   "source": {
-    "platform": "youtube",
-    "id": "mLL4qLdx9GU"
    },
    "curated": false
   },
@@ -37302,7 +37583,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 366,
-   "popularity": 59,
+   "popularity": 60,
    "addedAt": "2026-08-07",
    "source": {
     "platform": "youtube",
@@ -37454,7 +37735,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 169,
-   "popularity": 44,
+   "popularity": 45,
    "addedAt": "2026-08-07",
    "source": {
     "platform": "youtube",
@@ -37579,7 +37860,7 @@
   },
   {
    "id": "yt-PsGh3cHHqZs",
-   "type": "video",
+   "type": "music",
    "title": "More than 270 Millions of Views across platforms 😱 Aye Macarena !",
    "artist": "Emeline Rochefeuille",
    "styles": [
@@ -37697,7 +37978,7 @@
   },
   {
    "id": "yt-w-_cMoscSuc",
-   "type": "video",
+   "type": "music",
    "title": "Unbelievable improvised West Coast Swing performance",
    "artist": "The Urban Herald",
    "styles": [
@@ -46960,7 +47241,7 @@
   },
   {
    "id": "yt-2PyDM6B_5_Q",
-   "type": "music",
+   "type": "video",
    "title": "I guess we really can swing to ANYTHING 😂 West Coast Swing Improv #dance",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -50468,7 +50749,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 127,
-   "popularity": 67,
+   "popularity": 68,
    "addedAt": "2026-07-19",
    "source": {
     "platform": "youtube",
@@ -50635,7 +50916,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "video",
+   "type": "music",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -59500,7 +59781,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "music",
+   "type": "video",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -69436,6 +69717,25 @@
    "curated": false
   },
   {
+   "id": "yt-PFqjWWAdHGQ",
+   "type": "video",
+   "title": "Shag Reverse Kicks II 🥳",
+   "artist": "Let It Swing",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2022,
+   "durationSec": 147,
+   "popularity": 50,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "PFqjWWAdHGQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-JQ2pN5OJr1w",
    "type": "video",
    "title": "Sylvia's \"Frankie Move\"",
@@ -69603,25 +69903,6 @@
    "source": {
     "platform": "youtube",
     "id": "S3IEpNzRdgw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-PFqjWWAdHGQ",
-   "type": "video",
-   "title": "Shag Reverse Kicks II 🥳",
-   "artist": "Let It Swing",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2022,
-   "durationSec": 147,
-   "popularity": 49,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "PFqjWWAdHGQ"
    },
    "curated": false
   },
@@ -71844,6 +72125,27 @@
    "curated": false
   },
   {
+   "id": "yt-mNQiN605SMw",
+   "type": "video",
+   "title": "Lezioni di Lindy hop Frankie Manning 6 count",
+   "artist": "Swing Kids Lindy hop",
+   "styles": [
+    "lindy",
+    "lindy8",
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 58,
+   "popularity": 43,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "mNQiN605SMw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-cjOJd-zIvWU",
    "type": "tutorial",
    "title": "9/29/16 - Beg. Lindy Hop @ Savoy (swingout technique, charleston, stomp step, party hallway)",
@@ -71860,26 +72162,6 @@
    "source": {
     "platform": "youtube",
     "id": "cjOJd-zIvWU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-mNQiN605SMw",
-   "type": "video",
-   "title": "Lezioni di Lindy hop Frankie Manning 6 count",
-   "artist": "Swing Kids Lindy hop",
-   "styles": [
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2020,
-   "durationSec": 58,
-   "popularity": 42,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "mNQiN605SMw"
    },
    "curated": false
   },
