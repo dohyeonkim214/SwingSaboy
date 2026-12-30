@@ -1,6 +1,156 @@
 {
- "exportedAt": "2026-12-29T18:13:42.195Z",
+ "exportedAt": "2026-12-30T23:07:23.156Z",
  "items": [
+  {
+   "id": "yt-9cNv4YiEHg0",
+   "type": "video",
+   "title": "I'm So Into You 💕 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 57,
+   "popularity": 65,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "9cNv4YiEHg0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-qBlNkEbdLCo",
+   "type": "tutorial",
+   "title": "ESDC 2015 - Open Lindy Hop Classic Showcase - Finals - Audrey Da Sois & Aurelien Lesdos",
+   "artist": "European Swing Dance Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 196,
+   "popularity": 53,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "qBlNkEbdLCo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-zib_056axCs",
+   "type": "music",
+   "title": "《好預兆》預祝2027好運來｜葉楓原唱｜復古大樂隊搖擺恰恰編曲｜Good Omen｜Julie Yeh Feng Classic｜Big Band Swing & Cha-Cha Cover",
+   "artist": "Soulful Synthetic 深觸心靈",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 179,
+   "popularity": 53,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "zib_056axCs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-iro12682KeI",
+   "type": "video",
+   "title": "🔥🔥🔥 #wcs #improv #dance #movement #fyp",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 63,
+   "popularity": 49,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "iro12682KeI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-TP7EIEP10P0",
+   "type": "video",
+   "title": "Finals Lindy Hop Invitational Mix & Match The Snowball 2026",
+   "artist": "The Snowballevent",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1305,
+   "popularity": 47,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "TP7EIEP10P0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-x42cuVuJeGo",
+   "type": "tutorial",
+   "title": "ESDC 2015 - Open Lindy Hop Classic Showcase - Prelims - Hugo Marty & Mélanie Ohl",
+   "artist": "European Swing Dance Championships",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 216,
+   "popularity": 47,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "x42cuVuJeGo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-jmos60hutrI",
+   "type": "video",
+   "title": "Dream Bal Advanced · Week 2 Recap | 드림발 2주차 리캡 · 4 Patterns After Check & Redirection",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 65,
+   "popularity": 42,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "jmos60hutrI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-5rxRoN2ZP0w",
+   "type": "video",
+   "title": "Lindy Hop",
+   "artist": "Sabin Rue",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2013,
+   "durationSec": 220,
+   "popularity": 32,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "5rxRoN2ZP0w"
+   },
+   "curated": false
+  },
   {
    "id": "yt-voI65I7d9bA",
    "type": "video",
@@ -274,7 +424,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 176,
-   "popularity": 24,
+   "popularity": 33,
    "addedAt": "2026-12-29",
    "source": {
     "platform": "youtube",
@@ -445,7 +595,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 89,
-   "popularity": 34,
+   "popularity": 38,
    "addedAt": "2026-12-28",
    "source": {
     "platform": "youtube",
@@ -798,7 +948,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 191,
-   "popularity": 56,
+   "popularity": 57,
    "addedAt": "2026-12-26",
    "source": {
     "platform": "youtube",
@@ -938,6 +1088,25 @@
    "curated": false
   },
   {
+   "id": "yt-vySxH0aZC3Y",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #balboaseoul #dance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 56,
+   "popularity": 45,
+   "addedAt": "2026-12-26",
+   "source": {
+    "platform": "youtube",
+    "id": "vySxH0aZC3Y"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-XePrx3k0LpU",
    "type": "video",
    "title": "Just the right amount of sass 💖😌 #improv #westcoastswing",
@@ -953,25 +1122,6 @@
    "source": {
     "platform": "youtube",
     "id": "XePrx3k0LpU"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-vySxH0aZC3Y",
-   "type": "tutorial",
-   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #balboaseoul #dance",
-   "artist": "Korea Balboa",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 56,
-   "popularity": 44,
-   "addedAt": "2026-12-26",
-   "source": {
-    "platform": "youtube",
-    "id": "vySxH0aZC3Y"
    },
    "curated": false
   },
@@ -2009,7 +2159,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 61,
-   "popularity": 95,
+   "popularity": 99,
    "addedAt": "2026-12-22",
    "source": {
     "platform": "youtube",
@@ -2818,7 +2968,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 202,
-   "popularity": 66,
+   "popularity": 67,
    "addedAt": "2026-12-19",
    "source": {
     "platform": "youtube",
@@ -3253,7 +3403,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 145,
-   "popularity": 40,
+   "popularity": 41,
    "addedAt": "2026-12-16",
    "source": {
     "platform": "youtube",
@@ -7977,7 +8127,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 91,
-   "popularity": 35,
+   "popularity": 39,
    "addedAt": "2026-11-20",
    "source": {
     "platform": "youtube",
@@ -11414,7 +11564,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 49,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-10-30",
    "source": {
     "platform": "youtube",
@@ -13996,6 +14146,25 @@
    "curated": false
   },
   {
+   "id": "yt-db7i-53fcu4",
+   "type": "video",
+   "title": "7 West Coast Swing Styling Ideas for Social Dancers",
+   "artist": "West Coast Swing Online",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 653,
+   "popularity": 57,
+   "addedAt": "2026-10-16",
+   "source": {
+    "platform": "youtube",
+    "id": "db7i-53fcu4"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-IC7PgGtWzBo",
    "type": "video",
    "title": "Dersler: Swing Out (Açık Pozisyondan)",
@@ -14011,25 +14180,6 @@
    "source": {
     "platform": "youtube",
     "id": "IC7PgGtWzBo"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-db7i-53fcu4",
-   "type": "video",
-   "title": "7 West Coast Swing Styling Ideas for Social Dancers",
-   "artist": "West Coast Swing Online",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 653,
-   "popularity": 56,
-   "addedAt": "2026-10-16",
-   "source": {
-    "platform": "youtube",
-    "id": "db7i-53fcu4"
    },
    "curated": false
   },
@@ -16522,7 +16672,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 65,
+   "popularity": 66,
    "addedAt": "2026-10-07",
    "source": {
     "platform": "youtube",
@@ -17114,7 +17264,7 @@
   },
   {
    "id": "yt-uMV0L2XVgYg",
-   "type": "music",
+   "type": "video",
    "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Lizzy Span - Song 2",
    "artist": "Ben Morris",
    "styles": [
@@ -17124,7 +17274,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 62,
+   "popularity": 63,
    "addedAt": "2026-10-05",
    "source": {
     "platform": "youtube",
@@ -19491,7 +19641,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 286,
-   "popularity": 38,
+   "popularity": 39,
    "addedAt": "2026-09-26",
    "source": {
     "platform": "youtube",
@@ -23568,7 +23718,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 2427,
-   "popularity": 50,
+   "popularity": 51,
    "addedAt": "2026-09-13",
    "source": {
     "platform": "youtube",
@@ -23862,6 +24012,25 @@
    "curated": false
   },
   {
+   "id": "yt-a5UMf505elk",
+   "type": "video",
+   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Alexis Garrish",
+   "artist": "Ben Morris",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 59,
+   "popularity": 68,
+   "addedAt": "2026-09-12",
+   "source": {
+    "platform": "youtube",
+    "id": "a5UMf505elk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-hFjTChYOpG0",
    "type": "video",
    "title": "Thibault and Nicole Ramirez - Showcase Champions 2023 - The Open Swing Dance Championships",
@@ -23953,25 +24122,6 @@
    "source": {
     "platform": "youtube",
     "id": "8izQJkKeX70"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-a5UMf505elk",
-   "type": "video",
-   "title": "🕺West Coast Swing Improv Freestyle Dance by Ben Morris & Alexis Garrish",
-   "artist": "Ben Morris",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 59,
-   "popularity": 67,
-   "addedAt": "2026-09-12",
-   "source": {
-    "platform": "youtube",
-    "id": "a5UMf505elk"
    },
    "curated": false
   },
@@ -27863,7 +28013,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 55,
-   "popularity": 69,
+   "popularity": 70,
    "addedAt": "2026-09-06",
    "source": {
     "platform": "youtube",
@@ -38632,7 +38782,7 @@
   },
   {
    "id": "yt-YcK8zSxVxG4",
-   "type": "video",
+   "type": "music",
    "title": "See What Happens when a Boogie Woogie and West Coast Swing Dancer Improvise! Sondre & Ardena",
    "artist": "Sondre & Tanya",
    "styles": [
@@ -38919,7 +39069,7 @@
   },
   {
    "id": "yt-tsX87384tnQ",
-   "type": "music",
+   "type": "video",
    "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
    "artist": "Musicologia",
    "styles": [
@@ -44267,6 +44417,25 @@
    "curated": false
   },
   {
+   "id": "yt-sK-M65nrY_8",
+   "type": "video",
+   "title": "Welcome to the course - Introduction to 6 Count Swing",
+   "artist": "iLindy",
+   "styles": [
+    "lindy6"
+   ],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 62,
+   "popularity": 70,
+   "addedAt": "2026-08-03",
+   "source": {
+    "platform": "youtube",
+    "id": "sK-M65nrY_8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-jfwwdVwPiJA",
    "type": "tutorial",
    "title": "How to Swing Dance (Even If You Have Two Left Feet!)",
@@ -44360,25 +44529,6 @@
    "source": {
     "platform": "youtube",
     "id": "TegYDzBFNO0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-sK-M65nrY_8",
-   "type": "video",
-   "title": "Welcome to the course - Introduction to 6 Count Swing",
-   "artist": "iLindy",
-   "styles": [
-    "lindy6"
-   ],
-   "bpm": null,
-   "year": 2018,
-   "durationSec": 62,
-   "popularity": 69,
-   "addedAt": "2026-08-03",
-   "source": {
-    "platform": "youtube",
-    "id": "sK-M65nrY_8"
    },
    "curated": false
   },
@@ -44596,7 +44746,7 @@
   },
   {
    "id": "yt-5VdLk7bumPA",
-   "type": "music",
+   "type": "video",
    "title": "Basic Music Structure, Part 1 - for Lindy Hop and Swing Dance",
    "artist": "Laura Glaess",
    "styles": [
@@ -45134,6 +45284,25 @@
    "curated": false
   },
   {
+   "id": "yt-gvbV-Cy7V_k",
+   "type": "tutorial",
+   "title": "How to Swing Dance: East Coast Swing & Jitterbug for Beginners",
+   "artist": "Social Dance Online",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 572,
+   "popularity": 58,
+   "addedAt": "2026-08-03",
+   "source": {
+    "platform": "youtube",
+    "id": "gvbV-Cy7V_k"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-w4JhPdOKPDw",
    "type": "video",
    "title": "lindy hop, 6 count moves, texas tommy, mini-dip, groucho",
@@ -45225,25 +45394,6 @@
    "source": {
     "platform": "youtube",
     "id": "9vbuS-iGQTQ"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-gvbV-Cy7V_k",
-   "type": "tutorial",
-   "title": "How to Swing Dance: East Coast Swing & Jitterbug for Beginners",
-   "artist": "Social Dance Online",
-   "styles": [
-    "jitterbug"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 572,
-   "popularity": 57,
-   "addedAt": "2026-08-03",
-   "source": {
-    "platform": "youtube",
-    "id": "gvbV-Cy7V_k"
    },
    "curated": false
   },
@@ -45968,7 +46118,7 @@
    "bpm": null,
    "year": 2019,
    "durationSec": 154,
-   "popularity": 46,
+   "popularity": 47,
    "addedAt": "2026-08-03",
    "source": {
     "platform": "youtube",
@@ -47241,7 +47391,7 @@
   },
   {
    "id": "yt-2PyDM6B_5_Q",
-   "type": "video",
+   "type": "music",
    "title": "I guess we really can swing to ANYTHING 😂 West Coast Swing Improv #dance",
    "artist": "Sean & Alyssa McKeever",
    "styles": [
@@ -52127,7 +52277,7 @@
   },
   {
    "id": "yt-I9zHYkKoL4A",
-   "type": "music",
+   "type": "video",
    "title": "Swing Out! 1940s Dancing",
    "artist": "1940GlamourGirl",
    "styles": [
@@ -59027,7 +59177,7 @@
    "bpm": null,
    "year": 2022,
    "durationSec": 300,
-   "popularity": 66,
+   "popularity": 67,
    "addedAt": "2026-07-05",
    "source": {
     "platform": "youtube",
@@ -59713,7 +59863,7 @@
   },
   {
    "id": "yt-alLi8i9BQK4",
-   "type": "video",
+   "type": "music",
    "title": "RTSF 2018 - Nils & Bianca",
    "artist": "RockThatSwing",
    "styles": [
@@ -59735,7 +59885,7 @@
   },
   {
    "id": "yt-qzc7vY9VTnk",
-   "type": "video",
+   "type": "music",
    "title": "Hellzapoppin' in full color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -59757,7 +59907,7 @@
   },
   {
    "id": "yt-VcsI84aINjE",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2017 - Agnieszka & Grzegorz",
    "artist": "RockThatSwing",
    "styles": [
@@ -59781,7 +59931,7 @@
   },
   {
    "id": "yt-T7XfKf46iZY",
-   "type": "video",
+   "type": "music",
    "title": "Jason Colacino and Katie Boyle - Honky Tonk",
    "artist": "itsmektb",
    "styles": [
@@ -59826,7 +59976,7 @@
   },
   {
    "id": "yt-ZP3DM8_hiLg",
-   "type": "video",
+   "type": "music",
    "title": "Grand Nationals 2017 Champion Swing  1st place winners",
    "artist": "Bruce Gleason",
    "styles": [
@@ -60802,7 +60952,7 @@
   },
   {
    "id": "yt-gisafTmbVd8",
-   "type": "video",
+   "type": "music",
    "title": "Best of LindyHop & Charleston • 2012 ninjammerz max dax sarah alice thomas maeva william swing dance",
    "artist": "Jens Rahnfeld",
    "styles": [
@@ -61063,7 +61213,7 @@
   },
   {
    "id": "yt-egopcBsOPIU",
-   "type": "video",
+   "type": "music",
    "title": "A Day at the Races - Lindy Hop scene in color | Colorized with DeOldify",
    "artist": "Black Pepper Swing",
    "styles": [
@@ -61244,7 +61394,7 @@
   },
   {
    "id": "yt-VjAoG3fgjkc",
-   "type": "tutorial",
+   "type": "music",
    "title": "Lindy hop basic footwork",
    "artist": "Lindybeige",
    "styles": [
@@ -62216,7 +62366,7 @@
   },
   {
    "id": "yt-7PBCS3v9B8M",
-   "type": "video",
+   "type": "music",
    "title": "Irina & Anthony - social lindy hop demo at Havelhop 2023",
    "artist": "Slava Bogatov",
    "styles": [
@@ -62845,7 +62995,7 @@
   },
   {
    "id": "yt-Clw_O6Aoi5Q",
-   "type": "music",
+   "type": "video",
    "title": "Intro to Swing - basic patterns in 8-count for Lindy hop",
    "artist": "Rhythm City Dance",
    "styles": [
@@ -64757,6 +64907,25 @@
    "curated": false
   },
   {
+   "id": "yt-asES6xiPgVA",
+   "type": "video",
+   "title": "The Charleston Dance (1923 - 1928)",
+   "artist": "old boy piper",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2019,
+   "durationSec": 249,
+   "popularity": 67,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "asES6xiPgVA"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-ZA74bmxznZk",
    "type": "video",
    "title": "Frankie's 95th Birthday Festival (Frankie95) - Silver Shadows - Tribute to Frankie Manning",
@@ -64792,25 +64961,6 @@
    "source": {
     "platform": "youtube",
     "id": "hH0IlPN_fT4"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-asES6xiPgVA",
-   "type": "video",
-   "title": "The Charleston Dance (1923 - 1928)",
-   "artist": "old boy piper",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2019,
-   "durationSec": 249,
-   "popularity": 66,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "asES6xiPgVA"
    },
    "curated": false
   },
