@@ -1,6 +1,213 @@
 {
- "exportedAt": "2026-12-30T23:07:23.156Z",
+ "exportedAt": "2026-12-31T18:13:39.479Z",
  "items": [
+  {
+   "id": "yt-hBvQPU7oais",
+   "type": "video",
+   "title": "2012 ILHC - Strictly Balboa Finals - Nick Williams & Kate Hedin",
+   "artist": "RetroRhythmz",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2012,
+   "durationSec": 81,
+   "popularity": 69,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "hBvQPU7oais"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-F8oEi1o6aS4",
+   "type": "video",
+   "title": "An ACTUAL swing dance!? #westcoastswing",
+   "artist": "Sean & Alyssa McKeever",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 61,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "F8oEi1o6aS4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-sVrp4D3mqNY",
+   "type": "video",
+   "title": "Balboa Strictly Finals The Snowball 2026",
+   "artist": "The Snowballevent",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1161,
+   "popularity": 47,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "sVrp4D3mqNY"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-8vwD-VoJb-k",
+   "type": "music",
+   "title": "New Year’s Eve 🥂 1920s Gatsby Swing | Barbara – Official Music Video",
+   "artist": "Gatsby Party Band",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 198,
+   "popularity": 47,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "8vwD-VoJb-k"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-XzWlAQrniRk",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 61,
+   "popularity": 45,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "XzWlAQrniRk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Vn9ZC8ZpVRE",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #dance #swingdance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 55,
+   "popularity": 44,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "Vn9ZC8ZpVRE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-7ooWUuwdfEg",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #swingdance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 61,
+   "popularity": 44,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "7ooWUuwdfEg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-qF8uS8RO9CI",
+   "type": "tutorial",
+   "title": "Korea Balboa Classic Championship 2026 #balboadance",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 54,
+   "popularity": 44,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "qF8uS8RO9CI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-39GV5bd0RDA",
+   "type": "video",
+   "title": "Balboa Mix & Match Amateur finals The Snowball 2026",
+   "artist": "The Snowballevent",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 1165,
+   "popularity": 41,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "39GV5bd0RDA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-oRrh97UVac0",
+   "type": "tutorial",
+   "title": "Solo Jazz Charleston Masterclass | 240 BPM |Hanbo",
+   "artist": "lindyhop_dengbo",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 59,
+   "popularity": 41,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "oRrh97UVac0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-k_L-c-9v_HA",
+   "type": "video",
+   "title": "HRH 2025 - Invitational Shag Mix & Match - Sarah & Jeremy",
+   "artist": "Hot Rhythm Foundation",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 106,
+   "popularity": 40,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "k_L-c-9v_HA"
+   },
+   "curated": false
+  },
   {
    "id": "yt-9cNv4YiEHg0",
    "type": "video",
@@ -12,11 +219,30 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 57,
-   "popularity": 65,
+   "popularity": 66,
    "addedAt": "2026-12-30",
    "source": {
     "platform": "youtube",
     "id": "9cNv4YiEHg0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-iro12682KeI",
+   "type": "video",
+   "title": "🔥🔥🔥 #wcs #improv #dance #movement #fyp",
+   "artist": "StuckOnSwing",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 63,
+   "popularity": 54,
+   "addedAt": "2026-12-30",
+   "source": {
+    "platform": "youtube",
+    "id": "iro12682KeI"
    },
    "curated": false
   },
@@ -57,25 +283,6 @@
    "curated": false
   },
   {
-   "id": "yt-iro12682KeI",
-   "type": "video",
-   "title": "🔥🔥🔥 #wcs #improv #dance #movement #fyp",
-   "artist": "StuckOnSwing",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 63,
-   "popularity": 49,
-   "addedAt": "2026-12-30",
-   "source": {
-    "platform": "youtube",
-    "id": "iro12682KeI"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-TP7EIEP10P0",
    "type": "video",
    "title": "Finals Lindy Hop Invitational Mix & Match The Snowball 2026",
@@ -86,7 +293,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1305,
-   "popularity": 47,
+   "popularity": 49,
    "addedAt": "2026-12-30",
    "source": {
     "platform": "youtube",
@@ -171,6 +378,25 @@
    "curated": false
   },
   {
+   "id": "yt-jTaelTeAJZk",
+   "type": "video",
+   "title": "What a tease 😋😂 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 52,
+   "popularity": 60,
+   "addedAt": "2026-12-29",
+   "source": {
+    "platform": "youtube",
+    "id": "jTaelTeAJZk"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-3x1drEBTUtw",
    "type": "video",
    "title": "Tribute to Frankie Manning - Swedes in New York City",
@@ -186,25 +412,6 @@
    "source": {
     "platform": "youtube",
     "id": "3x1drEBTUtw"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-jTaelTeAJZk",
-   "type": "video",
-   "title": "What a tease 😋😂 #improv #westcoastswing",
-   "artist": "Ken & Bryn",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 52,
-   "popularity": 58,
-   "addedAt": "2026-12-29",
-   "source": {
-    "platform": "youtube",
-    "id": "jTaelTeAJZk"
    },
    "curated": false
   },
@@ -407,7 +614,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 517,
-   "popularity": 39,
+   "popularity": 40,
    "addedAt": "2026-12-29",
    "source": {
     "platform": "youtube",
@@ -424,7 +631,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 176,
-   "popularity": 33,
+   "popularity": 34,
    "addedAt": "2026-12-29",
    "source": {
     "platform": "youtube",
@@ -528,25 +735,6 @@
    "curated": false
   },
   {
-   "id": "yt-RozpAwwJDSk",
-   "type": "video",
-   "title": "LA Shag - Open Team - Camp Hollywood 2026",
-   "artist": "camphollywood",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 228,
-   "popularity": 42,
-   "addedAt": "2026-12-28",
-   "source": {
-    "platform": "youtube",
-    "id": "RozpAwwJDSk"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-_CLi749HOUM",
    "type": "tutorial",
    "title": "Korea Balboa Classic Championship 2026 #balboadance #koreabalboa #swingdance",
@@ -557,7 +745,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 61,
-   "popularity": 41,
+   "popularity": 45,
    "addedAt": "2026-12-28",
    "source": {
     "platform": "youtube",
@@ -576,11 +764,30 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 61,
-   "popularity": 39,
+   "popularity": 43,
    "addedAt": "2026-12-28",
    "source": {
     "platform": "youtube",
     "id": "bwmTavqF8kE"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-RozpAwwJDSk",
+   "type": "video",
+   "title": "LA Shag - Open Team - Camp Hollywood 2026",
+   "artist": "camphollywood",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 228,
+   "popularity": 42,
+   "addedAt": "2026-12-28",
+   "source": {
+    "platform": "youtube",
+    "id": "RozpAwwJDSk"
    },
    "curated": false
   },
@@ -633,7 +840,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 140,
-   "popularity": 25,
+   "popularity": 26,
    "addedAt": "2026-12-28",
    "source": {
     "platform": "youtube",
@@ -800,7 +1007,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 648,
-   "popularity": 33,
+   "popularity": 37,
    "addedAt": "2026-12-27",
    "source": {
     "platform": "youtube",
@@ -1751,7 +1958,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-12-24",
    "source": {
     "platform": "youtube",
@@ -2949,7 +3156,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 71,
+   "popularity": 72,
    "addedAt": "2026-12-19",
    "source": {
     "platform": "youtube",
@@ -3813,7 +4020,7 @@
    "bpm": null,
    "year": 2025,
    "durationSec": 64,
-   "popularity": 66,
+   "popularity": 67,
    "addedAt": "2026-12-13",
    "source": {
     "platform": "youtube",
@@ -4809,7 +5016,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 204,
-   "popularity": 31,
+   "popularity": 32,
    "addedAt": "2026-12-09",
    "source": {
     "platform": "youtube",
@@ -12784,7 +12991,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 102,
-   "popularity": 32,
+   "popularity": 33,
    "addedAt": "2026-10-25",
    "source": {
     "platform": "youtube",
@@ -40006,6 +40213,25 @@
    "curated": false
   },
   {
+   "id": "yt-1h1AlBVzOj8",
+   "type": "video",
+   "title": "Emeline Rochefeuille & Thibault Ramirez - Strictly Swing 1st Place - GGP 2023",
+   "artist": "Emeline Rochefeuille",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2024,
+   "durationSec": 132,
+   "popularity": 84,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "1h1AlBVzOj8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-UBQpGlh1Vzc",
    "type": "video",
    "title": "Crowd went WILD for his spins at the end🥇😭 #westcoastswing #modernswing #dance #improv #comp",
@@ -40021,25 +40247,6 @@
    "source": {
     "platform": "youtube",
     "id": "UBQpGlh1Vzc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-1h1AlBVzOj8",
-   "type": "video",
-   "title": "Emeline Rochefeuille & Thibault Ramirez - Strictly Swing 1st Place - GGP 2023",
-   "artist": "Emeline Rochefeuille",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2024,
-   "durationSec": 132,
-   "popularity": 83,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "1h1AlBVzOj8"
    },
    "curated": false
   },
@@ -52277,7 +52484,7 @@
   },
   {
    "id": "yt-I9zHYkKoL4A",
-   "type": "video",
+   "type": "music",
    "title": "Swing Out! 1940s Dancing",
    "artist": "1940GlamourGirl",
    "styles": [
@@ -54872,7 +55079,7 @@
   },
   {
    "id": "yt-MISaPoTRCjE",
-   "type": "video",
+   "type": "music",
    "title": "Remy and Alice - Lindy Hop Invitational | The Snowball 2025",
    "artist": "Slava Bogatov",
    "styles": [
@@ -58405,7 +58612,8 @@
    "artist": "RockThatSwing",
    "styles": [
     "lindy",
-    "jitterbug"
+    "jitterbug",
+    "charleston"
    ],
    "bpm": null,
    "year": 2023,
@@ -59863,7 +60071,7 @@
   },
   {
    "id": "yt-alLi8i9BQK4",
-   "type": "music",
+   "type": "video",
    "title": "RTSF 2018 - Nils & Bianca",
    "artist": "RockThatSwing",
    "styles": [
@@ -59976,7 +60184,7 @@
   },
   {
    "id": "yt-ZP3DM8_hiLg",
-   "type": "music",
+   "type": "video",
    "title": "Grand Nationals 2017 Champion Swing  1st place winners",
    "artist": "Bruce Gleason",
    "styles": [
@@ -66191,6 +66399,27 @@
    "curated": false
   },
   {
+   "id": "yt-Y6JvHBM-3MY",
+   "type": "video",
+   "title": "Swing: balboa and lindy hop set",
+   "artist": "Alexander Tereshin",
+   "styles": [
+    "balboa",
+    "lindy",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 4639,
+   "popularity": 62,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "Y6JvHBM-3MY"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-X1NsXMLl2hw",
    "type": "video",
    "title": "Frankie Manning dancing with Judy Pritchett 1992",
@@ -66455,27 +66684,6 @@
    "source": {
     "platform": "youtube",
     "id": "_A7gPhh05LI"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-Y6JvHBM-3MY",
-   "type": "video",
-   "title": "Swing: balboa and lindy hop set",
-   "artist": "Alexander Tereshin",
-   "styles": [
-    "balboa",
-    "lindy",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2020,
-   "durationSec": 4639,
-   "popularity": 61,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "Y6JvHBM-3MY"
    },
    "curated": false
   },
@@ -66823,6 +67031,25 @@
    "source": {
     "platform": "youtube",
     "id": "wf_fQpq0VF0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-0TOBqXugSmg",
+   "type": "video",
+   "title": "2026 Junior II Champions - Ava Farlow & Billy West",
+   "artist": "Stages Video Productions",
+   "styles": [
+    "shag"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 188,
+   "popularity": 60,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "0TOBqXugSmg"
    },
    "curated": false
   },
@@ -67197,25 +67424,6 @@
    "source": {
     "platform": "youtube",
     "id": "htuCkVEh04s"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-0TOBqXugSmg",
-   "type": "video",
-   "title": "2026 Junior II Champions - Ava Farlow & Billy West",
-   "artist": "Stages Video Productions",
-   "styles": [
-    "shag"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 188,
-   "popularity": 59,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "0TOBqXugSmg"
    },
    "curated": false
   },
