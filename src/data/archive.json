@@ -1,6 +1,264 @@
 {
- "exportedAt": "2026-12-31T18:13:39.479Z",
+ "exportedAt": "2027-01-01T18:13:01.121Z",
  "items": [
+  {
+   "id": "yt-dWhAk8umf44",
+   "type": "music",
+   "title": "Hey Pachuco!",
+   "artist": "Royal Crown Revue - Topic",
+   "styles": [],
+   "bpm": null,
+   "year": 2017,
+   "durationSec": 215,
+   "popularity": 95,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "dWhAk8umf44"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-ojHHcBBHdJk",
+   "type": "music",
+   "title": "Swingrowers ft. Davide Shorty - Healing Dance (Official Live Video) #electroswing",
+   "artist": "Freshly Squeezed",
+   "styles": [],
+   "bpm": null,
+   "year": 2018,
+   "durationSec": 249,
+   "popularity": 84,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "ojHHcBBHdJk"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-2XDm1FlQauo",
+   "type": "video",
+   "title": "First place at Swingtime🥇Hugo’s intoxicating energy 🔥 #dance #westcoastswing #jackandjill",
+   "artist": "Emeline Rochefeuille",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 60,
+   "popularity": 64,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "2XDm1FlQauo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-i1SZrf73LVw",
+   "type": "music",
+   "title": "Jakub Jakoubek & Emeline Rochefeuille - 1st place Champions Jack&Jill - Milan Modern Swing 2026",
+   "artist": "West Coast Swing",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 280,
+   "popularity": 64,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "i1SZrf73LVw"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-mF6bvBFJQsA",
+   "type": "video",
+   "title": "Again...AND again...AND....😋😂 #improv #westcoastswing",
+   "artist": "Ken & Bryn",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 47,
+   "popularity": 61,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "mF6bvBFJQsA"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-1gXN9OrvwZM",
+   "type": "video",
+   "title": "only 🤼‍♂️ & 🎶",
+   "artist": "Slawek Sz.",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 139,
+   "popularity": 60,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "1gXN9OrvwZM"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-X9_quw5yNFo",
+   "type": "tutorial",
+   "title": "How to Dance to a Jazz Riff 🎷 | Solo Jazz Dance Musicality",
+   "artist": "Secrets of Solo",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 46,
+   "popularity": 54,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "X9_quw5yNFo"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-GvzBUUOnW0w",
+   "type": "video",
+   "title": "Balboa Mix & Match Advanced & Teachers Invitational - The Snowball 2026",
+   "artist": "The Snowballevent",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 2750,
+   "popularity": 46,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "GvzBUUOnW0w"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-pRwgCJ2YFxg",
+   "type": "video",
+   "title": "Cats Corner Intermediate Lindy Hop E (June, November)",
+   "artist": "Nathan Dias",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2015,
+   "durationSec": 177,
+   "popularity": 36,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "pRwgCJ2YFxg"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-e3_0LJi6xYs",
+   "type": "video",
+   "title": "Larissa & Heiko: Lindy Hop demo #shorts",
+   "artist": "Basel Jitterbugs",
+   "styles": [
+    "jitterbug"
+   ],
+   "bpm": null,
+   "year": 2027,
+   "durationSec": 169,
+   "popularity": 35,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "e3_0LJi6xYs"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-Kc0S6dZatC0",
+   "type": "tutorial",
+   "title": "Smooth Style Lindy Hop Practice Log, Basics, April 27, 2021",
+   "artist": "Michael Quebec",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 117,
+   "popularity": 29,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "Kc0S6dZatC0"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-s1Isiu1rAqU",
+   "type": "music",
+   "title": "The Way You Look Tonight – Jazz Swing Backing Track (128 BPM) with Lyrics & Chords",
+   "artist": "Aun Chatchai",
+   "styles": [],
+   "bpm": null,
+   "year": 2027,
+   "durationSec": 505,
+   "popularity": 26,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "s1Isiu1rAqU"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-cMihvLhTjiI",
+   "type": "video",
+   "title": "Balboa Mix & Match 2026 1st place Aleksandr Valuiskikh et Katie Frentress",
+   "artist": "CSC Canadian Swing Championships",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 123,
+   "popularity": 23,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "cMihvLhTjiI"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-DgX7SrwBpHQ",
+   "type": "video",
+   "title": "🎹 🎶 ✨LIVE: Lindy Hop Contest 1938 | Savoy Ballroom Night",
+   "artist": "Ri_Ya music",
+   "styles": [
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 45,
+   "popularity": 4,
+   "addedAt": "2027-01-01",
+   "source": {
+    "platform": "youtube",
+    "id": "DgX7SrwBpHQ"
+   },
+   "curated": false
+  },
   {
    "id": "yt-hBvQPU7oais",
    "type": "video",
@@ -31,11 +289,28 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 60,
-   "popularity": 61,
+   "popularity": 64,
    "addedAt": "2026-12-31",
    "source": {
     "platform": "youtube",
     "id": "F8oEi1o6aS4"
+   },
+   "curated": false
+  },
+  {
+   "id": "yt-8vwD-VoJb-k",
+   "type": "music",
+   "title": "New Year’s Eve 🥂 1920s Gatsby Swing | Barbara – Official Music Video",
+   "artist": "Gatsby Party Band",
+   "styles": [],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 198,
+   "popularity": 58,
+   "addedAt": "2026-12-31",
+   "source": {
+    "platform": "youtube",
+    "id": "8vwD-VoJb-k"
    },
    "curated": false
   },
@@ -50,7 +325,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1161,
-   "popularity": 47,
+   "popularity": 50,
    "addedAt": "2026-12-31",
    "source": {
     "platform": "youtube",
@@ -59,19 +334,21 @@
    "curated": false
   },
   {
-   "id": "yt-8vwD-VoJb-k",
-   "type": "music",
-   "title": "New Year’s Eve 🥂 1920s Gatsby Swing | Barbara – Official Music Video",
-   "artist": "Gatsby Party Band",
-   "styles": [],
+   "id": "yt-oRrh97UVac0",
+   "type": "tutorial",
+   "title": "Solo Jazz Charleston Masterclass | 240 BPM |Hanbo",
+   "artist": "lindyhop_dengbo",
+   "styles": [
+    "charleston"
+   ],
    "bpm": null,
    "year": 2026,
-   "durationSec": 198,
+   "durationSec": 59,
    "popularity": 47,
    "addedAt": "2026-12-31",
    "source": {
     "platform": "youtube",
-    "id": "8vwD-VoJb-k"
+    "id": "oRrh97UVac0"
    },
    "curated": false
   },
@@ -162,30 +439,11 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 1165,
-   "popularity": 41,
+   "popularity": 42,
    "addedAt": "2026-12-31",
    "source": {
     "platform": "youtube",
     "id": "39GV5bd0RDA"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-oRrh97UVac0",
-   "type": "tutorial",
-   "title": "Solo Jazz Charleston Masterclass | 240 BPM |Hanbo",
-   "artist": "lindyhop_dengbo",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 59,
-   "popularity": 41,
-   "addedAt": "2026-12-31",
-   "source": {
-    "platform": "youtube",
-    "id": "oRrh97UVac0"
    },
    "curated": false
   },
@@ -238,7 +496,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 63,
-   "popularity": 54,
+   "popularity": 57,
    "addedAt": "2026-12-30",
    "source": {
     "platform": "youtube",
@@ -631,7 +889,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 176,
-   "popularity": 34,
+   "popularity": 35,
    "addedAt": "2026-12-29",
    "source": {
     "platform": "youtube",
@@ -3287,7 +3545,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 289,
-   "popularity": 70,
+   "popularity": 71,
    "addedAt": "2026-12-18",
    "source": {
     "platform": "youtube",
@@ -5054,7 +5312,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 986,
-   "popularity": 47,
+   "popularity": 48,
    "addedAt": "2026-12-08",
    "source": {
     "platform": "youtube",
@@ -5411,7 +5669,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 252,
-   "popularity": 55,
+   "popularity": 56,
    "addedAt": "2026-12-06",
    "source": {
     "platform": "youtube",
@@ -7821,6 +8079,25 @@
    "curated": false
   },
   {
+   "id": "yt-FFCLJQNhvCw",
+   "type": "video",
+   "title": "KBW2026 Jacob Wigger & Nataila Eristavi White heat  #dancer #balboadance #Koreabalboa #whiteheat",
+   "artist": "Korea Balboa",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 169,
+   "popularity": 45,
+   "addedAt": "2026-11-24",
+   "source": {
+    "platform": "youtube",
+    "id": "FFCLJQNhvCw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-C4Mk5S1ZQwI",
    "type": "tutorial",
    "title": "3/30/16 - Swing Basics (charleston, kick aways, breaks, pecks, johnny drop)",
@@ -7836,25 +8113,6 @@
    "source": {
     "platform": "youtube",
     "id": "C4Mk5S1ZQwI"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-FFCLJQNhvCw",
-   "type": "video",
-   "title": "KBW2026 Jacob Wigger & Nataila Eristavi White heat  #dancer #balboadance #Koreabalboa #whiteheat",
-   "artist": "Korea Balboa",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 169,
-   "popularity": 40,
-   "addedAt": "2026-11-24",
-   "source": {
-    "platform": "youtube",
-    "id": "FFCLJQNhvCw"
    },
    "curated": false
   },
@@ -15634,7 +15892,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 128,
-   "popularity": 36,
+   "popularity": 37,
    "addedAt": "2026-10-12",
    "source": {
     "platform": "youtube",
@@ -38335,7 +38593,7 @@
   },
   {
    "id": "yt-w-_cMoscSuc",
-   "type": "music",
+   "type": "video",
    "title": "Unbelievable improvised West Coast Swing performance",
    "artist": "The Urban Herald",
    "styles": [
@@ -39220,6 +39478,28 @@
    "curated": false
   },
   {
+   "id": "yt-tsX87384tnQ",
+   "type": "video",
+   "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
+   "artist": "Musicologia",
+   "styles": [
+    "jitterbug",
+    "wcs",
+    "balboa",
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2023,
+   "durationSec": 98,
+   "popularity": 97,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "tsX87384tnQ"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-WW4BhC8eTNY",
    "type": "video",
    "title": "Dutch Open 11/2022 ｜CHACHA｜SIRIUS & YILINKA｜Netherlands ｜",
@@ -39271,28 +39551,6 @@
    "source": {
     "platform": "youtube",
     "id": "gyAQ-pC_78Y"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-tsX87384tnQ",
-   "type": "video",
-   "title": "Improvised West Coast Swing Dance by PJ Turner & Tashina Beckmann - Inspirational JnJ (2017)",
-   "artist": "Musicologia",
-   "styles": [
-    "jitterbug",
-    "wcs",
-    "balboa",
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2023,
-   "durationSec": 98,
-   "popularity": 96,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "tsX87384tnQ"
    },
    "curated": false
   },
@@ -40738,6 +40996,25 @@
    "curated": false
   },
   {
+   "id": "yt--dF1YsYk_bw",
+   "type": "video",
+   "title": "And our SO’s were in the audience 🙈 #westcoastswing #improv #competition #dance #wcs #swing #fun",
+   "artist": "Mackenzie Keister",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 61,
+   "popularity": 78,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "-dF1YsYk_bw"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-S46CehHc8cM",
    "type": "tutorial",
    "title": "Learn the Basic West Coast Swing Steps for Beginners",
@@ -40960,25 +41237,6 @@
    "source": {
     "platform": "youtube",
     "id": "ccXDcpHHQcc"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt--dF1YsYk_bw",
-   "type": "video",
-   "title": "And our SO’s were in the audience 🙈 #westcoastswing #improv #competition #dance #wcs #swing #fun",
-   "artist": "Mackenzie Keister",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 61,
-   "popularity": 76,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "-dF1YsYk_bw"
    },
    "curated": false
   },
@@ -41815,6 +42073,25 @@
    "curated": false
   },
   {
+   "id": "yt-qM0bbXMYjd0",
+   "type": "video",
+   "title": "West Coast Swing Rhythm & Timing – Start Dancing on Beat",
+   "artist": "Thibault and Nicole Ramirez",
+   "styles": [
+    "wcs"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 435,
+   "popularity": 66,
+   "addedAt": "2026-08-05",
+   "source": {
+    "platform": "youtube",
+    "id": "qM0bbXMYjd0"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Huzd05KMVfU",
    "type": "video",
    "title": "KP Rutland & Nicole Ramirez - Champions Jack & Jill - Capital Swing 2026",
@@ -41869,25 +42146,6 @@
    "source": {
     "platform": "youtube",
     "id": "1jP7sUYYEd8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-qM0bbXMYjd0",
-   "type": "video",
-   "title": "West Coast Swing Rhythm & Timing – Start Dancing on Beat",
-   "artist": "Thibault and Nicole Ramirez",
-   "styles": [
-    "wcs"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 435,
-   "popularity": 65,
-   "addedAt": "2026-08-05",
-   "source": {
-    "platform": "youtube",
-    "id": "qM0bbXMYjd0"
    },
    "curated": false
   },
@@ -48784,7 +49042,8 @@
    "title": "The Jive Aces - The Stade Open Space, Rock-a-Nore Road, Hastings Old Town 24.08.14",
    "artist": "PRAK14",
    "styles": [
-    "lindy"
+    "lindy",
+    "lindy8"
    ],
    "bpm": null,
    "year": 2014,
@@ -51273,7 +51532,7 @@
   },
   {
    "id": "yt-E0qmZrVRRw8",
-   "type": "music",
+   "type": "video",
    "title": "Mind = blown 🤯😂🤣 #improv #westcoastswing",
    "artist": "Ken & Bryn",
    "styles": [
@@ -52884,7 +53143,7 @@
    "bpm": null,
    "year": 2026,
    "durationSec": 735,
-   "popularity": 66,
+   "popularity": 67,
    "addedAt": "2026-07-15",
    "source": {
     "platform": "youtube",
@@ -55079,7 +55338,7 @@
   },
   {
    "id": "yt-MISaPoTRCjE",
-   "type": "music",
+   "type": "video",
    "title": "Remy and Alice - Lindy Hop Invitational | The Snowball 2025",
    "artist": "Slava Bogatov",
    "styles": [
@@ -57315,7 +57574,7 @@
   },
   {
    "id": "yt-WFhRquNGQCw",
-   "type": "video",
+   "type": "music",
    "title": "MY GIRL - RTSF 2023 - Nils and Bianca",
    "artist": "Nils and Bianca",
    "styles": [
@@ -57910,7 +58169,7 @@
    "bpm": null,
    "year": 2020,
    "durationSec": 583,
-   "popularity": 49,
+   "popularity": 50,
    "addedAt": "2026-07-07",
    "source": {
     "platform": "youtube",
@@ -59547,6 +59806,26 @@
    "curated": false
   },
   {
+   "id": "yt-aZ9UqZzcT0E",
+   "type": "tutorial",
+   "title": "1 min Solo Jazz challenge #스윙댄스 #dance #swingdance #dancetutorial #lindyhop #dancestudio",
+   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
+   "styles": [
+    "lindy",
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2026,
+   "durationSec": 69,
+   "popularity": 53,
+   "addedAt": "2026-07-05",
+   "source": {
+    "platform": "youtube",
+    "id": "aZ9UqZzcT0E"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-A_3f1JdVsyI",
    "type": "video",
    "title": "4/20/16 Next Level: Partner Charleston (tandem charleston, s-turn, foot fakery)",
@@ -59582,26 +59861,6 @@
    "source": {
     "platform": "youtube",
     "id": "2RcsoJ7jyH0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-aZ9UqZzcT0E",
-   "type": "tutorial",
-   "title": "1 min Solo Jazz challenge #스윙댄스 #dance #swingdance #dancetutorial #lindyhop #dancestudio",
-   "artist": "Triple Crown Swing Dance Academy - 스윙댄스",
-   "styles": [
-    "lindy",
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2026,
-   "durationSec": 69,
-   "popularity": 52,
-   "addedAt": "2026-07-05",
-   "source": {
-    "platform": "youtube",
-    "id": "aZ9UqZzcT0E"
    },
    "curated": false
   },
@@ -61503,6 +61762,25 @@
    "curated": false
   },
   {
+   "id": "yt-gMfad-1A5Mg",
+   "type": "video",
+   "title": "The Charleston Dance 1925 [4K Colorized] 1920s Footage w/Sound",
+   "artist": "glamourdaze",
+   "styles": [
+    "charleston"
+   ],
+   "bpm": null,
+   "year": 2025,
+   "durationSec": 122,
+   "popularity": 85,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "gMfad-1A5Mg"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-Q-DTKSfLZBk",
    "type": "tutorial",
    "title": "1st Place: Bianca & Nils - Invitational Classic - ILHC 2023",
@@ -61563,25 +61841,6 @@
    "curated": false
   },
   {
-   "id": "yt-gMfad-1A5Mg",
-   "type": "video",
-   "title": "The Charleston Dance 1925 [4K Colorized] 1920s Footage w/Sound",
-   "artist": "glamourdaze",
-   "styles": [
-    "charleston"
-   ],
-   "bpm": null,
-   "year": 2025,
-   "durationSec": 122,
-   "popularity": 84,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "gMfad-1A5Mg"
-   },
-   "curated": false
-  },
-  {
    "id": "yt-oZzMytbrOn4",
    "type": "video",
    "title": "(The Original) Charleston. With The Gatsby Girls",
@@ -61602,7 +61861,7 @@
   },
   {
    "id": "yt-VjAoG3fgjkc",
-   "type": "music",
+   "type": "tutorial",
    "title": "Lindy hop basic footwork",
    "artist": "Lindybeige",
    "styles": [
@@ -63244,6 +63503,27 @@
    "curated": false
   },
   {
+   "id": "yt-tZbArq08Aw8",
+   "type": "video",
+   "title": "Rhythm Practice for Lindy Hop & Swing Dance - 6 & 8 Count",
+   "artist": "Laura Glaess",
+   "styles": [
+    "lindy",
+    "lindy6",
+    "lindy8"
+   ],
+   "bpm": null,
+   "year": 2021,
+   "durationSec": 830,
+   "popularity": 74,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "tZbArq08Aw8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-9xsAktbWMio",
    "type": "video",
    "title": "Invitational Strictly - ILHC 2024",
@@ -63279,27 +63559,6 @@
    "source": {
     "platform": "youtube",
     "id": "Zv0ZSmpUWo0"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-tZbArq08Aw8",
-   "type": "video",
-   "title": "Rhythm Practice for Lindy Hop & Swing Dance - 6 & 8 Count",
-   "artist": "Laura Glaess",
-   "styles": [
-    "lindy",
-    "lindy6",
-    "lindy8"
-   ],
-   "bpm": null,
-   "year": 2021,
-   "durationSec": 830,
-   "popularity": 73,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "tZbArq08Aw8"
    },
    "curated": false
   },
@@ -69426,7 +69685,7 @@
    "id": "yt-TqO0WLTWfJ8",
    "type": "video",
    "title": "Jenny & Christian St. Louis Shag Showcase",
-   "artist": "Christian Frommelt",
+   "artist": "C Frommelt",
    "styles": [
     "shag"
    ],
@@ -70723,6 +70982,25 @@
    "curated": false
   },
   {
+   "id": "yt-gGzhrPzXFG8",
+   "type": "video",
+   "title": "Balboa 101: Single time basic and delayed time basic (AKA down hold and up hold basic)",
+   "artist": "Swing Zing",
+   "styles": [
+    "balboa"
+   ],
+   "bpm": null,
+   "year": 2020,
+   "durationSec": 559,
+   "popularity": 48,
+   "addedAt": "2026-07-04",
+   "source": {
+    "platform": "youtube",
+    "id": "gGzhrPzXFG8"
+   },
+   "curated": false
+  },
+  {
    "id": "yt-MeTpjJfQ58w",
    "type": "tutorial",
    "title": "2016-08-01 Rob & Emma Balboa Explorers Level 2 Pure Bal & almost Pure Bal class recap",
@@ -70909,25 +71187,6 @@
    "source": {
     "platform": "youtube",
     "id": "Xv62fOGrSX8"
-   },
-   "curated": false
-  },
-  {
-   "id": "yt-gGzhrPzXFG8",
-   "type": "video",
-   "title": "Balboa 101: Single time basic and delayed time basic (AKA down hold and up hold basic)",
-   "artist": "Swing Zing",
-   "styles": [
-    "balboa"
-   ],
-   "bpm": null,
-   "year": 2020,
-   "durationSec": 559,
-   "popularity": 47,
-   "addedAt": "2026-07-04",
-   "source": {
-    "platform": "youtube",
-    "id": "gGzhrPzXFG8"
    },
    "curated": false
   },
